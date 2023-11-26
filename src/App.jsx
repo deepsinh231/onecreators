@@ -1,5 +1,6 @@
 import React from 'react'
 import Footer from './Page/Footer.jsx'
+import Sectiondiscuss from './Page/Sectiondiscuss.jsx'
 
 
 export default function App() {
@@ -12,6 +13,7 @@ export default function App() {
       <button className='btn' onClick={carkthme}>
         btn
       </button>
+      <Sectiondiscuss></Sectiondiscuss>
       <Footer></Footer>
 
     </>

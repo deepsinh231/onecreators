@@ -1,5 +1,7 @@
 import React from 'react'
 import { Foterlink } from '../Data/Date';
+import { Line } from '../Componet';
+import { GrFacebookOption, GrLinkedin, GrTwitter } from "react-icons/gr";
 function Footer() {
     const Datekey = []
     for (let index = 0; index < Foterlink.length; index++) {
@@ -8,56 +10,72 @@ function Footer() {
     return (
         <>
             <footer className="dark:bg-black bg-white">
-                <div className="container m-auto">
-                    <div className="mx-auto w-10/12 max-w-screen-xl">
-                        <div className="grid grid-cols-1 gap-10 px-4 py-6 lg:py-8 lg:grid-cols-4 sm:grid-cols-2">
-                            <div>
-                                <div className="border-l-2 border-l-200 border-l-Darkgrye-1">
-                                    <h2 className="mb-9 w-1/2 ml-3 text-xl font-bold dark:text-white capitalize text-black">Design solution</h2>
-                                </div>
-                                <ul className="ml-3 dark:text-Darkgrye-3 text-Darkgrye-2 font-light">
-                                    <li className="mb-4">
-                                        <a href="#" className="pxl-link hover:ml-3 py-2">UX Research</a>
-                                    </li>
-                                    <li className="mb-4">
-                                        <a href="#" className="pxl-link hover:ml-3 py-2">UX / UI Design</a>
-                                    </li>
-                                    <li className="mb-4">
-                                        <a href="#" className="pxl-link hover:ml-3 py-2">Design Audit</a>
-                                    </li>
-                                    <li className="mb-4">
-                                        <a href="#" className="pxl-link hover:ml-3 py-2">Usability Testing</a>
-                                    </li>
-                                </ul>
-                            </div>
-                            <div>
-                                {
-                                    Foterlink.map((id, key) => (
-                                        <>
-                                            <div key={key} className="border-l-2 border-l-200 border-l-Darkgrye-1">
-                                                <h2 className="mb-9 w-1/2 ml-3 text-xl font-bold dark:text-white capitalize text-black">
-                                                    {Datekey[key]}</h2>
-                                            </div>
-                                            <ul className="ml-3 dark:text-Darkgrye-3 text-Darkgrye-2 font-light">
-                                                {Foterlink[key][Datekey[key]].map((keys, id) => (
-                                                    <li className="mb-4">
-                                                        <a href={keys["link"]} className="pxl-link hover:ml-3 py-2">{keys["Name"]}</a>
-                                                    </li>
-                                                ))}
-                                            </ul>
-                                        </>
-                                    ))
-
-                                }
-
-                            </div>
-
+                <div className="container">
+                    <div className="my-7 md:pt-8">
+                        <div className="grid grid-cols-1 gap-10 py-6 lg:py-8 lg:grid-cols-4 sm:grid-cols-2">
+                            {
+                                Foterlink.map((id, key) => (
+                                    <div key={key}>
+                                        <div className="border-l-2 border-l-200 border-l-Darkgrye-1">
+                                            <h2 className="mb-9 w-1/2 ml-3 text-xl font-bold dark:text-white capitalize text-black">
+                                                {Datekey[key]}</h2>
+                                        </div>
+                                        <ul className="ml-3 dark:text-Darkgrye-3 text-Darkgrye-2 font-light">
+                                            {Foterlink[key][Datekey[key]].map((keys, id) => (
+                                                <li className="mb-4">
+                                                    <a href={keys["link"]} className="pxl-link hover:ml-3 font-normal py-2">{keys["Name"]}</a>
+                                                </li>
+                                            ))}
+                                        </ul>
+                                    </div >
+                                ))
+                            }
                         </div>
                     </div>
+                    <Line />
+                    <div className="md:py-12 py-9">
+                        <div className="flex justify-between  flex-wrap lg:flex-nowrap">
+                            <div className="md:basis-1/4 basis-52 md:m-0 m-auto ">
+                                <img className='dark:hidden
+                                  block' src={window.location.origin + '/Asset-1.png'} alt='' />
+                                <img className='dark:block  hidden' src={window.location.origin + '/Asset-2.png'} alt='' />
+                                <div className="flex m-auto">
+                                    <a href="" className="rounded-full transition ease-in-out duration-500 my-5 mx-3 hover:bg-Darkgrye-1 text-Darkgrye-5 hover:text-white p-3 hover:border-transparent border">
+                                        <GrFacebookOption className=' text-xl ' />
+                                    </a>
+                                    <a href="" className="rounded-full my-5 mx-3 transition ease-in-out duration-500 hover:bg-Darkgrye-1 text-Darkgrye-5 hover:text-white p-3 hover:border-transparent border">
+                                        <GrLinkedin className=' text-xl ' />
+                                    </a>
+                                    <a href="" className="rounded-full my-5 mx-3 hover:bg-Darkgrye-1 text-Darkgrye-5 transition ease-in-out duration-500 hover:text-white p-3 hover:border-transparent border">
+                                        <GrTwitter className=' text-xl ' />
+                                    </a>
+                                    {/* < />
+                                    <GrTwitter /> */}
+                                </div>
+                            </div>
+                            <div className="md:basis-3/5 md:py-0 pt-7">
+                                <p className='text-Darkgrye-2 pr-3 text-center md:text-left dark:text-Darkgrye-3'>
+                                    One Creators has excelled in diverse design solutions,
+                                    including game development, software, web, and mobile app
+                                    development, advertising, and communication design since 2013.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <Line />
+                    <div className=" ">
+                        <div className="footer-text lg:w-full md:text-left text-center">
+                            <p className='text-Darkgrye-2 dark:text-Darkgrye-3'>
+                                © {new Date().getFullYear()} One Creators Infotech Solutions
+                            </p>
+                        </div>
+                    </div>
+                    <div className="md:p-12 p-5"></div>
                 </div>
+
             </footer>
         </>
     )
 }
 
-export default Footer
+export default Footer;

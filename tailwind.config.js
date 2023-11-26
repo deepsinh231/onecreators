@@ -4,7 +4,7 @@ export default {
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
-  darkMode:"class",
+  darkMode: "class",
   theme: {
     extend: {
       colors: {
@@ -12,7 +12,20 @@ export default {
           1: "#EB1C24",
           2: "#7C7D94",
           3: "#7C7D94",
-        },       
+          4: "#D7D7D7",
+          5: "#8F86AC",
+        },
+      },
+    },
+    container: {
+      center: true,
+      padding: {
+        DEFAULT: '0.5rem',
+        sm: '2rem',
+        md: '3rem',
+        lg: '4  rem',
+        xl: '8.2rem',
+        '2xl': '11.2rem',
       },
     },
   },
