@@ -14,13 +14,14 @@ export default {
           3: "#7C7D94",
           4: "#D7D7D7",
           5: "#8F86AC",
+          6: "#9E9E9E",
         },
       },
     },
     container: {
       center: true,
       padding: {
-        DEFAULT: '0.5rem',
+        DEFAULT: '1.5rem',
         sm: '2rem',
         md: '3rem',
         lg: '4  rem',

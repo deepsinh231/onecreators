@@ -1,6 +1,8 @@
 import React from 'react'
 import Footer from './Page/Footer.jsx'
 import Sectiondiscuss from './Page/Sectiondiscuss.jsx'
+import Technologyparadigm from './Page/Technologyparadigm.jsx'
+import Expertsglobe from './Page/Expertsglobe.jsx'
 
 
 export default function App() {
@@ -13,6 +15,8 @@ export default function App() {
       <button className='btn' onClick={carkthme}>
         btn
       </button>
+      <Expertsglobe></Expertsglobe>
+      <Technologyparadigm></Technologyparadigm>
       <Sectiondiscuss></Sectiondiscuss>
       <Footer></Footer>
 

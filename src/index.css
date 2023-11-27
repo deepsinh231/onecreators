@@ -20,9 +20,10 @@
   position: absolute;
   width: 100%;
   height: 1px;
-  
+
   background: red;
 }
+
 .pxl-link:after {
   content: "";
   left: 0;
@@ -32,4 +33,79 @@
   width: 0%;
   height: 2px;
   background: red;
+}
+
+.Looking-front {
+  font-size: clamp(1.5rem, 3.5vw, 3rem);
+}
+
+.btn-proime-1 {
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  transition: all 0.5s;
+
+}
+
+
+.btn-proime-1 span::before {
+  z-index: -1;
+  content: "";
+  width: 500px;
+  height: 100px;
+  background: white;
+  top: -159px;
+  left: -186px;
+  position: absolute;
+  transform: rotate(-30deg);
+  transition: all 0.5s;
+
+
+}
+
+.btn-proime-1:hover {
+  color: #EB1C24;
+}
+
+.btn-proime-1:hover span::before {
+  z-index: -1;
+  color: #EB1C24;
+  content: "";
+  width: 500px;
+  height: 100px;
+  background: white;
+  top: -0px;
+  left: -0px;
+  position: absolute;
+  transform: rotate(0deg);
+}
+
+.hover-read {
+  position: relative;
+  transition: all 1s;
+}
+
+.hover-read::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 1px;
+  bottom: -10px;
+  background-color: #EB1C24;
+  transition: all 0.4s;
+
+}
+
+.hover-read:hover::before {
+  bottom: 0;
+  width: 100%;
+
+}
+
+.blur-11:hover {
+  filter: grayscale(15%) blur(0.7px);
+}
+
+.Height-1 {
+  height: clamp(10rem, 80vh, 30rem);
 }

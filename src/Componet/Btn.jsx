@@ -9,7 +9,7 @@ export default function Button({
     href = "#",
     ...props
 }) {
-    return (<a href={href} type={type} className={`px-11 py-3 text-base  ${bgcolor} ${textcolor} ${className}`} {...props}>
+    return (<a href={href} type={type} className={`btn-proime-1  px-11 py-3 text-base font-bold border-2 border-Darkgrye-1 ${bgcolor} ${textcolor} ${className}`} {...props}>
         <span>{children}</span>
     </a>)
 };

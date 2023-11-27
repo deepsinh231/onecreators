@@ -11,7 +11,8 @@ function Footer() {
         <>
             <footer className="dark:bg-black bg-white">
                 <div className="container">
-                    <div className="my-7 md:pt-8">
+                    <div className="md:pt-8">
+                        <div className="py-7"></div>
                         <div className="grid grid-cols-1 gap-10 py-6 lg:py-8 lg:grid-cols-4 sm:grid-cols-2">
                             {
                                 Foterlink.map((id, key) => (
@@ -40,13 +41,13 @@ function Footer() {
                                   block' src={window.location.origin + '/Asset-1.png'} alt='' />
                                 <img className='dark:block  hidden' src={window.location.origin + '/Asset-2.png'} alt='' />
                                 <div className="flex m-auto">
-                                    <a href="" className="rounded-full transition ease-in-out duration-500 my-5 mx-3 hover:bg-Darkgrye-1 text-Darkgrye-5 hover:text-white p-3 hover:border-transparent border">
+                                    <a href="" className="rounded-full transition ease-in-out duration-500 my-5 mx-3 hover:bg-Darkgrye-1 text-Darkgrye-5 hover:text-white p-2 hover:border-transparent border">
                                         <GrFacebookOption className=' text-xl ' />
                                     </a>
-                                    <a href="" className="rounded-full my-5 mx-3 transition ease-in-out duration-500 hover:bg-Darkgrye-1 text-Darkgrye-5 hover:text-white p-3 hover:border-transparent border">
+                                    <a href="" className="rounded-full my-5 mx-3 transition ease-in-out duration-500 hover:bg-Darkgrye-1 text-Darkgrye-5 hover:text-white p-2 hover:border-transparent border">
                                         <GrLinkedin className=' text-xl ' />
                                     </a>
-                                    <a href="" className="rounded-full my-5 mx-3 hover:bg-Darkgrye-1 text-Darkgrye-5 transition ease-in-out duration-500 hover:text-white p-3 hover:border-transparent border">
+                                    <a href="" className="rounded-full my-5 mx-3 hover:bg-Darkgrye-1 text-Darkgrye-5 transition ease-in-out duration-500 hover:text-white p-2 hover:border-transparent border">
                                         <GrTwitter className=' text-xl ' />
                                     </a>
                                     {/* < />

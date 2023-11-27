@@ -4,11 +4,11 @@ import { Button } from '../Componet/index';
 export default function Sectiondiscuss() {
     return (
         <>
-            <div className="w-full bg-black">
+            <div className="w-full bg-black py-20">
                 <div className="container text-white">
-                    <h2 className='text-5xl font-bold leading-snug'>Looking to discuss a project?</h2>
-                    <p className='text-xl font-medium'>Building your vision with our expertise.</p>
-                    <div className="">
+                    <h2 className='Looking-front font-bold leading-snug'>Looking to discuss a project?</h2>
+                    <p className='text-xl font-medium pb-4'>Building your vision with our expertise.</p>
+                    <div className="pt-6">
                         <Button className="">Let's talk</Button>
                     </div>
 
