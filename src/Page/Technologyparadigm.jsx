@@ -28,7 +28,6 @@ export default function Technologyparadigm() {
                             peregrf="Delve into a realm where reality converges with the digital, crafting immersive experiences that captivate and transform. "
                             a='Read paper'
                             hrefs='#' />
-
                     </div>
                 </div>
             </div>
