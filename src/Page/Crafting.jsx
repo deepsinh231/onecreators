@@ -1,0 +1,27 @@
+import React from 'react'
+import { Domainexpertise, Voyage } from '../Componet'
+
+export default function Crafting() {
+    return (
+        <div className="dark:bg-black py-12 bg-white">
+            <div className="container">
+                <div className="md:w-9/12 mb-6">
+                    <h1 className='dark:text-white py-2 md:w-2/3 stext-black Looking-front font-bold leading-tight'>Crafting success through our voyage</h1>
+                    <p className='text-lg md:text-xl font-normal md:w-2/3 pb-4 dark:text-white text-black'>We worked on how our processes have been implemented in all the projects.</p>
+                </div>
+                <div className="pt-10 md:w-3/4 w-full ">
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-2 sm:gap-4 md:gap-5 lg:gap-6 ">
+                        <Voyage href="#" title="Application devlopment" img="/Ninos-app-thum-22.webp" />
+                        <Voyage href="#" title="Application devlopment" img="/Music-App.webp" />
+                        <Voyage href="#" title="Application devlopment" img="/Thum-3.webp" />
+                        <Voyage href="#" title="Application devlopment" img="/Ninos-app-thum-2.webp" />
+                        <Voyage href="#" title="Application devlopment" img="/650px.webp" />
+                        <Voyage href="#" title="Application devlopment" img="/Thum-2.webp" />
+                    </div>
+                    <p className="font-normal overflow-hidden pb-1 pt-8 text-lg  text-Darkgrye-1">
+                        <a className='hover-read pb-1 inline-block' href="#">View all</a></p>
+                </div>
+            </div>
+        </div>
+    )
+}

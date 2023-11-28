@@ -14,7 +14,7 @@ export default function Card1({
     <div className="flex flex-col justify-center py-8 ">
       <div
         className="relative flex flex-col md:flex-row md:space-x-5 space-y-3 md:space-y-0   md:max-w-3xl ">
-        <div className="sm:w-48 w-full md:w-1/3  grid place-items-center">
+        <div className="sm:w-48 w-full md:w-1/3  grid md:place-items-center">
           <a href={hrefs} title={alt}>
             <img  src={window.location.origin + img} alt={alt} className='blur-11' />
           </a>

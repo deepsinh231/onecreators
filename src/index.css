@@ -92,7 +92,7 @@
   height: 1px;
   bottom: -10px;
   background-color: #EB1C24;
-  transition: all 0.4s;
+  transition: all 0.1s;
 
 }
 
@@ -103,7 +103,7 @@
 }
 
 .blur-11:hover {
-  filter: grayscale(15%) blur(0.7px);
+  filter: grayscale(30%) blur(0.5px);
 }
 
 .Height-1 {
