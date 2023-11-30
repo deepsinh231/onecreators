@@ -16,8 +16,8 @@ export default function App() {
   }
   return (
     <>
-      <button className='btn' onClick={carkthme}>
-        Dark mode
+      <button className='btn bg-stone-950 py-1 text-slate-200 px-2 ' onClick={carkthme}>
+        Dark Btn
       </button>
       <Section2></Section2>
       <Services></Services>
