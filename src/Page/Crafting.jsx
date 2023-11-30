@@ -10,7 +10,7 @@ export default function Crafting() {
                     <p className='text-lg md:text-xl font-normal md:w-2/3 pb-4 dark:text-white text-black'>We worked on how our processes have been implemented in all the projects.</p>
                 </div>
                 <div className="pt-10 md:w-3/4 w-full ">
-                    <div class="grid grid-cols-2 md:grid-cols-3 gap-2 sm:gap-4 md:gap-5 lg:gap-6 ">
+                    <div className="grid grid-cols-2 md:grid-cols-3 gap-2 sm:gap-4 md:gap-5 lg:gap-6 ">
                         <Voyage href="#" title="Application devlopment" img="/Ninos-app-thum-22.webp" />
                         <Voyage href="#" title="Application devlopment" img="/Music-App.webp" />
                         <Voyage href="#" title="Application devlopment" img="/Thum-3.webp" />

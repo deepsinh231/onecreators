@@ -5,7 +5,8 @@ import Technologyparadigm from './Page/Technologyparadigm.jsx'
 import Expertsglobe from './Page/Expertsglobe.jsx'
 import CrossIndustry from './Page/CrossIndustry.jsx'
 import Crafting from './Page/Crafting.jsx'
-import Swiper from './Page/Swiper.jsx'
+import Services from './Page/Services.jsx'
+import Section2 from './Page/Section2.jsx'
 
 
 export default function App() {
@@ -18,7 +19,8 @@ export default function App() {
       <button className='btn' onClick={carkthme}>
         btn
       </button>
-      <Swiper></Swiper>
+      <Section2></Section2>
+      <Services></Services>
       <Crafting></Crafting>
       <CrossIndustry></CrossIndustry>
       <Expertsglobe></Expertsglobe>

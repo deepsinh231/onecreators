@@ -11,7 +11,7 @@ export default function Expertsglobe() {
                     <p className='text-lg md:text-xl font-normal pb-4 text-white '>Our expertise speaks for itself.</p>
                 </div>
                 <div className="Height-1">
-                    <iframe  src="https://www.youtube.com/embed/Q9igWMveQUk?si=KX96BWFBlA5Q-svV" title="onecreators" allow="" className='w-full h-full' allowfullscreen></iframe>
+                    <iframe  src="https://www.youtube.com/embed/Q9igWMveQUk?si=KX96BWFBlA5Q-svV" title="onecreators" allow="" className='w-full h-full'></iframe>
                 </div>
             </div>
         </div>

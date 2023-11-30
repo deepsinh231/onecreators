@@ -1,86 +1,54 @@
 import React, { useRef, useState } from 'react';
-import { Virtual, Navigation, Pagination } from 'swiper/modules';
+// Import Swiper React components
 import { Swiper, SwiperSlide } from 'swiper/react';
 
+// Import Swiper styles
 import 'swiper/css';
 import 'swiper/css/pagination';
-import 'swiper/css/navigation';
 
 import './styles.css';
 
+// import required modules
+import { Scrollbar } from 'swiper/modules';
+
 export default function App() {
-    const [swiperRef, setSwiperRef] = useState(null);
-    const appendNumber = useRef(500);
-    const prependNumber = useRef(1);
-    const [slides, setSlides] = useState(
-        Array.from({ length: 8 }).map((_, index) => `Slide ${index + 1}`)
-    );
-
-    const prepend = () => {
-        setSlides([
-            `Slide ${prependNumber.current - 2}`,
-            `Slide ${prependNumber.current - 1}`,
-            ...slides,
-        ]);
-        prependNumber.current = prependNumber.current - 2;
-        swiperRef.slideTo(swiperRef.activeIndex + 2, 0);
-    };
-
-    const append = () => {
-        setSlides([...slides, 'Slide ' + ++appendNumber.current]);
-    };
-
-    const slideTo = (index) => {
-        swiperRef.slideTo(index - 1, 0);
-    };
-
     return (
         <>
-            <div className="flex">
-                {/* <div className="container"></div> */}
+            <div className="container">
                 <Swiper
-                    modules={[Virtual, Navigation, Pagination]}
-                    onSwiper={setSwiperRef}
-                    slidesPerView={4}
-                    centeredSlides={false}
-                    spaceBetween={20}
+                    effect="fade"
+                    slidesPerView={1}
+                    spaceBetween={10}
                     loop={true}
                     pagination={{
-                        type: '',
+                        clickable: true,
                     }}
-                    // navigation={true}
-                    virtual
                     breakpoints={{
                         640: {
                             slidesPerView: 2,
-                            spaceBetween: 20,
+                            spaceBetween: 10,
                         },
                         768: {
                             slidesPerView: 4,
-                            spaceBetween: 40,
+                            spaceBetween: 12,
                         },
                         1024: {
-                            slidesPerView:4,
-                            spaceBetween: 10,
+                            slidesPerView: 4,
+                            spaceBetween: 13,
                         },
                     }}
+                    modules={[Scrollbar]}
                     className="mySwiper"
                 >
-                    {/* {slides.map((slideContent, index) => (
-                        <SwiperSlide key={slideContent}  virtualIndex={index}>
-                            {slideContent}
-                        </SwiperSlide>
-                    ))} */}
-                    <SwiperSlide className='bg-slate-400'>1</SwiperSlide>
-                    <SwiperSlide className='bg-slate-400'>2</SwiperSlide>
-                    <SwiperSlide className='bg-slate-400'>3</SwiperSlide>
-                    <SwiperSlide className='bg-slate-400'>4</SwiperSlide>
-                    <SwiperSlide className='bg-slate-400'>5</SwiperSlide>
-                    <SwiperSlide className='bg-slate-400'>6</SwiperSlide>
-                    <SwiperSlide className='bg-slate-400'>7</SwiperSlide>
-                    <SwiperSlide className='bg-slate-400'>8</SwiperSlide>
-                    <SwiperSlide className='bg-slate-400'>9</SwiperSlide>
-                    <SwiperSlide className='bg-slate-400'>10</SwiperSlide>
+                    <SwiperSlide className='bg-slate-600'>Slide 1</SwiperSlide>
+                    <SwiperSlide className='bg-slate-600'>Slide 2</SwiperSlide>
+                    <SwiperSlide className='bg-slate-600'>Slide 3</SwiperSlide>
+                    <SwiperSlide className='bg-slate-600'>Slide 4</SwiperSlide>
+                    <SwiperSlide className='bg-slate-600'>Slide 5</SwiperSlide>
+                    <SwiperSlide className='bg-slate-600'>Slide 6</SwiperSlide>
+                    <SwiperSlide className='bg-slate-600'>Slide 7</SwiperSlide>
+                    <SwiperSlide className='bg-slate-600'>Slide 8</SwiperSlide>
+                    <SwiperSlide className='bg-slate-600'>Slide 9</SwiperSlide>
                 </Swiper>
             </div>
         </>
