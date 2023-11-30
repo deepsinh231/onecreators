@@ -17,7 +17,7 @@ export default function App() {
   return (
     <>
       <button className='btn' onClick={carkthme}>
-        btn
+        Dark mode
       </button>
       <Section2></Section2>
       <Services></Services>
