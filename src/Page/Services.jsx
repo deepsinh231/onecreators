@@ -6,7 +6,7 @@ import 'swiper/css';
 import 'swiper/css/pagination';
 import { Scrollbar } from 'swiper/modules';
 
-import './styles.css';
+// import './styles.css';
 
 
 export default function Services() {
@@ -43,15 +43,15 @@ export default function Services() {
                         modules={[Scrollbar]}
                         className="mySwiper"
                     >
-                        <SwiperSlide className='bg-slate-600'>Slide 1</SwiperSlide>
-                        <SwiperSlide className='bg-slate-600'>Slide 2</SwiperSlide>
-                        <SwiperSlide className='bg-slate-600'>Slide 3</SwiperSlide>
-                        <SwiperSlide className='bg-slate-600'>Slide 4</SwiperSlide>
-                        <SwiperSlide className='bg-slate-600'>Slide 5</SwiperSlide>
-                        <SwiperSlide className='bg-slate-600'>Slide 6</SwiperSlide>
-                        <SwiperSlide className='bg-slate-600'>Slide 7</SwiperSlide>
-                        <SwiperSlide className='bg-slate-600'>Slide 8</SwiperSlide>
-                        <SwiperSlide className='bg-slate-600'>Slide 9</SwiperSlide>
+                        <SwiperSlide className='h-80 flex justify-center items-center w-full bg-slate-600'>Slide 1</SwiperSlide>
+                        <SwiperSlide className='h-80 flex justify-center items-center w-full bg-slate-600'>Slide 2</SwiperSlide>
+                        <SwiperSlide className='h-80 flex justify-center items-center w-full bg-slate-600'>Slide 3</SwiperSlide>
+                        <SwiperSlide className='h-80 flex justify-center items-center w-full bg-slate-600'>Slide 4</SwiperSlide>
+                        <SwiperSlide className='h-80 flex justify-center items-center w-full bg-slate-600'>Slide 5</SwiperSlide>
+                        <SwiperSlide className='h-80 flex justify-center items-center w-full bg-slate-600'>Slide 6</SwiperSlide>
+                        <SwiperSlide className='h-80 flex justify-center items-center w-full bg-slate-600'>Slide 7</SwiperSlide>
+                        <SwiperSlide className='h-80 flex justify-center items-center w-full bg-slate-600'>Slide 8</SwiperSlide>
+                        <SwiperSlide className='h-80 flex justify-center items-center w-full bg-slate-600'>Slide 9</SwiperSlide>
                     </Swiper>
                 </div>
             </div>

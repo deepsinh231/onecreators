@@ -23,7 +23,7 @@ function Footer() {
                                         </div>
                                         <ul className="ml-3 dark:text-Darkgrye-3 text-Darkgrye-2 font-light">
                                             {Foterlink[key][Datekey[key]].map((keys, id) => (
-                                                <li className="mb-4">
+                                                <li key={id} className="mb-4">
                                                     <a href={keys["link"]} className="pxl-link hover:ml-3 font-normal py-2">{keys["Name"]}</a>
                                                 </li>
                                             ))}

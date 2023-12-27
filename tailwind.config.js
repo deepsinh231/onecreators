@@ -2,7 +2,7 @@
 export default {
   content: [
     "./index.html",
-    "./src/**/*.{js,ts,jsx,tsx}",
+    "./src/**/*.{html,js,ts,jsx,tsx}",
   ],
   darkMode: "class",
   theme: {
@@ -15,6 +15,8 @@ export default {
           4: "#D7D7D7",
           5: "#8F86AC",
           6: "#9E9E9E",
+          7: "#BEBEBE",
+          8: "#6F6F76",
         },
       },
     },
