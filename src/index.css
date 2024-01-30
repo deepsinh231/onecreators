@@ -203,10 +203,11 @@ html::-webkit-scrollbar-thumb {
 
 .navlogo {
   transition: all 0.2s;
+  transform: rotate(180deg);
 }
 
 .hovar-drop-nav:hover .navlogo {
-  transform: rotate(180deg);
+  transform: rotate(0deg);
 }
 
 

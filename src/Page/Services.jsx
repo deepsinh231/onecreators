@@ -1,10 +1,9 @@
-import React, { useRef, useState } from 'react';
-// Import Swiper React components
+import React from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
-// Import Swiper styles
 import 'swiper/css';
 import 'swiper/css/pagination';
 import { Scrollbar } from 'swiper/modules';
+import { Container } from '../Componet';
 
 // import './styles.css';
 
@@ -12,7 +11,7 @@ import { Scrollbar } from 'swiper/modules';
 export default function Services() {
     return (
         <div className="bg-black py-16 ">
-            <div className="container">
+            <Container>
                 <div className="mb-6">
                     <h1 className='text-white py-2 stext-black Looking-front font-bold leading-tight'>Our services</h1>
                     <p className='text-lg md:text-xl font-normal pb-4 text-white '>We offer a complete spectrum of services.</p>
@@ -54,7 +53,7 @@ export default function Services() {
                         <SwiperSlide className='h-80 flex justify-center items-center w-full bg-slate-600'>Slide 9</SwiperSlide>
                     </Swiper>
                 </div>
-            </div>
+            </Container>
         </div>
     )
 }

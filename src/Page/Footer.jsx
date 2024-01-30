@@ -1,6 +1,6 @@
 import React from 'react'
 import { Foterlink } from '../Data/Date';
-import { Line } from '../Componet';
+import { Container, Line } from '../Componet';
 import { GrFacebookOption, GrLinkedin, GrTwitter } from "react-icons/gr";
 function Footer() {
     const Datekey = []
@@ -10,7 +10,7 @@ function Footer() {
     return (
         <>
             <footer className="dark:bg-black bg-white">
-                <div className="container">
+                <Container>
                     <div className="md:pt-8">
                         <div className="py-7"></div>
                         <div className="grid grid-cols-1 gap-10 py-6 lg:py-8 lg:grid-cols-4 sm:grid-cols-2">
@@ -72,7 +72,7 @@ function Footer() {
                         </div>
                     </div>
                     <div className="md:p-12 p-5"></div>
-                </div>
+                </Container>
 
             </footer>
         </>

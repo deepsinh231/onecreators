@@ -1,10 +1,10 @@
 import React from 'react'
-import { Domainexpertise, Voyage } from '../Componet'
+import { Container, Voyage } from '../Componet'
 
 export default function Crafting() {
     return (
         <div className="dark:bg-black py-12 bg-white">
-            <div className="container">
+            <Container>
                 <div className="md:w-9/12 mb-6">
                     <h1 className='dark:text-white py-2 md:w-2/3 stext-black Looking-front font-bold leading-tight'>Crafting success through our voyage</h1>
                     <p className='text-lg md:text-xl font-normal md:w-2/3 pb-4 dark:text-white text-black'>We worked on how our processes have been implemented in all the projects.</p>
@@ -21,7 +21,7 @@ export default function Crafting() {
                     <p className="font-normal overflow-hidden pb-1 pt-8 text-lg  text-Darkgrye-1">
                         <a className='hover-read pb-1 inline-block' href="#">View all</a></p>
                 </div>
-            </div>
+            </Container>
         </div>
     )
 }

@@ -11,15 +11,15 @@ import Navbar from './Page/Navbar.jsx'
 
 
 export default function App() {
-  const carkthme = (e) => {
-    e.preventDefault()
-    document.documentElement.classList.toggle("dark");
-  }
+  // const carkthme = (e) => {
+  //   e.preventDefault()
+  //   document.documentElement.classList.toggle("dark");
+  // }
   return (
     <>
-      <button className='btn bg-stone-950 py-1 text-slate-200 px-2 ' onClick={carkthme}>
+      {/* <button className='btn bg-stone-950 py-1 text-slate-200 px-2 ' onClick={carkthme}>
         Dark Btn
-      </button>
+      </button> */}
       <Navbar></Navbar>
       <Section2></Section2>
       <Services></Services>

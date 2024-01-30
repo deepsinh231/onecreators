@@ -1,11 +1,11 @@
 import React from 'react'
-import { Domainexpertise } from '../Componet'
+import { Domainexpertise, Container } from '../Componet'
 
 export default function CrossIndustry() {
     return (
         <>
             <div className="dark:bg-black py-12 bg-white">
-                <div className="container">
+                <Container>
                     <div className="md:w-9/12 mb-6">
                         <h1 className='dark:text-white py-2 md:w-2/3 stext-black Looking-front font-bold leading-tight'>Cross-Industry domain expertise</h1>
                         <p className='text-lg md:text-xl font-normal pb-4 dark:text-white text-black'>Delivering solutions with industry-neutral expertise.</p>
@@ -24,7 +24,7 @@ export default function CrossIndustry() {
                         </div>
 
                     </div>
-                </div>
+                </Container>
             </div>
         </>
     )

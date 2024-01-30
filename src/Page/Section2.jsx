@@ -4,12 +4,13 @@ import 'swiper/css';
 import 'swiper/css/pagination';
 import { Autoplay, Scrollbar } from 'swiper/modules';
 import { imglogo } from '../Data/Date'
+import { Container } from '../Componet';
 
 export default function Section2() {
 
     return (
         <div className="dark:bg-black py-16 bg-white">
-            <div className="container">
+            <Container>
                 <div className="md:w-5/6 w-full mb-6">
                     <h1 className='dark:text-white py-2 stext-black Looking-front font-bold leading-tight'>Design & technology solutions for startups & enterprises</h1>
                     <p className='text-lg md:text-xl font-normal md:w-3/4 w-full pb-4 dark:text-white text-black'>We deliver sustainable and futuristic design and technology
@@ -81,7 +82,7 @@ export default function Section2() {
                         </SwiperSlide>
                     </Swiper>
                 </div>
-            </div >
+            </Container >
         </div >
     )
 }

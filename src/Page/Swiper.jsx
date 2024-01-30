@@ -1,20 +1,15 @@
-import React, { useRef, useState } from 'react';
-// Import Swiper React components
+import React from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
-
-// Import Swiper styles
 import 'swiper/css';
 import 'swiper/css/pagination';
-
 import './styles.css';
-
-// import required modules
 import { Scrollbar } from 'swiper/modules';
+import { Container } from '../Componet';
 
 export default function App() {
     return (
         <>
-            <div className="container">
+            <Container>
                 <Swiper
                     effect="fade"
                     slidesPerView={1}
@@ -50,7 +45,7 @@ export default function App() {
                     <SwiperSlide className='bg-slate-600'>Slide 8</SwiperSlide>
                     <SwiperSlide className='bg-slate-600'>Slide 9</SwiperSlide>
                 </Swiper>
-            </div>
+            </Container>
         </>
     );
 }

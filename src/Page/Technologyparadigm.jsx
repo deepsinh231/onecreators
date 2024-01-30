@@ -1,11 +1,11 @@
 import React from 'react'
-import { Card1 } from '../Componet'
+import { Card1, Container } from '../Componet'
 
 export default function Technologyparadigm() {
     return (
         <>
             <div className="dark:bg-black py-16 bg-white">
-                <div className="container">
+                <Container>
                     <div className="md:w-5/6 mb-6">
                         <h1 className='dark:text-white py-2 stext-black Looking-front font-bold leading-tight'>Stay ahead of technology paradigm shift</h1>
                         <p className='text-lg md:text-xl font-normal pb-4 dark:text-white text-black'>Discovering our culture, research methods, and design philosophy.</p>
@@ -29,7 +29,7 @@ export default function Technologyparadigm() {
                             a='Read paper'
                             hrefs='#' />
                     </div>
-                </div>
+                </Container>
             </div>
         </>
     )
