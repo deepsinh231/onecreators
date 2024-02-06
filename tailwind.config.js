@@ -20,17 +20,6 @@ export default {
         },
       },
     },
-    container: {
-      center: true,
-      padding: {
-        DEFAULT: '1.5rem',
-        sm: '2rem',
-        md: '3rem',
-        lg: '4  rem',
-        xl: '8.2rem',
-        '2xl': '11.2rem',
-      },
-    },
   },
   plugins: [],
 }

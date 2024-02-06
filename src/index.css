@@ -111,9 +111,6 @@
   filter: grayscale(30%) blur(0.5px);
 }
 
-.Height-1 {
-  height: clamp(10rem, 80vh, 30rem);
-}
 
 .logo-img-hover {
   position: absolute;
@@ -237,4 +234,119 @@ html::-webkit-scrollbar-thumb {
   width: 0%;
   height: 2px;
   background: red;
+}
+
+.containers {
+  max-width: 960px;
+  padding-inline: 15px;
+}
+
+.youtub-v-h {
+  height: 518px;
+}
+
+
+@media(max-width:926px) {
+  .youtub-v-h {
+    height: 450px;
+  }
+
+}
+
+@media(max-width:840px) {
+  .youtub-v-h {
+    height: 400px;
+  }
+}
+
+@media(max-width:840px) {
+  .youtub-v-h {
+    height: 400px;
+  }
+}
+
+@media(max-width:718px) {
+  .youtub-v-h {
+    height: 350px;
+  }
+}
+
+@media(max-width:635px) {
+  .youtub-v-h {
+    height: 300px;
+  }
+}
+
+@media(max-width:540px) {
+  .youtub-v-h {
+    height: 250px;
+  }
+}
+
+@media(max-width:460px) {
+  .youtub-v-h {
+    height: 200px;
+  }
+}
+
+@media(max-width:370px) {
+  .youtub-v-h {
+    height: 150px;
+  }
+}
+
+
+.Navtog {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+.Navtog .nav-btn {
+  padding: 5px;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  visibility: hidden;
+  opacity: 0;
+  font-size: 1.8rem;
+}
+
+
+.Navtog div,
+.navtogs {
+  display: flex;
+  align-items: center;
+}
+
+.Navtog .nav-btn {
+  visibility: visible;
+  opacity: 1;
+}
+
+.Navtog .navtogs {
+  position: fixed;
+  top: 0;
+  right: -50%;
+  height: 100%;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  transition: 0.7s ease;
+}
+
+.Navtog .responsive_nav {
+  transform: translateX(-100%);
+}
+
+.navtogs .nav-close-btn {
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
 }

@@ -4,11 +4,11 @@ import { Card1, Container } from '../Componet'
 export default function Technologyparadigm() {
     return (
         <>
-            <div className="dark:bg-black py-16 bg-white">
+            <div className="dark:bg-black md:pb-24 pb-12 md:pt-16 pt-10 bg-white">
                 <Container>
                     <div className="md:w-5/6 mb-6">
                         <h1 className='dark:text-white py-2 stext-black Looking-front font-bold leading-tight'>Stay ahead of technology paradigm shift</h1>
-                        <p className='text-lg md:text-xl font-normal pb-4 dark:text-white text-black'>Discovering our culture, research methods, and design philosophy.</p>
+                        <p className='text-lg md:text-xl font-normal sm:w-1/2 w-full md:w-full pb-4 dark:text-white text-black'>Discovering our culture, research methods, and design philosophy.</p>
                     </div>
                     <div className="md:w-5/6">
                         <Card1

@@ -5,6 +5,6 @@ export default function Container({
     children
 }) {
     return (
-        <div className={`container ${className}`}>{children}</div>
+        <div className={`containers mx-auto ${className}`}>{children}</div>
     )
 }
