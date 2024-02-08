@@ -395,8 +395,35 @@ html::-webkit-scrollbar-thumb {
 }
 
 .autoplay-progress div {
-  height: 10px;
+  height: 6px;
+
 }
+
+@media(prefers-reduced-motion: no-preference) {
+  .ds {
+
+    animation: fede-out linear forwards;
+    animation-timeline: View();
+    /* animation-range: exit; */
+    /* animation-range:exit contain;  */
+    /* animation-range: exit -200px; */
+    /* animation-range: exit-crossing;  */
+    animation-range-start:contain; 
+    animation-range-end:exit; 
+  }
+
+  @keyframes fede-out {
+    from {
+      opacity: 1;
+    }
+
+    to {
+      opacity: 0;
+    }
+  }
+
+}
+
 
 .dots-ser::after {
   content: "";
@@ -416,6 +443,20 @@ html::-webkit-scrollbar-thumb {
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
+}
+
+.anmiat {
+  animation: anmiat 0.5s linear;
+}
+
+@keyframes anmiat {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
 }
 
 @media(max-width:1290px) {

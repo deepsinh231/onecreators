@@ -17,16 +17,16 @@ export default function App() {
   };
   return (
 
-    <HedSlid>
+    <HedSlid className='ds'>
       <Swiper
         spaceBetween={30}
         effect={'fade'}
         centeredSlides={true}
         loop={true}
-        // autoplay={{
-        //   delay: 5000,
-        //   disableOnInteraction: false,
-        // }}
+        autoplay={{
+          delay: 5000,
+          disableOnInteraction: false,
+        }}
         pagination={{
           clickable: true,
         }}
@@ -35,13 +35,14 @@ export default function App() {
         onAutoplayTimeLeft={onAutoplayTimeLeft}
         className="mySwiper relative"
       >
+
         <SwiperSlide className='clas'>
-          <div className="flex items-center max-w-[940px] mx-auto h-full">
+          <div className="flex items-center overflow-hidden max-w-[940px] px-5 mx-auto h-full">
             <div className="">
               <div className="lineYellow">
                 <LineYellow></LineYellow>
               </div>
-              <div className="text-white leading-[62px] text-[64px] font-bold">Elevating <br /> realities with<br /> quality</div>
+              <div className="text-white leading-[62px] text-[64px] anmiat font-bold">Elevating <br /> realities with<br /> quality</div>
               <div className="btn-hed mt-[118px] ">
                 <Button>Let's talk</Button>
               </div>
@@ -49,7 +50,33 @@ export default function App() {
           </div>
         </SwiperSlide>
         <SwiperSlide className='clas'>
+          <div className="flex items-center overflow-hidden max-w-[940px] px-5 mx-auto h-full">
+            <div className="">
+              <div className="lineYellow">
+                <LineYellow></LineYellow>
+              </div>
+              <div className="text-white leading-[62px] text-[64px] anmiat font-bold">Elevating <br /> realities with<br /> quality</div>
+              <div className="btn-hed mt-[118px] ">
+                <Button>Let's talk</Button>
+              </div>
+            </div>
+          </div>
         </SwiperSlide>
+        <SwiperSlide className='clas'>
+          <div className="flex items-center overflow-hidden max-w-[940px] px-5 mx-auto h-full">
+            <div className="">
+              <div className="lineYellow">
+                <LineYellow></LineYellow>
+              </div>
+              <div className="text-white leading-[62px] text-[64px] anmiat font-bold">Elevating <br /> realities with<br /> quality</div>
+              <div className="btn-hed mt-[118px] ">
+                <Button>Let's talk</Button>
+              </div>
+            </div>
+          </div>
+        </SwiperSlide>
+
+
         <div className="autoplay-progress " slot="container-end">
           <div style={{ width: state }} className='bg-slate-400'></div>
         </div>
@@ -60,7 +87,6 @@ export default function App() {
 
 
 const HedSlid = styled.div`
-
 .swiper {
   width: 100%;
   // max-height: 660px;
