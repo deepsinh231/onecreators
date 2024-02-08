@@ -399,30 +399,7 @@ html::-webkit-scrollbar-thumb {
 
 }
 
-@media(prefers-reduced-motion: no-preference) {
-  .ds {
 
-    animation: fede-out linear forwards;
-    animation-timeline: View();
-    /* animation-range: exit; */
-    /* animation-range:exit contain;  */
-    /* animation-range: exit -200px; */
-    /* animation-range: exit-crossing;  */
-    animation-range-start:contain; 
-    animation-range-end:exit; 
-  }
-
-  @keyframes fede-out {
-    from {
-      opacity: 1;
-    }
-
-    to {
-      opacity: 0;
-    }
-  }
-
-}
 
 
 .dots-ser::after {
@@ -447,6 +424,7 @@ html::-webkit-scrollbar-thumb {
 
 .anmiat {
   animation: anmiat 0.5s linear;
+  
 }
 
 @keyframes anmiat {

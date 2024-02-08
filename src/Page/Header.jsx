@@ -11,13 +11,14 @@ import { Button, LineYellow } from '../Componet';
 
 export default function App() {
   const [state, setstate] = useState(0)
+  const deep =[1,2,5,5,654,64]
   //  "/AR-VR-Application-development.png";
   const onAutoplayTimeLeft = (s, time, progress) => {
     setstate(`${(1 + (100 * (1 - progress)))}%`)
   };
   return (
 
-    <HedSlid className='ds'>
+    <HedSlid>
       <Swiper
         spaceBetween={30}
         effect={'fade'}
@@ -35,46 +36,23 @@ export default function App() {
         onAutoplayTimeLeft={onAutoplayTimeLeft}
         className="mySwiper relative"
       >
-
-        <SwiperSlide className='clas'>
-          <div className="flex items-center overflow-hidden max-w-[940px] px-5 mx-auto h-full">
-            <div className="">
-              <div className="lineYellow">
-                <LineYellow></LineYellow>
+        {
+          deep.map((key) => (
+            <SwiperSlide className='clas'>
+              <div className="flex items-center overflow-hidden max-w-[940px] px-5 mx-auto h-full">
+                <div className="">
+                  <div className="lineYellow">
+                    <LineYellow className="mb-[26px] w-1/2 h-[6px]"></LineYellow>
+                  </div>
+                  <div className="text-white md:leading-[62px] sm:leading-[50px] leading-[30px] md:text-[64px] sm:text-[45px] text-[28px]    anmiat font-bold">Elevating <br /> realities with<br /> quality</div>
+                  <div className="btn-hed mt-[118px] ">
+                    <Button>Let's talk</Button>
+                  </div>
+                </div>
               </div>
-              <div className="text-white leading-[62px] text-[64px] anmiat font-bold">Elevating <br /> realities with<br /> quality</div>
-              <div className="btn-hed mt-[118px] ">
-                <Button>Let's talk</Button>
-              </div>
-            </div>
-          </div>
-        </SwiperSlide>
-        <SwiperSlide className='clas'>
-          <div className="flex items-center overflow-hidden max-w-[940px] px-5 mx-auto h-full">
-            <div className="">
-              <div className="lineYellow">
-                <LineYellow></LineYellow>
-              </div>
-              <div className="text-white leading-[62px] text-[64px] anmiat font-bold">Elevating <br /> realities with<br /> quality</div>
-              <div className="btn-hed mt-[118px] ">
-                <Button>Let's talk</Button>
-              </div>
-            </div>
-          </div>
-        </SwiperSlide>
-        <SwiperSlide className='clas'>
-          <div className="flex items-center overflow-hidden max-w-[940px] px-5 mx-auto h-full">
-            <div className="">
-              <div className="lineYellow">
-                <LineYellow></LineYellow>
-              </div>
-              <div className="text-white leading-[62px] text-[64px] anmiat font-bold">Elevating <br /> realities with<br /> quality</div>
-              <div className="btn-hed mt-[118px] ">
-                <Button>Let's talk</Button>
-              </div>
-            </div>
-          </div>
-        </SwiperSlide>
+            </SwiperSlide>
+          ))
+        }
 
 
         <div className="autoplay-progress " slot="container-end">
@@ -87,6 +65,27 @@ export default function App() {
 
 
 const HedSlid = styled.div`
+@media(prefers-reduced-motion: no-preference) {
+  animation: fede-out linear forwards;
+  animation-timeline: View();
+  /* animation-range: exit; */
+  /* animation-range:exit contain;  */
+  /* animation-range: exit -200px; */
+  /* animation-range: exit-crossing;  */
+  animation-range-start: contain;
+  animation-range-end: exit;
+
+  @keyframes fede-out {
+    from {
+      opacity: 1;
+    }
+
+    to {
+      opacity: 0;
+    }
+  }
+
+}
 .swiper {
   width: 100%;
   // max-height: 660px;
