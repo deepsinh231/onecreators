@@ -25,16 +25,17 @@ export default function Component() {
           <Sidebar.Collapse
             icon={HiShoppingBag}
             label="E-commerce"
+            className='transition-all transition-duration: 15000ms'
             renderChevronIcon={(theme, open) => {
               const IconComponent = open ? HiOutlineMinusSm : HiOutlinePlusSm;
 
               return <IconComponent aria-hidden className={twMerge(theme.label.icon.open[open ? 'on' : 'off'])} />;
             }}
           >
-            <Sidebar.Item className="justify-start" href="#">Products</Sidebar.Item>
-            <Sidebar.Item className="justify-start" href="#">Sales</Sidebar.Item>
-            <Sidebar.Item className="justify-start" href="#">Refunds</Sidebar.Item>
-            <Sidebar.Item className="justify-start" href="#">Shipping</Sidebar.Item>
+            <Sidebar.Item className="justify-start pl-5 transition-all transition-duration: 15000ms" href="#">Products</Sidebar.Item>
+            <Sidebar.Item className="justify-start pl-5 transition-all transition-duration: 15000ms" href="#">Sales</Sidebar.Item>
+            <Sidebar.Item className="justify-start pl-5 transition-all transition-duration: 15000ms" href="#">Refunds</Sidebar.Item>
+            <Sidebar.Item className="justify-start pl-5 transition-all transition-duration: 15000ms" href="#">Shipping</Sidebar.Item>
           </Sidebar.Collapse>
           <Sidebar.Item className="justify-start" href="#" icon={HiInbox}>
             Inbox
