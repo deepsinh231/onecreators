@@ -38,6 +38,7 @@
 .Looking-front {
   font-size: clamp(1.5rem, 7.5vw, 3rem);
 }
+
 .Looking-front1 {
   font-size: clamp(1.5rem, 3.1vw, 3rem);
 }
@@ -49,6 +50,7 @@
   transition: all 0.5s;
 
 }
+
 .btn-proime-1 span::before {
   z-index: -1;
   content: "";
@@ -313,11 +315,14 @@ html::-webkit-scrollbar-thumb {
   font-size: 1.8rem;
 }
 
+.Navtog .nav-btn3{
+  color: black !important;
+}
+
 
 .Navtog div,
 .navtogs {
   display: flex;
-  align-items: center;
 }
 
 .Navtog .nav-btn {
@@ -328,15 +333,13 @@ html::-webkit-scrollbar-thumb {
 .Navtog .navtogs {
   position: fixed;
   top: 0;
-  right: -50%;
-  height: 100%;
-  width: 50%;
+  right: -100%;
+  width: 100%;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 1.5rem;
-  transition: 0.7s ease;
+  /* align-items: center; */
+  /* gap: 1.5rem; */
+  transition: 0.2s ease;
 }
 
 .Navtog .responsive_nav {
@@ -345,8 +348,8 @@ html::-webkit-scrollbar-thumb {
 
 .navtogs .nav-close-btn {
   position: absolute;
-  top: 2rem;
-  right: 2rem;
+  top: 1.5rem;
+  right: 2.5rem;
 }
 
 .dots-ser::after {
@@ -362,6 +365,17 @@ html::-webkit-scrollbar-thumb {
   transition: all 0.3s;
 }
 
+
+@media(max-width:1115px) {
+  .NavHideen {
+    display: none;
+  }
+
+  .pd-55 {
+    padding-inline: 10px;
+  }
+
+}
 
 @media(max-width:926px) {
   .youtub-v-h {

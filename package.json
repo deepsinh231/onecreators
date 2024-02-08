@@ -10,10 +10,17 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@emotion/react": "^11.11.3",
+    "@emotion/styled": "^11.11.0",
     "@headlessui/react": "^1.7.17",
     "@heroicons/react": "^2.1.1",
+    "@material/tooltip": "^14.0.0",
+    "@mui/icons-material": "^5.15.8",
+    "@mui/material": "^5.15.7",
+    "@mui/styled-engine-sc": "^6.0.0-alpha.15",
     "@react-icons/all-files": "^4.1.0",
     "bootstrap": "^5.3.2",
+    "flowbite-react": "^0.7.2",
     "react": "^18.2.0",
     "react-awesome-reveal": "^4.2.6",
     "react-bootstrap": "^2.9.1",
@@ -25,7 +32,7 @@
     "react-slick": "^0.29.0",
     "react-spring": "^9.7.3",
     "slick-carousel": "^1.8.1",
-    "styled-components": "^6.1.1",
+    "styled-components": "^6.1.8",
     "swiper": "^11.0.5"
   },
   "devDependencies": {

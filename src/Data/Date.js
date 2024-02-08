@@ -118,8 +118,58 @@ const Hedarlink = [
         ],
     },
 ]
+
+const CompanyOverview = [
+    {
+        "Overview": [
+            {
+                Name: "About Us",
+                link: "#"
+            },
+            {
+                Name: "Partnership and collaboration",
+                link: "#"
+            },
+            {
+                Name: "Careers",
+                link: "#"
+            },
+            {
+                Name: "Blogs",
+                link: "#"
+            },
+            {
+                Name: "Whitepapers",
+                link: "#"
+            },
+        ],
+    },
+]
+const CompanyOverview1 = [
+
+    {
+        Name: "About Us",
+        link: "#"
+    },
+    {
+        Name: "Projects",
+        link: "#"
+    },
+    {
+        Name: "Careers",
+        link: "#"
+    },
+    {
+        Name: "White papers",
+        link: "#"
+    },
+    {
+        Name: "Let's talk",
+        link: "#"
+    },
+]
 const imglogo = ["V", "W", "X", "Y", "Z", "A", "B", "C",
     "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N",
     "O", "P", "Q", "R", "S", "T", "U", "AA", "BB", "CC", "DD"]
-export { Foterlink, imglogo, Hedarlink }
+export { Foterlink, imglogo, CompanyOverview1, Hedarlink, CompanyOverview }
 
