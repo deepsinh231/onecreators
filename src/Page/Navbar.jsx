@@ -1,4 +1,3 @@
-
 import React, { useRef } from 'react'
 import { IoIosArrowUp } from "react-icons/io";
 import { FaTimes, FaBars } from "react-icons/fa";
@@ -28,7 +27,7 @@ export default function Navbar() {
     return (
         <>
             <header id="header-nav" className='bg-black z-50 relative'>
-                <Container className="px-1">
+                <div className="px-1">
                     <div className="flex items-center  py-6 justify-between">
                         <div className="">
                             <a href="#">
@@ -38,7 +37,7 @@ export default function Navbar() {
 
                         <main className="main-class text-white md:block hidden">
                             <ul>
-                                <li className="inline-block hovar-drop-nav">
+                                <li className="inline-block hovar-drop-nav ">
                                     <a className="px-4 py-10 hover:text-Darkgrye-1 text-sm font-medium" href="#">Company <IoIosArrowUp className='inline-block navlogo' /></a>
                                     <div className="data-class-list dark:bg-slate-900 dark:text-white text-black bg-white">
                                         <Container className="px-6 grid grid-cols-1 gap-10 py-6 lg:py-8 lg:grid-cols-4 sm:grid-cols-2">
@@ -118,7 +117,7 @@ export default function Navbar() {
                             </button>
                         </div>
                     </div>
-                </Container>
+                </div>
 
             </header>
         </>

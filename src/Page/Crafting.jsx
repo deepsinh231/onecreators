@@ -3,7 +3,7 @@ import { Container, Voyage } from '../Componet'
 
 export default function Crafting() {
     return (
-        <div className="dark:bg-black lg:pb-28 mb-10  bg-white">
+        <div className="dark:bg-black pt-10 md:pt-[5rem] lg:pb-28 mb-10  bg-white">
             <Container>
                 <div className="md:w-5/6 lg:mb-6 mb-0">
                     <h1 className='dark:text-white py-2 md:w-2/3 stext-black Looking-front font-bold leading-tight'>Crafting success through our voyage</h1>

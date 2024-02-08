@@ -5,14 +5,16 @@ import 'swiper/css/pagination';
 import { Autoplay, Scrollbar } from 'swiper/modules';
 import { imglogo } from '../Data/Date'
 import { Container } from '../Componet';
+import styled from 'styled-components';
+
 
 export default function Section2() {
 
     return (
-        <div className="dark:bg-black py-16 bg-white">
+        <div className="dark:bg-black py-8 lg:py-16 bg-white">
             <Container>
-                <div className="md:w-5/6 w-full mb-6">
-                    <h1 className='dark:text-white py-2 stext-black Looking-front font-bold leading-tight'>Design & technology solutions for startups & enterprises</h1>
+                <div className="md:w-5/6 w-full mb-6 md:mb-9">
+                    <h1 className='dark:text-white py-2 stext-black Looking-front1 font-bold leading-tight'>Design & technology solutions for startups & enterprises</h1>
                     <p className='text-lg md:text-xl font-normal md:w-3/4 w-full pb-4 dark:text-white text-black'>We deliver sustainable and futuristic design and technology
                         solutions for startups and Enterprises.</p>
                 </div>
@@ -30,7 +32,7 @@ export default function Section2() {
                         <dd className="text-black md:pt-1 font-semibold text-lg dark:text-Darkgrye-2">Awards</dd>
                     </div>
                 </div>
-                <div className="mt-16">
+                <Contaisns className="mt-16">
                     <Swiper
                         effect="fade"
                         slidesPerView={3}
@@ -81,8 +83,55 @@ export default function Section2() {
                             </div>
                         </SwiperSlide>
                     </Swiper>
-                </div>
+                </Contaisns>
             </Container >
         </div >
     )
 }
+
+const Contaisns = styled.div`
+  .swiper {
+    width: 100%;
+    height: 100%;
+  }
+  
+  .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #fff;
+  
+    /* Center slide text vertically */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  
+  .append-buttons {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .append-buttons button {
+    display: inline-block;
+    cursor: pointer;
+    border: 1px solid #007aff;
+    color: #007aff;
+    text-decoration: none;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin: 0 10px;
+    font-size: 13px;
+  }
+  .swiper-pagination{
+    display: none;
+  } 
+  
+  `

@@ -2,74 +2,151 @@ import React from 'react'
 import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
 import 'swiper/css/pagination';
-import { Autoplay,Scrollbar } from 'swiper/modules';
+import { Autoplay, Scrollbar, Pagination } from 'swiper/modules';
+import { FaSlideshare, FaAngleRight } from "react-icons/fa6";
+import "../Page/styles.css";
+import styled from 'styled-components';
+
+
 
 
 export default function Swiper_Servi({
-    className
+  className
 }) {
-    return (
-        <Swiper
-            effect="fade"
-            slidesPerView={1}
-            spaceBetween={10}
-            loop={true}
-            autoplay={{
-                delay: 5000,
-                disableOnInteraction: false,
-              }}
-            pagination={{
-                clickable: true,
-            }}
-            breakpoints={{
-                640: {
-                    slidesPerView: 6,
-                    spaceBetween: 10,
-                },
-                768: {
-                    slidesPerView: 7,
-                    spaceBetween: 12,
-                },
-                1024: {
-                    slidesPerView: 8,
-                    spaceBetween: 13,
-                },
-                1200: {
-                    slidesPerView: 10,
-                    spaceBetween: 13,
-                },
-                1300: {
-                    slidesPerView: 4,
-                    spaceBetween: 1,
-                },
-                1700: {
-                    slidesPerView: 8,
-                    spaceBetween: 13,
-                },
-                1800: {
-                    slidesPerView: 9,
-                    spaceBetween: 13,
-                },
-                1900: {
-                    slidesPerView: 10,
-                    spaceBetween: 13,
-                },
-            }}
-            modules={[Scrollbar,Autoplay]}
-            className={`mySwiper ${className}`}
-        >
-            <SwiperSlide className='w-[100px] h-[330px]'><img className='w-full pr-[39px]' src={window.location.origin + '/Our services img.webp'} alt="" /></SwiperSlide>
-            <SwiperSlide className='w-[100px] h-[330px]'><img className='w-full pr-[39px]' src={window.location.origin + '/Our services img.webp'} alt="" /></SwiperSlide>
-            <SwiperSlide className='w-[100px] h-[330px]'><img className='w-full pr-[39px]' src={window.location.origin + '/Our services img.webp'} alt="" /></SwiperSlide>
-            <SwiperSlide className='w-[100px] h-[330px]'><img className='w-full pr-[39px]' src={window.location.origin + '/Our services img.webp'} alt="" /></SwiperSlide>
-            <SwiperSlide className='w-[100px] h-[330px]'><img className='w-full pr-[39px]' src={window.location.origin + '/Our services img.webp'} alt="" /></SwiperSlide>
-            <SwiperSlide className='w-[100px] h-[330px]'><img className='w-full pr-[39px]' src={window.location.origin + '/Our services img.webp'} alt="" /></SwiperSlide>
-            <SwiperSlide className='w-[100px] h-[330px]'><img className='w-full pr-[39px]' src={window.location.origin + '/Our services img.webp'} alt="" /></SwiperSlide>
-            <SwiperSlide className='w-[100px] h-[330px]'><img className='w-full pr-[39px]' src={window.location.origin + '/Our services img.webp'} alt="" /></SwiperSlide>
-            <SwiperSlide className='w-[100px] h-[330px]'><img className='w-full pr-[39px]' src={window.location.origin + '/Our services img.webp'} alt="" /></SwiperSlide>
-            <SwiperSlide className='w-[100px] h-[330px]'><img className='w-full pr-[39px]' src={window.location.origin + '/Our services img.webp'} alt="" /></SwiperSlide>
-            <SwiperSlide className='w-[100px] h-[330px]'><img className='w-full pr-[39px]' src={window.location.origin + '/Our services img.webp'} alt="" /></SwiperSlide>
-            <SwiperSlide className='w-[100px] h-[330px]'><img className='w-full pr-[39px]' src={window.location.origin + '/Our services img.webp'} alt="" /></SwiperSlide>
-        </Swiper>
-    )
+  const col = []
+  for (let index = 0; index < 20; index++) {
+    const element = col.push(index);
+  }
+  return (
+    <Contain>
+      <Swiper
+        effect="fade"
+        slidesPerView={'auto'}
+        spaceBetween={10}
+        loop={true}
+        mousewheel={true}
+        autoplay={{
+          delay: 5000,
+          disableOnInteraction: false,
+          pauseOnMouseEnter: true,
+        }}
+        pagination={{
+          clickable: true,
+        }}
+        modules={[Scrollbar, Pagination, Autoplay]}
+        className={`mySwiper`}
+      >
+        {col.map((key) => (
+          <SwiperSlide key={key} className='relative justify-start flex-col card-ser '>
+            <img className='absolute -z-10' src={window.location.origin + `/Our_services_img.webp`} alt="" />
+            <div className="pd-10s px-10 py-5">
+              <div className="icon py-[20px] relative">
+                <span className='dots-ser'></span>
+                <FaSlideshare className='text-white text-[3.4rem] relative z-[2]' />
+              </div>
+              <p className='text-white text-fots pb-5 text-2xl sm:pb-10 font-semibold'>Communication design</p>
+              <div className="text-white">
+              </div>
+              <div>
+                <a href="/" className='btn-ser'><p className='abc12'>Read&nbsp;more</p>&nbsp;<FaAngleRight className='svgIcon' /></a>
+              </div>
+            </div>
+          </SwiperSlide>
+        ))}
+
+      </Swiper>
+    </Contain>
+  )
 }
+
+const Contain = styled.div`
+.card-ser:hover .dots-ser::after {
+    transform: translateX(-30px) translateY(-50px);
+  }
+  
+  .card-ser {
+    background-color: rgba(0, 0, 0, 0.363);
+    // height: 330px;
+    // width: 290px;
+    padding: 20px 0;
+
+  }
+  
+  .card-ser:hover {
+    background-color:black;
+  }
+  .card-ser:hover {
+    background-color:black;
+  }
+  .card-ser:hover .abc12 {
+    width: auto;
+    color: white;
+  }
+.swiper {
+    width: 140%;
+    height: 100%;
+}
+.swiper-wrapper{
+      width: 150%;
+  }
+  @media(max-width:864px) {
+    .swiper {
+        width: 170%;
+    }
+    .text-fots{
+        font-size:20px
+    }
+    
+  }
+  @media(max-width:723px) {
+    .swiper {
+        width: 200%;   
+    }
+    .pd-10s{
+        padding:10px 20px;
+    }
+    .text-fots{
+        font-size:16px
+    }
+  }
+  @media(max-width:723px) {
+    .swiper {
+        width: 200%;
+    }
+  }
+  @media(max-width:523px) {
+    .swiper {
+        width: 230%;
+    }
+  }
+  @media(max-width:423px) {
+    .swiper {
+        width: 250%;
+    }
+  }
+  @media(max-width:336px) {
+    .swiper {
+        width: 400%;
+    }
+  }
+  .swiper-slide {
+    font-size: 18px;  
+    display: flex;
+    justify-content: center;
+  }
+  
+  .swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .swiper-slide {
+    width: 15%;
+  }
+
+  .swiper-pagination {
+    display:none;
+  }
+  
+`;

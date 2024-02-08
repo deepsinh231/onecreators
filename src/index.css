@@ -36,7 +36,10 @@
 }
 
 .Looking-front {
-  font-size: clamp(1.5rem, 3.5vw, 3rem);
+  font-size: clamp(1.5rem, 7.5vw, 3rem);
+}
+.Looking-front1 {
+  font-size: clamp(1.5rem, 3.1vw, 3rem);
 }
 
 .btn-proime-1 {
@@ -46,8 +49,6 @@
   transition: all 0.5s;
 
 }
-
-
 .btn-proime-1 span::before {
   z-index: -1;
   content: "";
@@ -189,6 +190,7 @@ html::-webkit-scrollbar-thumb {
   position: absolute;
   display: none;
   width: 100%;
+  top: 51px;
   left: 0;
   padding: 15px 10px;
   margin-top: 36px;
@@ -245,55 +247,51 @@ html::-webkit-scrollbar-thumb {
   height: 518px;
 }
 
-
-@media(max-width:926px) {
-  .youtub-v-h {
-    height: 450px;
-  }
-
+/*  */
+.btn-ser {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  padding: 10px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition-duration: 0.3s;
+  overflow: hidden;
+  position: relative;
+  background: rgba(255, 255, 255, 0.13);
 }
 
-@media(max-width:840px) {
-  .youtub-v-h {
-    height: 400px;
-  }
+.btn-ser p {
+  width: 0;
+  overflow: hidden;
 }
 
-@media(max-width:840px) {
-  .youtub-v-h {
-    height: 400px;
-  }
+.svgIcon {
+  width: 12px;
+  transition-duration: 0.3s;
 }
 
-@media(max-width:718px) {
-  .youtub-v-h {
-    height: 350px;
-  }
+.svgIcon path {
+  fill: white;
 }
 
-@media(max-width:635px) {
-  .youtub-v-h {
-    height: 300px;
-  }
+.card-ser:hover .btn-ser {
+  width: 140px;
+  border-radius: 50px;
+  transition-duration: 0.3s;
+  background-color: #EB1C24;
+  align-items: center;
 }
 
-@media(max-width:540px) {
-  .youtub-v-h {
-    height: 250px;
-  }
+.btn-ser .abc12 {
+  color: white;
 }
 
-@media(max-width:460px) {
-  .youtub-v-h {
-    height: 200px;
-  }
-}
+/*  */
 
-@media(max-width:370px) {
-  .youtub-v-h {
-    height: 150px;
-  }
-}
 
 
 .Navtog {
@@ -349,4 +347,67 @@ html::-webkit-scrollbar-thumb {
   position: absolute;
   top: 2rem;
   right: 2rem;
+}
+
+.dots-ser::after {
+  content: "";
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #EB1C24;
+  z-index: 1;
+  left: 25px;
+  bottom: 5px;
+  transition: all 0.3s;
+}
+
+
+@media(max-width:926px) {
+  .youtub-v-h {
+    height: 450px;
+  }
+
+}
+
+@media(max-width:840px) {
+  .youtub-v-h {
+    height: 400px;
+  }
+}
+
+@media(max-width:840px) {
+  .youtub-v-h {
+    height: 400px;
+  }
+}
+
+@media(max-width:718px) {
+  .youtub-v-h {
+    height: 350px;
+  }
+}
+
+@media(max-width:635px) {
+  .youtub-v-h {
+    height: 300px;
+  }
+}
+
+@media(max-width:540px) {
+  .youtub-v-h {
+    height: 250px;
+  }
+}
+
+@media(max-width:460px) {
+  .youtub-v-h {
+    height: 200px;
+  }
+}
+
+@media(max-width:370px) {
+  .youtub-v-h {
+    height: 150px;
+  }
 }

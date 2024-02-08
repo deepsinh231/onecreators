@@ -8,6 +8,7 @@ import Crafting from './Page/Crafting.jsx'
 import Services from './Page/Services.jsx'
 import Section2 from './Page/Section2.jsx'
 import Navbar from './Page/Navbar.jsx'
+import Header from './Page/Header.jsx'
 
 
 export default function App() {
@@ -21,6 +22,7 @@ export default function App() {
         Dark Btn
       </button>
       <Navbar></Navbar>
+      <Header></Header>
       <Section2></Section2>
       <Services></Services>
       <Crafting></Crafting>

@@ -2,9 +2,9 @@ import React from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
 import 'swiper/css/pagination';
-import './styles.css';
 import { Scrollbar } from 'swiper/modules';
 import { Container } from '../Componet';
+import './styles.css';
 
 export default function App() {
     return (
