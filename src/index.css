@@ -424,8 +424,14 @@ html::-webkit-scrollbar-thumb {
 
 .anmiat {
   animation: anmiat 0.5s linear;
-  
+
 }
+
+.NavHideens {
+  display: none;
+}
+
+
 
 @keyframes anmiat {
   0% {
@@ -437,6 +443,9 @@ html::-webkit-scrollbar-thumb {
   }
 }
 
+
+
+
 @media(max-width:1290px) {
   .pd-55 {
     padding-inline: 10px;
@@ -446,6 +455,10 @@ html::-webkit-scrollbar-thumb {
 @media(max-width:1115px) {
   .NavHideen {
     display: none;
+  }
+
+  .NavHideens {
+    display: block;
   }
 }
 
@@ -462,11 +475,6 @@ html::-webkit-scrollbar-thumb {
   }
 }
 
-@media(max-width:840px) {
-  .youtub-v-h {
-    height: 400px;
-  }
-}
 
 @media(max-width:718px) {
   .youtub-v-h {

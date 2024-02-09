@@ -8,10 +8,15 @@ import { GrFacebookOption, GrLinkedin, GrTwitter } from "react-icons/gr";
 
 export default function Navbar() {
     const navRef = useRef();
-
     const showNavbar = () => {
         navRef.current.classList.toggle(
             "responsive_nav"
+        );
+    };
+    const navRefs = useRef();
+    const showNavbars = () => {
+        navRef.current.classList.toggle(
+            "responsive_navs"
         );
     };
     const Datekey = []
@@ -102,7 +107,7 @@ export default function Navbar() {
                         <div className="NavHideen"></div>
                         <div className="NavHideen"></div>
                         <div className="NavHideen"></div>
-                        <div className="Navtog">
+                        <div className="Navtog NavHideen">
                             <nav className='bg-white navtogs' ref={navRef}>
                                 <div className="datacala"></div>
                                 <div className="dtacal">
@@ -147,6 +152,54 @@ export default function Navbar() {
                             <button
                                 className="nav-btn"
                                 onClick={showNavbar}>
+                                <FaBars />
+                            </button>
+                        </div>
+                        <div className="Navtog NavHideens">
+                            <nav className='bg-white navtogs' ref={navRefs}>
+                                <div className="datacala"></div>
+                                <div className="dtacal">
+                                    <div className="flex px-28 flex-col pt-[6.4rem] justify-start">
+                                        <img className='w-48 mr-auto ' src={window.location.origin + "/Asset-1.png"} alt="Logo" />
+                                        <p className='pt-10 mr-auto w-4/5 text-[#666666] font-[Montserrat] text-lg'>One Creators has excelled in diverse design solutions, including game development, software, web, and mobile app development, advertising, and communication design since 2013</p>
+                                        <div className="Manu-Cop text-start pt-8">
+                                            <div >
+                                                <ul className="mr-auto">
+                                                    {
+                                                        CompanyOverview1.map((key, id) => (
+                                                            <li key={key["Name"]} className="mb-2 py-1">
+                                                                <a href={key["link"]} className="hover:ml-3 transition-all 
+                                                            transition-duration:200ms hover:text-Darkgrye-1 text-[26px] font-normal py-2">{key["Name"]}</a>
+                                                            </li>
+                                                        ))
+                                                    }
+                                                </ul>
+                                            </div >
+                                        </div>
+                                        <div className="conte-icon">
+                                        </div>
+                                        <div className="flex">
+                                            <a href="" className="rounded-full transition ease-in-out duration-500 my-5 ml-0 mr-3 hover:bg-Darkgrye-1 text-Darkgrye-5 hover:text-white p-2 hover:border-transparent border">
+                                                <GrFacebookOption className=' text-3xl ' />
+                                            </a>
+                                            <a href="" className="rounded-full my-5 mx-3 transition ease-in-out duration-500 hover:bg-Darkgrye-1 text-Darkgrye-5 hover:text-white p-2 hover:border-transparent border">
+                                                <GrLinkedin className=' text-3xl ' />
+                                            </a>
+                                            <a href="" className="rounded-full my-5 mx-3 hover:bg-Darkgrye-1 text-Darkgrye-5 transition ease-in-out duration-500 hover:text-white p-2 hover:border-transparent border">
+                                                <GrTwitter className=' text-3xl ' />
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <button
+                                        className="nav-btn nav-btn3 nav-close-btn"
+                                        onClick={showNavbar}>
+                                        <FaTimes />
+                                    </button>
+                                </div>
+                            </nav>
+                            <button
+                                className="nav-btn"
+                                onClick={showNavbars}>
                                 <FaBars />
                             </button>
                         </div>
