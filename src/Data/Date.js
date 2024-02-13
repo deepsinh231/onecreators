@@ -3,19 +3,19 @@ const Foterlink = [
         "Design Solution": [
             {
                 Name: "UX Research",
-                link: "#"
+                link: "/service/ux-research"
             },
             {
                 Name: "UX / UI Design",
-                link: "#"
+                link: "/service/ux-ui-design"
             },
             {
                 Name: "Design Audit",
-                link: "#"
+                link: "/service/design-audit/"
             },
             {
                 Name: "Usability Testing",
-                link: "#"
+                link: "/service/usability-testing"
             },
         ],
     },
@@ -23,23 +23,23 @@ const Foterlink = [
         "Creative & Advertising": [
             {
                 Name: "Brand design",
-                link: "#"
+                link: "/service/branding-design"
             },
             {
                 Name: "Product gesign",
-                link: "#"
+                link: "/service/product-design"
             },
             {
                 Name: "Communication design",
-                link: "#"
+                link: "/service/communication-design"
             },
             {
                 Name: "Animation",
-                link: "#"
+                link: "/service/animation"
             },
             {
                 Name: "SCO & Digital marketing",
-                link: "#"
+                link: "/service/digital-marketing"
             },
         ],
     },
@@ -47,27 +47,27 @@ const Foterlink = [
         "Application development": [
             {
                 Name: "Mobile application",
-                link: "#"
+                link: "/service/mobile-application"
             },
             {
                 Name: "Web application",
-                link: "#"
+                link: "/service/web-application"
             },
             {
                 Name: "E-Commerce",
-                link: "#"
+                link: "/service/e-commerce"
             },
             {
                 Name: "Enterprise application",
-                link: "#"
+                link: "/service/enterprise-application"
             },
             {
                 Name: "Custom application",
-                link: "#"
+                link: "/service/custom-application"
             },
             {
                 Name: "AR/VR application",
-                link: "#"
+                link: "/service/ar-vr-application"
             },
         ],
     },
@@ -75,72 +75,51 @@ const Foterlink = [
         "Game development": [
             {
                 Name: "Game art",
-                link: "#"
+                link: "/service/game-art"
             },
             {
                 Name: "Unreal",
-                link: "#"
+                link: "/service/unreal-game-development"
             },
             {
                 Name: "Unity",
-                link: "#"
+                link: "/service/unity-game-development"
             },
             {
                 Name: "AR/VR",
-                link: "#"
+                link: "/service/vr-vr-game-development"
             },
             {
                 Name: "Mobile",
-                link: "#"
+                link: "/service/mobile-game-development"
             }
         ],
     }
 ]
-const Hedarlink = [
-    {
-        "Design Solution": [
-            {
-                Name: "UX Research",
-                link: "#"
-            },
-            {
-                Name: "UX / UI Design",
-                link: "#"
-            },
-            {
-                Name: "Design Audit",
-                link: "#"
-            },
-            {
-                Name: "Usability Testing",
-                link: "#"
-            },
-        ],
-    },
-]
+
 
 const CompanyOverview = [
     {
         "Overview": [
             {
                 Name: "About Us",
-                link: "#"
+                link: "/about-us"
             },
             {
                 Name: "Partnership and collaboration",
-                link: "#"
+                link: "/partnership-and-collaboration"
             },
             {
                 Name: "Careers",
-                link: "#"
+                link: "/careers"
             },
             {
                 Name: "Blogs",
-                link: "#"
+                link: "/blogs"
             },
             {
                 Name: "Whitepapers",
-                link: "#"
+                link: "/whitepapers"
             },
         ],
     },
@@ -149,27 +128,27 @@ const CompanyOverview1 = [
 
     {
         Name: "About Us",
-        link: "#"
+        link: "/about-us"
     },
     {
         Name: "Projects",
-        link: "#"
+        link: "/projects"
     },
     {
         Name: "Careers",
-        link: "#"
+        link: "/careers"
     },
     {
         Name: "White papers",
-        link: "#"
+        link: "/whitepapers"
     },
     {
         Name: "Let's talk",
-        link: "#"
+        link: "/lets-talk"
     },
 ]
 const imglogo = ["V", "W", "X", "Y", "Z", "A", "B", "C",
     "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N",
     "O", "P", "Q", "R", "S", "T", "U", "AA", "BB", "CC", "DD"]
-export { Foterlink, imglogo, CompanyOverview1, Hedarlink, CompanyOverview }
+export { Foterlink, imglogo, CompanyOverview1,  CompanyOverview }
 

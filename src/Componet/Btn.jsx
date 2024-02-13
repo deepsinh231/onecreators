@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 export default function Button({
     children,
@@ -6,12 +7,12 @@ export default function Button({
     type = "button",
     bgcolor = "bg-Darkgrye-1",
     textcolor = "text-white",
-    href = "#",
+    to = "/lets-talk/",
     ...props
 }) {
-    return (<a href={href} type={type} className={`btn-proime-1  px-11 py-3 text-base font-bold border-2 border-Darkgrye-1 ${bgcolor} ${textcolor} ${className}`} {...props}>
+    return (<Link to={to} type={type} className={`btn-proime-1  px-11 py-3 text-base font-bold border-2 border-Darkgrye-1 ${bgcolor} ${textcolor} ${className}`} {...props}>
         <span>{children}</span>
-    </a>)
+    </Link>)
 };
 
 

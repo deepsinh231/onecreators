@@ -6,6 +6,7 @@ import { Autoplay, Scrollbar, Pagination } from 'swiper/modules';
 import { FaSlideshare, FaAngleRight } from "react-icons/fa6";
 import "../Page/styles.css";
 import styled from 'styled-components';
+import { Link } from 'react-router-dom';
 
 
 
@@ -48,7 +49,7 @@ export default function Swiper_Servi({
               <div className="text-white">
               </div>
               <div>
-                <a href="/" className='btn-ser'><p className='abc12'>Read&nbsp;more</p>&nbsp;<FaAngleRight className='svgIcon' /></a>
+                <Link to="/" className='btn-ser'><p className='abc12'>Read&nbsp;more</p>&nbsp;<FaAngleRight className='svgIcon' /></Link>
               </div>
             </div>
           </SwiperSlide>

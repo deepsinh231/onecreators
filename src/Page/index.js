@@ -1,0 +1,15 @@
+import Crafting from './Crafting';
+import CrossIndustry from './CrossIndustry';
+import Dele from './Dele';
+import Expertsglobe from './Expertsglobe';
+import Footer from './Footer';
+import Header from './Header';
+import HedaAndFunt from './HedaAndFunt';
+import Navbar from './Navbar';
+import Section2 from './Section2';
+import Sectiondiscuss from './Sectiondiscuss';
+import Services from './Services';
+import Swiper from './Swiper';
+import Technologyparadigm from './Technologyparadigm';
+
+export { Navbar, Dele, Expertsglobe, Section2, Footer, Technologyparadigm, Swiper, Services, Sectiondiscuss, Header, HedaAndFunt, Crafting, CrossIndustry }

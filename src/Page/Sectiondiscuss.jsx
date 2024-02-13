@@ -1,5 +1,5 @@
 import React from 'react'
-import { Button ,Container} from '../Componet/index';
+import { Button, Container } from '../Componet/index';
 
 export default function Sectiondiscuss() {
     return (
@@ -9,7 +9,7 @@ export default function Sectiondiscuss() {
                     <h2 className='Looking-front pb-1 font-bold text-wrap leading-snug'>Looking to discuss a project?</h2>
                     <p className='text-xl font-medium pb-4'>Building your vision with our expertise.</p>
                     <div className="pt-6">
-                        <Button className="">Let's talk</Button>
+                        <Button>Let's talk</Button>
                     </div>
 
                 </Container>

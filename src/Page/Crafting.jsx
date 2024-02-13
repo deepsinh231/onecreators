@@ -1,5 +1,6 @@
 import React from 'react'
 import { Container, Voyage } from '../Componet'
+import { Link } from 'react-router-dom'
 
 export default function Crafting() {
     return (
@@ -11,15 +12,15 @@ export default function Crafting() {
                 </div>
                 <div className="lg:pt-10 pt-7 md:w-5/6 sm:w-2/3 w-full ">
                     <div className="grid grid-cols-3 sm:grid-cols-4 md:sm:grid-cols-3 gap-2 sm:gap-4 md:gap-5 lg:gap-8 ">
-                        <Voyage href="#" title="Application devlopment" img="/Ninos-app-thum-22.webp" />
-                        <Voyage href="#" title="Application devlopment" img="/Music-App.webp" />
-                        <Voyage href="#" title="Application devlopment" img="/Thum-3.webp" />
-                        <Voyage href="#" title="Application devlopment" img="/Ninos-app-thum-2.webp" />
-                        <Voyage href="#" title="Application devlopment" img="/650px.webp" />
-                        <Voyage href="#" title="Application devlopment" img="/Thum-2.webp" />
+                        <Voyage to="/portfolio/ninos-preschool" title="Application devlopment" img="/Ninos-app-thum-22.webp" />
+                        <Voyage to="/portfolio/my-bok" title="Application devlopment" img="/Music-App.webp" />
+                        <Voyage to="/portfolio/united-care" title="Application devlopment" img="/Thum-3.webp" />
+                        <Voyage to="/portfolio/astral-legends" title="Astral legends game devlopment" img="/Ninos-app-thum-2.webp" />
+                        <Voyage to="/portfolio/czysty-foods-brand-product-design" title="Branding and product design" img="/650px.webp" />
+                        <Voyage to="/portfolio/twpa-foods" title="Product design" img="/Thum-2.webp" />
                     </div>
                     <p className="font-normal overflow-hidden pb-1 pt-8 text-lg  text-Darkgrye-1">
-                        <a className='hover-read pb-1 inline-block' href="#">View all</a></p>
+                        <Link className='hover-read pb-1 inline-block' to="/projects">View all</Link></p>
                 </div>
             </Container>
         </div>

@@ -1,15 +1,16 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 export default function Voyage({
-    href = "#",
+    to = "#",
     title,
     img
 }) {
     return (
         <div>
-            <a href={href} title={title} className='blur-11'>
+            <Link to={to} title={title} className='blur-11'>
                 <img className="h-full" title={title} src={window.location.origin + img} alt={title} />
-            </a>
+            </Link>
         </div>
     )
 }

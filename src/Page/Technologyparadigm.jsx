@@ -19,7 +19,7 @@ export default function Technologyparadigm() {
                             peregrf="In a world where design saturates every facet of our lives, standing out amidst the sea of visuals is no longer 
                             a luxury but a necessity."
                             a='Read blog'
-                            hrefs='#' />
+                            to='/designs-for-lasting-impact' />
                         <Card1
                             img="/Merging-reality-and-digital-fantasy.webp"
                             alt="XR OC"
@@ -27,7 +27,7 @@ export default function Technologyparadigm() {
                             Titeal="Merging reality and digital fantasy"
                             peregrf="Delve into a realm where reality converges with the digital, crafting immersive experiences that captivate and transform. "
                             a='Read paper'
-                            hrefs='#' />
+                            to='/merging-reality-and-digital-fantasy' />
                     </div>
                 </Container>
             </div>

@@ -1,8 +1,12 @@
 import React, { useRef } from 'react'
 import { IoIosArrowUp } from "react-icons/io";
 import { FaTimes, FaBars } from "react-icons/fa";
-import { Foterlink, Hedarlink, CompanyOverview, CompanyOverview1 } from '../Data/Date';
+import { Foterlink, CompanyOverview, CompanyOverview1 } from '../Data/Date';
 import { GrFacebookOption, GrLinkedin, GrTwitter } from "react-icons/gr";
+import { MdLocationOn } from "react-icons/md";
+import { IoCall } from "react-icons/io5";
+import { HiMail } from "react-icons/hi";
+import { Link } from 'react-router-dom';
 
 
 
@@ -23,10 +27,6 @@ export default function Navbar() {
     for (let index = 0; index < Foterlink.length; index++) {
         Datekey.push(Object.keys(Foterlink[index]))
     }
-    const Datekey2 = []
-    for (let index = 0; index < Hedarlink.length; index++) {
-        Datekey2.push(Object.keys(Hedarlink[index]))
-    }
     const Datekey3 = []
     for (let index = 0; index < CompanyOverview.length; index++) {
         Datekey3.push(Object.keys(CompanyOverview[index]))
@@ -39,9 +39,9 @@ export default function Navbar() {
                 <div className="max-w-7xl pd-55 mx-auto">
                     <div className="flex items-center  py-6 justify-between">
                         <div className="">
-                            <a href="#">
+                            <Link to="/">
                                 <img className="h-10 w-auto" src={window.location.origin + '/Logo-light.png'} alt="" />
-                            </a>
+                            </Link>
                         </div>
 
                         <main className="main-class NavHideen text-white">
@@ -60,7 +60,7 @@ export default function Navbar() {
                                                         <ul className="ml-3 dark:text-Darkgrye-3 text-Darkgrye-8 font-light">
                                                             {CompanyOverview[key][Datekey3[key]].map((keys, id) => (
                                                                 <li key={id} className="mb-4 py-1">
-                                                                    <a href={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</a>
+                                                                    <Link to={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</Link>
                                                                 </li>
                                                             ))}
                                                         </ul>
@@ -84,7 +84,7 @@ export default function Navbar() {
                                                         <ul className="ml-3 dark:text-Darkgrye-3 text-Darkgrye-8 font-light">
                                                             {Foterlink[key][Datekey[key]].map((keys, id) => (
                                                                 <li key={id} className="mb-4 py-1">
-                                                                    <a href={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</a>
+                                                                    <Link to={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</Link>
                                                                 </li>
                                                             ))}
                                                         </ul>
@@ -94,9 +94,9 @@ export default function Navbar() {
                                         </div>
                                     </div>
                                 </li>
-                                <li className="inline-block"><a className="p-4 hover:text-Darkgrye-1 text-sm font-medium" href="#">Projects</a>
+                                <li className="inline-block"><Link className="p-4 hover:text-Darkgrye-1 text-sm font-medium" to="/projects">Projects</Link>
                                 </li>
-                                <li className="inline-block"><a className="p-4 hover:text-Darkgrye-1 text-sm font-medium" href="#">Let’s talk</a>
+                                <li className="inline-block"><Link className="p-4 hover:text-Darkgrye-1 text-sm font-medium" to="/lets-talk">Let’s talk</Link>
                                 </li>
                             </ul>
                         </main>
@@ -120,25 +120,37 @@ export default function Navbar() {
                                                     {
                                                         CompanyOverview1.map((key, id) => (
                                                             <li key={key["Name"]} className="mb-2 py-1">
-                                                                <a href={key["link"]} className="hover:ml-3 transition-all 
-                                                            transition-duration:200ms hover:text-Darkgrye-1 text-[26px] font-normal py-2">{key["Name"]}</a>
+                                                                <Link to={key["link"]} className="hover:ml-3 transition-all 
+                                                            transition-duration:200ms hover:text-Darkgrye-1 text-[26px] font-normal py-2">{key["Name"]}</Link>
                                                             </li>
                                                         ))
                                                     }
                                                 </ul>
                                             </div >
                                         </div>
-                                        <div className="conte-icon">
+                                        <div className="conte-icon mt-10 mb-9 flex  items-center">
+                                            <div className="flex items-center pr-5 ">
+                                                <MdLocationOn className='mr-3  text-[18px] text-Darkgrye-1' />
+                                                <h4 className='hover:text-Darkgrye-1   text-[15px]'>India</h4>
+                                            </div>
+                                            <div className="flex items-center  hover:pl-2 transition-all pr-5 ">
+                                                <IoCall className='mr-3  text-[18px] text-Darkgrye-1' />
+                                                <h4 className='hover:text-Darkgrye-1   text-[15px]'><a href="tel:+919879758913">+91 9879 758 913</a></h4>
+                                            </div>
+                                            <div className="flex items-center hover:pl-2 transition-all  pr-5 ">
+                                                <HiMail className='mr-3  text-[18px] text-Darkgrye-1' />
+                                                <h4 className='hover:text-Darkgrye-1   text-[15px]'><a href="mailto:info@onecreators.in">info@onecreators.in</a></h4>
+                                            </div>
                                         </div>
                                         <div className="flex">
-                                            <a href="" className="rounded-full transition ease-in-out duration-500 my-5 ml-0 mr-3 hover:bg-Darkgrye-1 text-Darkgrye-5 hover:text-white p-2 hover:border-transparent border">
-                                                <GrFacebookOption className=' text-3xl ' />
+                                            <a href="https://www.facebook.com/onecreatorsinfotechsolutions/" className="rounded-full transition ease-in-out duration-500 my-5 ml-0 mr-3 hover:bg-Darkgrye-1 text-Darkgrye-5 hover:text-white p-2 hover:border-transparent border">
+                                                <GrFacebookOption className=' text-xl ' />
                                             </a>
-                                            <a href="" className="rounded-full my-5 mx-3 transition ease-in-out duration-500 hover:bg-Darkgrye-1 text-Darkgrye-5 hover:text-white p-2 hover:border-transparent border">
-                                                <GrLinkedin className=' text-3xl ' />
+                                            <a href="https://in.linkedin.com/company/onecreators" className="rounded-full my-5 mx-3 transition ease-in-out duration-500 hover:bg-Darkgrye-1 text-Darkgrye-5 hover:text-white p-2 hover:border-transparent border">
+                                                <GrLinkedin className=' text-xl ' />
                                             </a>
-                                            <a href="" className="rounded-full my-5 mx-3 hover:bg-Darkgrye-1 text-Darkgrye-5 transition ease-in-out duration-500 hover:text-white p-2 hover:border-transparent border">
-                                                <GrTwitter className=' text-3xl ' />
+                                            <a href="https://twitter.com/onecreatorsart" className="rounded-full my-5 mx-3 hover:bg-Darkgrye-1 text-Darkgrye-5 transition ease-in-out duration-500 hover:text-white p-2 hover:border-transparent border">
+                                                <GrTwitter className=' text-xl ' />
                                             </a>
                                         </div>
                                     </div>
@@ -155,6 +167,7 @@ export default function Navbar() {
                                 <FaBars />
                             </button>
                         </div>
+
                         <div className="Navtog NavHideens">
                             <nav className='bg-white navtogs' ref={navRefs}>
                                 <div className="datacala"></div>
@@ -166,7 +179,7 @@ export default function Navbar() {
                                             <div >
                                                 <ul className="mr-auto">
                                                     {
-                                                        CompanyOverview1.map((key, id) => (
+                                                        CompanyOverview1.map((key) => (
                                                             <li key={key["Name"]} className="mb-2 py-1">
                                                                 <a href={key["link"]} className="hover:ml-3 transition-all 
                                                             transition-duration:200ms hover:text-Darkgrye-1 text-[26px] font-normal py-2">{key["Name"]}</a>
@@ -175,19 +188,6 @@ export default function Navbar() {
                                                     }
                                                 </ul>
                                             </div >
-                                        </div>
-                                        <div className="conte-icon">
-                                        </div>
-                                        <div className="flex">
-                                            <a href="" className="rounded-full transition ease-in-out duration-500 my-5 ml-0 mr-3 hover:bg-Darkgrye-1 text-Darkgrye-5 hover:text-white p-2 hover:border-transparent border">
-                                                <GrFacebookOption className=' text-3xl ' />
-                                            </a>
-                                            <a href="" className="rounded-full my-5 mx-3 transition ease-in-out duration-500 hover:bg-Darkgrye-1 text-Darkgrye-5 hover:text-white p-2 hover:border-transparent border">
-                                                <GrLinkedin className=' text-3xl ' />
-                                            </a>
-                                            <a href="" className="rounded-full my-5 mx-3 hover:bg-Darkgrye-1 text-Darkgrye-5 transition ease-in-out duration-500 hover:text-white p-2 hover:border-transparent border">
-                                                <GrTwitter className=' text-3xl ' />
-                                            </a>
                                         </div>
                                     </div>
                                     <button
