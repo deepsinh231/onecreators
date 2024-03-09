@@ -2,7 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 
 export default function Button({
-    children,
+    children="Let's talk",
     className = '',
     type = "button",
     bgcolor = "bg-Darkgrye-1",

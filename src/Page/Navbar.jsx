@@ -47,7 +47,7 @@ export default function Navbar() {
                         <main className="main-class NavHideen text-white">
                             <ul>
                                 <li className="inline-block hovar-drop-nav ">
-                                    <a className="px-4 py-10 hover:text-Darkgrye-1 text-sm font-medium" href="#">Company <IoIosArrowUp className='inline-block navlogo' /></a>
+                                    <a className="px-4 py-8 hover:text-Darkgrye-1 text-sm font-medium" href="#">Company <IoIosArrowUp className='inline-block navlogo' /></a>
                                     <div className="data-class-list dark:bg-slate-900 dark:text-white text-black bg-white">
                                         <div className="px-6 max-w-7xl mx-auto grid grid-cols-1 gap-10 py-6 lg:py-8 lg:grid-cols-4 sm:grid-cols-2">
                                             {

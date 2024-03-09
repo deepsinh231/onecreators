@@ -416,10 +416,30 @@ html::-webkit-scrollbar-thumb {
 }
 
 .clas {
-  background-image: url('../public/AR-VR-Application-development.png');
+  /* background-image: url('../public/AR-VR-Application-development.png'); */
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
+}
+
+.a1 {
+  background-image: url('../public/Custom-app-devlopmen-One-creators.png');
+}
+
+.a2 {
+  background-image: url('../public/AR-VR-Application-development.png');
+}
+
+.a3 {
+  background-image: url('../public/OC-Game-design-solutions-offers.png');
+}
+
+.a4 {
+  background-image: url('../public/Design-for-s.png');
+}
+
+.a5 {
+  background-image: url('../public/Digital-Marketing_web.png');
 }
 
 .anmiat {

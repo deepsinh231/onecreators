@@ -38,7 +38,7 @@
 
 import { createBrowserRouter } from "react-router-dom";
 import { HedaAndFunt } from './Page'
-import { LandingPages, Error } from './App_Page'
+import { LandingPages, Service, Error, Uxresearch } from './App_Page'
 
 const router = createBrowserRouter([
   {
@@ -48,6 +48,14 @@ const router = createBrowserRouter([
       {
         path: '/',
         element: <LandingPages />,
+      },
+      {
+        path: 'service',
+        element: <Service />,
+      },
+      {
+        path: 'service/ux-research',
+        element: <Uxresearch />,
       },
       {
         path: "*",

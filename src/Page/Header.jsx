@@ -25,10 +25,10 @@ export default function App() {
         effect={'fade'}
         centeredSlides={true}
         loop={true}
-        // autoplay={{
-        //   delay: 5000,
-        //   disableOnInteraction: false,
-        // }}
+        autoplay={{
+          delay: 5000,
+          disableOnInteraction: false,
+        }}
         pagination={{
           clickable: true,
         }}
@@ -37,11 +37,25 @@ export default function App() {
         onAutoplayTimeLeft={onAutoplayTimeLeft}
         className="mySwiper relative"
       >
-        <SwiperSlide className='clas'>
+        <SwiperSlide className='clas a1'>
           <div className="flex items-center overflow-hidden max-w-[940px] px-5 mx-auto h-full">
             <div className="">
               <div className="lineYellow">
-                <LineYellow className="mb-[26px] w-1/2 h-[6px]"></LineYellow>
+                <LineYellow className="mb-[26px] max-w-[143px] h-[6px]"></LineYellow>
+              </div>
+              <div className="text-white md:leading-[62px] sm:leading-[50px] leading-[30px] md:text-[64px] sm:text-[45px] text-[28px] anmiat font-bold">Offering custom <br />
+                application <br /> development</div>
+              <div className="btn-hed mt-[118px] ">
+                <Button>Let's talk</Button>
+              </div>
+            </div>
+          </div>
+        </SwiperSlide>
+        <SwiperSlide className='clas a2'>
+          <div className="flex items-center overflow-hidden max-w-[940px] px-5 mx-auto h-full">
+            <div className="">
+              <div className="lineYellow">
+                <LineYellow className="mb-[26px] max-w-[143px] h-[6px]"></LineYellow>
               </div>
               <div className="text-white md:leading-[62px] sm:leading-[50px] leading-[30px] md:text-[64px] sm:text-[45px] text-[28px]    anmiat font-bold">Elevating <br /> realities with<br /> quality</div>
               <div className="btn-hed mt-[118px] ">
@@ -50,13 +64,45 @@ export default function App() {
             </div>
           </div>
         </SwiperSlide>
-        <SwiperSlide className='clas'>
+        <SwiperSlide className='clas a3'>
           <div className="flex items-center overflow-hidden max-w-[940px] px-5 mx-auto h-full">
             <div className="">
               <div className="lineYellow">
-                <LineYellow className="mb-[26px] w-1/2 h-[6px]"></LineYellow>
+                <LineYellow className="mb-[26px] max-w-[143px] h-[6px]"></LineYellow>
               </div>
-              <div className="text-white md:leading-[62px] sm:leading-[50px] leading-[30px] md:text-[64px] sm:text-[45px] text-[28px]    anmiat font-bold">Elevating <br /> realities with<br /> quality</div>
+              <div className="text-white md:leading-[62px] sm:leading-[50px] leading-[30px] md:text-[64px] sm:text-[45px] text-[28px] anmiat font-bold">Stunning <br />
+
+                games &amp; obsessive <br /> quality</div>
+              <div className="btn-hed mt-[118px] ">
+                <Button>Let's talk</Button>
+              </div>
+            </div>
+          </div>
+        </SwiperSlide>
+        <SwiperSlide className='clas a4'>
+          <div className="flex items-center overflow-hidden max-w-[940px] px-5 mx-auto h-full">
+            <div className="">
+              <div className="lineYellow">
+                <LineYellow className="mb-[26px] max-w-[143px] h-[6px]"></LineYellow>
+              </div>
+              <div className="text-white md:leading-[62px] sm:leading-[50px] leading-[30px] md:text-[64px] sm:text-[45px] text-[28px] anmiat font-bold">
+                Cross-Industry <br /> design solutions for <br /> sustainability</div>
+              <div className="btn-hed mt-[118px] ">
+                <Button>Let's talk</Button>
+              </div>
+            </div>
+          </div>
+        </SwiperSlide>
+        <SwiperSlide className='clas a5'>
+          <div className="flex items-center overflow-hidden max-w-[940px] px-5 mx-auto h-full">
+            <div className="">
+              <div className="lineYellow">
+                <LineYellow className="mb-[26px] max-w-[143px] h-[6px]"></LineYellow>
+              </div>
+              <div className="text-white md:leading-[62px] sm:leading-[50px] leading-[30px] md:text-[64px] sm:text-[45px] text-[28px] anmiat font-bold">
+                Bullish  <br />
+                digital <br />
+                marketing</div>
               <div className="btn-hed mt-[118px] ">
                 <Button>Let's talk</Button>
               </div>
