@@ -7,13 +7,12 @@ import { FaSlideshare, FaAngleRight } from "react-icons/fa6";
 import "../Page/styles.css";
 import styled from 'styled-components';
 import { Link } from 'react-router-dom';
+import { Our_services } from '../Data/Our_services';
 
 
 
 
-export default function Swiper_Servi({
-  className
-}) {
+export default function Swiper_Servi() {
   const col = []
   for (let index = 0; index < 20; index++) {
     const element = col.push(index);
@@ -37,19 +36,19 @@ export default function Swiper_Servi({
         modules={[Scrollbar, Pagination, Autoplay]}
         className={`mySwiper`}
       >
-        {col.map((key) => (
-          <SwiperSlide key={key} className='relative justify-start flex-col card-ser '>
-            <img className='absolute -z-10' src={window.location.origin + `/Our_services_img.webp`} alt="" />
+        {Our_services.map((key, index) => (
+          <SwiperSlide key={key.Our_services_Link + index} className='relative justify-start flex-col card-ser '>
+            <img className='absolute -z-10' title={key.Our_services_name} src={window.location.origin + key.Our_services_img} alt="" />
             <div className="pd-10s px-10 py-5">
               <div className="icon py-[20px] relative">
                 <span className='dots-ser'></span>
                 <FaSlideshare className='text-white text-[3.4rem] relative z-[2]' />
               </div>
-              <p className='text-white text-fots pb-5 text-2xl sm:pb-10 font-semibold'>Communication design</p>
+              <p className='text-white text-fots pb-5 text-2xl sm:pb-10 font-semibold'>{key.Our_services_name}</p>
               <div className="text-white">
               </div>
               <div>
-                <Link to="/" className='btn-ser'><p className='abc12'>Read&nbsp;more</p>&nbsp;<FaAngleRight className='svgIcon' /></Link>
+                <Link to={key.Our_services_Link} className='btn-ser'><p className='abc12'>Read&nbsp;more</p>&nbsp;<FaAngleRight className='svgIcon' /></Link>
               </div>
             </div>
           </SwiperSlide>

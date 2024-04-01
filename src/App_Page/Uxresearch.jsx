@@ -1,7 +1,17 @@
 import React from 'react'
-import { Container, ServiceHed, Swiper_Servi_2, Discoverexperience, Research, CroSS } from '../Componet'
+import { Container, ServiceHed, Swiper_Servi_2, Discoverexperience, Research, CroSS, Clients } from '../Componet'
+import { Sectiondiscuss } from '../Page'
 
 export default function Uxresearch() {
+    const HedServishname = [
+        {
+            HedConts: "User experience research services",
+            pregrs: `Discover customer needs with UX research. Expert insights for resonating products. Partner for elevated user experience, business growth.`
+        }
+    ]
+    const HedContdata = [
+        { HedCont: "Discover the secret to exceptional user experience", pregr: "Uncover invaluable insights and optimize user experiences with our leading-edge user experience research services." }
+    ]
     const UxresearchData = [
         { Heduser: "Usability testing", Paruser: "Enhance product UX with usability testing. Actionable insights for improvement." }
         , { Heduser: "Heuristic analysis", Paruser: "Expert analysis optimizes website/app for exceptional user experience." }
@@ -9,9 +19,6 @@ export default function Uxresearch() {
         , { Heduser: "Evolving trends", Paruser: "Innovative and emerging ideas service at One Creators – explore new possibilities and stay ahead of the curve." }
         , { Heduser: "User experience research", Paruser: "Refine UX with One Creators’ research service. Expert insights for user-centric optimization." }
         , { Heduser: "User culture exploration", Paruser: "Explore insights with One Creators’ User Culture. Optimize for user-centric experience." }
-    ]
-    const HedContdata = [
-        { HedCont: "Discover the secret to exceptional user experience", pregr: "Uncover invaluable insights and optimize user experiences with our leading-edge user experience research services." }
     ]
     const UXResearch = [
         { HedResearch: "Why choose ONE CREATORS for UX research?", PerResearch: "Crafting experiences that enhance your digital footprint and elevate your business with UX research services by ONE CREATORS." }
@@ -23,7 +30,7 @@ export default function Uxresearch() {
     ]
     return (
         <>
-            <ServiceHed HedCont="User experience research services" DitCont="Discover customer needs with UX research. Expert insights for resonating products. Partner for elevated user experience, business growth." />
+            <ServiceHed HedServishname={HedServishname} />
             <div className="overflow-hidden">
                 <Container>
                     <Swiper_Servi_2 />
@@ -31,7 +38,13 @@ export default function Uxresearch() {
             </div>
             <Discoverexperience HedContdata={HedContdata} UxresearchData={UxresearchData} />
             <Research UXResearch={UXResearch} UXResearchVlue={UXResearchVlue} />
-            <CroSS />
+            <div className="md:pt-16 pt-5 ">
+                <CroSS />
+            </div>
+            <div className="">
+                <Clients />
+            </div>
+            <Sectiondiscuss />
         </>
     )
 }

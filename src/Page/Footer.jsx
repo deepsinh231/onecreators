@@ -67,7 +67,7 @@ function Footer() {
                     <div className=" ">
                         <div className="footer-text lg:w-full md:text-left text-center">
                             <p className='text-Darkgrye-2 text-sm sm:text-base   dark:text-Darkgrye-3'>
-                                © {new Date().getFullYear()} One Creators Infotech Solutions
+                                © {new Date().getFullYear()} One Creators Infotech Solutions Pvt. Ltd.
                             </p>
                         </div>
                     </div>

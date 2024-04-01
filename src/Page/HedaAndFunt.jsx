@@ -9,7 +9,6 @@ export default function HedaAndFunt() {
             <main >
                 <Outlet />
             </main>
-
             <Footer />
         </div>
     )

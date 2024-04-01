@@ -12,4 +12,6 @@ import Services from './Services';
 import Swiper from './Swiper';
 import Technologyparadigm from './Technologyparadigm';
 
-export { Navbar, Dele, Expertsglobe, Section2, Footer, Technologyparadigm, Swiper, Services, Sectiondiscuss, Header, HedaAndFunt, Crafting, CrossIndustry }
+export { Navbar, Dele, Expertsglobe, Section2, 
+    Footer, Technologyparadigm, Swiper, Services, Sectiondiscuss, Header, 
+    HedaAndFunt, Crafting, CrossIndustry }

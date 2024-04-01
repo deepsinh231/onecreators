@@ -451,6 +451,13 @@ html::-webkit-scrollbar-thumb {
   display: none;
 }
 
+.BoxServices_Hover {
+  transition: all 0.5s;
+}
+
+.BoxServices_Hover:hover {
+  box-shadow: 0px 15px 41px 0px rgba(0,0,0,0.1);
+}
 
 
 @keyframes anmiat {

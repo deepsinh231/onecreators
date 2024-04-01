@@ -21,6 +21,7 @@ export default function CroSS() {
                         <Domainexpertise img="/Asset-12.svg" Name="Fintech" />
                         <Domainexpertise img="/Asset-13.svg" Name="Media & Entertainment" />
                         <Domainexpertise img="/Asset-10.svg" Name="Travel & Hospitality" />
+                        <Domainexpertise more="& more" />
                     </div>
 
                 </div>

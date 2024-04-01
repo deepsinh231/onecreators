@@ -12,5 +12,17 @@ import ServiceHed from "./ServiceHed.jsx"
 import Discoverexperience from "./Discoverexperience.jsx"
 import Research from "./Research.jsx"
 import CroSS from "./CroSS.jsx"
+import Clients from "./Clients.jsx"
+import DataClients from "./DataClients.jsx"
+import BandSlider from "./BandSlider.jsx"
+import Mobtailored from "./Mobtailored .jsx"
+import BoxServices from "./BoxServices  .jsx"
 
-export { Button, Swiper_Servi, CroSS, Research, Discoverexperience, Swiper_Servi_2, Line, LineYellow, LineRed, Domainexpertise, Container, Card1, Voyage, ServiceHed }
+export {
+    Button, BandSlider, DataClients,
+    Clients, Swiper_Servi, CroSS, Research,
+    Discoverexperience, Swiper_Servi_2, Line,
+    LineYellow, LineRed, Domainexpertise,
+    Container, Card1, Voyage, ServiceHed,
+    Mobtailored, BoxServices
+}
