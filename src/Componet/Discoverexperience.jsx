@@ -7,9 +7,9 @@ export default function Discoverexperience({
     return (
         <Container>
             <div className="md:py-16 py-10">
-                {HedContdata.map(key => (
+                {HedContdata && HedContdata.map(key => (
                     <div key={key["HedCont"]} className="md:w-5/6 w-full mb-1 md:mb-9">
-                        <h1 className='dark:text-white py-2 lg:w-5/6 w-full stext-black Looking-front1 font-bold leading-tight'>{key["HedCont"]}</h1>
+                        <h1 className='dark:text-white py-2 lg:w-[87%] w-full stext-black Looking-front1 font-bold leading-tight'>{key["HedCont"]}</h1>
                         <p className='text-lg md:text-xl pt-3 font-normal   w-full  dark:text-white text-black'>{key["pregr"]}</p>
                         <p className='text-lg md:text-xl font-normal  w-full pb-4 dark:text-white text-black'>{key["pregr2"]}</p>
                     </div>

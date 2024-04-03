@@ -11,11 +11,28 @@ import Communicationdesign from "./Communicationdesign.jsx"
 import Animation from "./Animation.jsx"
 import Digitalmarketing from "./Digitalmarketing.jsx"
 import Mobileapplication from "./Mobileapplication.jsx"
+import Webapplication from "./Webapplication.jsx"
+import Ecommerce from "./Ecommerce.jsx"
+import Enterpriseapplication from "./Enterpriseapplication.jsx"
+import Customapplication from "./Customapplication.jsx"
+import Arvrapplication from "./Arvrapplication.jsx"
+import Gameart from "./Gameart.jsx"
+import UnrealGameDevelopment from "./UnrealGameDevelopment.jsx"
+import UnityGameDevelopment from "./UnityGameDevelopment.jsx"
+import VrVrGameDevelopment from "./VrVrGameDevelopment.jsx"
+import MobileGameDevelopment from "./MobileGameDevelopment.jsx"
+import AboutUs from "./AboutUs.jsx"
+
 
 export {
     Productdesign, Communicationdesign,
     LandingPages, Animation, Brandingdesign,
     Usabilitytesting, Error, Designaudit,
     Uxuidesign, Service, Uxresearch,
-    Digitalmarketing, Mobileapplication
+    Digitalmarketing, Mobileapplication,
+    Webapplication,Ecommerce,Enterpriseapplication,
+    Customapplication,Arvrapplication,Gameart,
+    UnrealGameDevelopment,UnityGameDevelopment,
+    VrVrGameDevelopment,MobileGameDevelopment,
+    AboutUs
 }

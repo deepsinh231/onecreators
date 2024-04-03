@@ -5,7 +5,12 @@ import {
   LandingPages, Service, Error, Uxresearch,
   Uxuidesign, Designaudit, Usabilitytesting,
   Brandingdesign, Productdesign, Communicationdesign,
-  Animation, Digitalmarketing, Mobileapplication
+  Animation, Digitalmarketing, Mobileapplication,
+  Webapplication, Ecommerce, Enterpriseapplication,
+  Customapplication, Arvrapplication, Gameart,
+  UnrealGameDevelopment, UnityGameDevelopment,
+  VrVrGameDevelopment, MobileGameDevelopment,
+  AboutUs
 } from './App_Page'
 
 const router = createBrowserRouter([
@@ -21,6 +26,7 @@ const router = createBrowserRouter([
         path: 'service',
         element: <Service />,
       },
+      { path: 'about-us', element: <AboutUs /> },
       { path: 'service/ux-research', element: <Uxresearch /> },
       { path: 'service/ux-ui-design', element: <Uxuidesign /> },
       { path: 'service/design-audit', element: <Designaudit /> },
@@ -31,6 +37,16 @@ const router = createBrowserRouter([
       { path: 'service/animation', element: <Animation /> },
       { path: 'service/digital-marketing', element: <Digitalmarketing /> },
       { path: 'service/mobile-application', element: <Mobileapplication /> },
+      { path: 'service/web-application', element: <Webapplication /> },
+      { path: 'service/e-commerce', element: <Ecommerce /> },
+      { path: 'service/enterprise-application', element: <Enterpriseapplication /> },
+      { path: 'service/custom-application', element: <Customapplication /> },
+      { path: 'service/ar-vr-application', element: <Arvrapplication /> },
+      { path: 'service/game-art', element: <Gameart /> },
+      { path: 'service/unreal-game-development', element: <UnrealGameDevelopment /> },
+      { path: 'service/unity-game-development', element: <UnityGameDevelopment /> },
+      { path: 'service/vr-vr-game-development', element: <VrVrGameDevelopment /> },
+      { path: 'service/mobile-game-development', element: <MobileGameDevelopment /> },
       {
         path: "*",
         element: <Error />,

@@ -150,5 +150,20 @@ const CompanyOverview1 = [
 const imglogo = ["V", "W", "X", "Y", "Z", "A", "B", "C",
     "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N",
     "O", "P", "Q", "R", "S", "T", "U", "AA", "BB", "CC", "DD"]
-export { Foterlink, imglogo, CompanyOverview1,  CompanyOverview }
+
+const Our_team_Photo = [
+    { name: "Kinjal Patel", url: "/Our_team/Kinjal_Patel.webp" },
+    { name: "Pragna Barad", url: "/Our_team/Pragna_Barad.webp" },
+    { name: "Uday patel", url: "/Our_team/Uday_Patel.webp" },
+    { name: "Naiyna Patel", url: "/Our_team/Naiyna_Patel.webp" },
+    { name: "Meera Desai", url: "/Our_team/Meera_Desai.webp" },
+    { name: "Hitendrasinh Parmar", url: "/Our_team/Hitendrasinh_Parmar.webp" },
+    { name: "Ankit Patel", url: "/Our_team/Ankit_Patel.webp" },
+    { name: "Ashok Nair", url: "/Our_team/Ashok_Nair.webp" },
+    { name: "Heena Solanki.webp", url: "/Our_team/Heena_Solanki.webp" },
+    { name: "Jaysinh Zala", url: "/Our_team/Jaysinh_Zala.webp" },
+    { name: "Jyotsna Dabhi", url: "/Our_team/Jyotsna_Dabhi.webp" },
+    { name: "Riya Shah", url: "/Our_team/Riya_Shah.webp" },
+]
+export { Foterlink, Our_team_Photo, imglogo, CompanyOverview1, CompanyOverview }
 

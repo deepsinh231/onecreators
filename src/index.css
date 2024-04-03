@@ -7,6 +7,88 @@
   font-family: 'Montserrat', sans-serif;
 }
 
+.hover-img-click .data-img {
+  position: relative;
+  overflow: hidden;
+}
+
+
+
+.hover-img-click .data-img::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  top: 0;
+  left: 50%;
+
+  height: 0%;
+  background-color: #000000d0;
+  z-index: -1;
+  transition: all 0.1s;
+}
+
+.hover-img-click .data-img::before {
+  content: "+";
+  position: absolute;
+  width: 30%;
+  height: 40%;
+  align-content: center;
+  text-align: center;
+  top: 0%;
+  font-size: 25px;
+  color: white;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: -2;
+  cursor: pointer;
+  background-color: #EB1C24;
+  transition: all 0.1s;
+}
+
+.hover-img-click .data-img:hover::after {
+  width: 100%;
+  top: 0;
+  left: 0;
+  height: 100%;
+  z-index: 1;
+}
+
+.hover-img-click .data-img:hover:before {
+  width: 30%;
+  height: 40%;
+  top: 50%;
+  z-index: 2;
+}
+
+.center-img {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(5, 5, 5, 0.616);
+  z-index: 51 !important;
+}
+
+.center-img .img-class :is(img) {
+  position: absolute;
+  top: 50%;
+  padding: 0 20px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: block;
+}
+
+.btn-close-img {
+  position: absolute;
+  top: 2%;
+  right: 2%;
+  font-size: 50px;
+  cursor: pointer;
+  color: white;
+  user-select: none;
+}
+
 .pxl-link {
   position: relative;
   transition: all 0.2s;
@@ -456,7 +538,7 @@ html::-webkit-scrollbar-thumb {
 }
 
 .BoxServices_Hover:hover {
-  box-shadow: 0px 15px 41px 0px rgba(0,0,0,0.1);
+  box-shadow: 0px 15px 41px 0px rgba(0, 0, 0, 0.1);
 }
 
 

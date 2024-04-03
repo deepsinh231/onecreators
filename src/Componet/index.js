@@ -10,13 +10,17 @@ import LineYellow from "./LineYellow"
 import LineRed from "./LineRed.jsx"
 import ServiceHed from "./ServiceHed.jsx"
 import Discoverexperience from "./Discoverexperience.jsx"
+import Discoverexperience1 from "./Discoverexperience1.jsx"
 import Research from "./Research.jsx"
+import ResearchUS from "./ResearchUS.jsx"
 import CroSS from "./CroSS.jsx"
 import Clients from "./Clients.jsx"
 import DataClients from "./DataClients.jsx"
 import BandSlider from "./BandSlider.jsx"
-import Mobtailored from "./Mobtailored .jsx"
-import BoxServices from "./BoxServices  .jsx"
+import Mobtailored from "./Mobtailored.jsx"
+import BoxServices from "./BoxServices.jsx"
+import Ourethics from "./Ourethics.jsx"
+import OurteamPhoto from "./OurteamPhoto.jsx"
 
 export {
     Button, BandSlider, DataClients,
@@ -24,5 +28,6 @@ export {
     Discoverexperience, Swiper_Servi_2, Line,
     LineYellow, LineRed, Domainexpertise,
     Container, Card1, Voyage, ServiceHed,
-    Mobtailored, BoxServices
+    Mobtailored, BoxServices, Discoverexperience1,
+    ResearchUS, Ourethics, OurteamPhoto
 }
