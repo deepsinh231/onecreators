@@ -21,6 +21,8 @@ import Mobtailored from "./Mobtailored.jsx"
 import BoxServices from "./BoxServices.jsx"
 import Ourethics from "./Ourethics.jsx"
 import OurteamPhoto from "./OurteamPhoto.jsx"
+import Businessaffiliates from "./Businessaffiliates.jsx"
+import ScrollableTabsButtonVisible from "./ScrollableTabsButtonVisible.jsx"
 
 export {
     Button, BandSlider, DataClients,
@@ -29,5 +31,6 @@ export {
     LineYellow, LineRed, Domainexpertise,
     Container, Card1, Voyage, ServiceHed,
     Mobtailored, BoxServices, Discoverexperience1,
-    ResearchUS, Ourethics, OurteamPhoto
+    ResearchUS, Ourethics, OurteamPhoto, Businessaffiliates,
+    ScrollableTabsButtonVisible
 }

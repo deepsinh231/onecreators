@@ -7,7 +7,6 @@ import 'swiper/css/pagination';
 import { Autoplay, Pagination, Navigation, EffectFade } from 'swiper/modules';
 import styled from 'styled-components';
 import { Button, LineYellow } from '../Componet';
-import { Link } from 'react-router-dom';
 
 
 export default function App() {

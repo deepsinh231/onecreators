@@ -11,7 +11,8 @@ import Sectiondiscuss from './Sectiondiscuss';
 import Services from './Services';
 import Swiper from './Swiper';
 import Technologyparadigm from './Technologyparadigm';
+import Skeletons from './Skeletons.jsx';
 
 export { Navbar, Dele, Expertsglobe, Section2, 
     Footer, Technologyparadigm, Swiper, Services, Sectiondiscuss, Header, 
-    HedaAndFunt, Crafting, CrossIndustry }
+    HedaAndFunt, Crafting, CrossIndustry,Skeletons }

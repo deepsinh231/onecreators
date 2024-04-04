@@ -2,6 +2,7 @@ import React from 'react'
 import { Foterlink } from '../Data/Date';
 import { Container, Line } from '../Componet';
 import { GrFacebookOption, GrLinkedin, GrTwitter } from "react-icons/gr";
+import { NavLink } from "react-router-dom";
 function Footer() {
     const Datekey = []
     for (let index = 0; index < Foterlink.length; index++) {
@@ -25,7 +26,7 @@ function Footer() {
                                             {Foterlink[key][Datekey[key]].map((keys, id) => (
                                                 <li key={id} className="mb-4">
                                                     <span className=''>
-                                                        <a href={keys["link"]} className="pxl-link hover:ml-3 font-normal py-2">{keys["Name"]}</a>
+                                                        <NavLink onClick={({ isActive }) => (isActive ? document.documentElement.scrollTop = 0 : document.documentElement.scrollTop = 0, document.title = `${keys["Name"]} - One Creators: Leading the Way in Design, App, and Game Development.`)} to={keys["link"]} className="pxl-link hover:ml-3 font-normal py-2">{keys["Name"]}</NavLink>
                                                     </span>
                                                 </li>
                                             ))}
@@ -74,7 +75,7 @@ function Footer() {
                     <div className="md:py-2 py-3  lg:py-14"></div>
                 </Container>
 
-            </footer>
+            </footer >
         </>
     )
 }

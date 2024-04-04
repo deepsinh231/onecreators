@@ -6,7 +6,9 @@
 :root {
   font-family: 'Montserrat', sans-serif;
 }
-
+*{
+  scroll-behavior: smooth;
+}
 .hover-img-click .data-img {
   position: relative;
   overflow: hidden;
@@ -20,7 +22,6 @@
   width: 0%;
   top: 0;
   left: 50%;
-
   height: 0%;
   background-color: #000000d0;
   z-index: -1;

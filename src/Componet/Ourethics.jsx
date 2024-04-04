@@ -2,7 +2,8 @@ import React from 'react'
 import Container from './Container'
 
 export default function Ourethics({
-    UXResearchS, OurethicsData
+    UXResearchS, OurethicsData,
+    smgridcols = "sm:grid-cols-3"
 }) {
     return (
         <div className="bg-black py-8 lg:py-20">
@@ -13,7 +14,7 @@ export default function Ourethics({
                         <p className='text-lg md:text-xl font-normal w-full pb-4 text-white '>{key["PerResearch"]}</p>
                     </div>
                 ))}
-                {OurethicsData  && <div className="grid sm:grid-cols-3 grid-cols-1 gap-9 ">
+                {OurethicsData && <div className={`grid ${smgridcols} grid-cols-1 gap-9 `}>
                     {OurethicsData && OurethicsData.map((key, id) => (
                         <div key={key["Ourethics_Name"]} className="flex flex-col py-4 md:p-0">
                             <dt className='w-16 py-3 mx-auto md:mx-0'><img className='w-full' src={window.location.origin + key["Ourethics_img"]} alt={key["Ourethics_Name"]} /></dt>

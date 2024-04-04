@@ -6,7 +6,7 @@ import { GrFacebookOption, GrLinkedin, GrTwitter } from "react-icons/gr";
 import { MdLocationOn } from "react-icons/md";
 import { IoCall } from "react-icons/io5";
 import { HiMail } from "react-icons/hi";
-import { Link } from 'react-router-dom';
+import { NavLink, Link } from 'react-router-dom';
 
 
 
@@ -40,7 +40,7 @@ export default function Navbar() {
                     <div className="flex items-center  py-6 justify-between">
                         <div className="">
                             <Link to="/">
-                                <img className="h-10 w-auto" src={window.location.origin + '/Logo-light.png'} alt="" />
+                                <img className="h-10 w-auto" src={window.location.origin + '/Logo-light.png'} alt="One Creators" />
                             </Link>
                         </div>
 
@@ -52,7 +52,7 @@ export default function Navbar() {
                                         <div className="px-6 max-w-7xl mx-auto grid grid-cols-1 gap-10 py-6 lg:py-8 lg:grid-cols-4 sm:grid-cols-2">
                                             {
                                                 CompanyOverview.map((id, key) => (
-                                                    <div key={key}>
+                                                    <div key={key + id}>
                                                         <div className="">
                                                             <h2 className="mb-9 ml-3 text-xl font-medium dark:text-white capitalize text-Darkgrye-7">
                                                                 {Datekey3[key]}</h2>
@@ -60,7 +60,11 @@ export default function Navbar() {
                                                         <ul className="ml-3 dark:text-Darkgrye-3 text-Darkgrye-8 font-light">
                                                             {CompanyOverview[key][Datekey3[key]].map((keys, id) => (
                                                                 <li key={id} className="mb-4 py-1">
-                                                                    <Link to={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</Link>
+                                                                    <NavLink onClick={({ isActive }) =>
+                                                                    (isActive ? document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
+                                                                    App, and Game Development.` :
+                                                                        document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
+                                                                      App, and Game Development.`)} to={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</NavLink>
                                                                 </li>
                                                             ))}
                                                         </ul>
@@ -76,15 +80,19 @@ export default function Navbar() {
                                         <div className="grid max-w-7xl mx-auto grid-cols-1 gap-10 py-6 lg:py-8 lg:grid-cols-4 sm:grid-cols-2">
                                             {
                                                 Foterlink.map((id, key) => (
-                                                    <div key={key}>
+                                                    <div key={key + id}>
                                                         <div className="">
                                                             <h2 className="mb-9 ml-3 text-xl font-medium dark:text-white capitalize text-Darkgrye-7">
                                                                 {Datekey[key]}</h2>
                                                         </div>
                                                         <ul className="ml-3 dark:text-Darkgrye-3 text-Darkgrye-8 font-light">
                                                             {Foterlink[key][Datekey[key]].map((keys, id) => (
-                                                                <li key={id} className="mb-4 py-1">
-                                                                    <Link to={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</Link>
+                                                                <li key={`${key + id} +1`} className="mb-4 py-1">
+                                                                    <NavLink onClick={({ isActive }) =>
+                                                                    (isActive ? document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
+                                                                    App, and Game Development.` :
+                                                                        document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
+                                                                      App, and Game Development.`)} to={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</NavLink>
                                                                 </li>
                                                             ))}
                                                         </ul>

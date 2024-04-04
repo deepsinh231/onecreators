@@ -22,6 +22,8 @@ import UnityGameDevelopment from "./UnityGameDevelopment.jsx"
 import VrVrGameDevelopment from "./VrVrGameDevelopment.jsx"
 import MobileGameDevelopment from "./MobileGameDevelopment.jsx"
 import AboutUs from "./AboutUs.jsx"
+import PartnershipAndCollaboration from "./PartnershipAndCollaboration.jsx"
+import Careers from "./Careers.jsx"
 
 
 export {
@@ -30,9 +32,9 @@ export {
     Usabilitytesting, Error, Designaudit,
     Uxuidesign, Service, Uxresearch,
     Digitalmarketing, Mobileapplication,
-    Webapplication,Ecommerce,Enterpriseapplication,
-    Customapplication,Arvrapplication,Gameart,
-    UnrealGameDevelopment,UnityGameDevelopment,
-    VrVrGameDevelopment,MobileGameDevelopment,
-    AboutUs
+    Webapplication, Ecommerce, Enterpriseapplication,
+    Customapplication, Arvrapplication, Gameart,
+    UnrealGameDevelopment, UnityGameDevelopment,
+    VrVrGameDevelopment, MobileGameDevelopment,
+    AboutUs, PartnershipAndCollaboration,Careers
 }
