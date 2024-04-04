@@ -24,6 +24,8 @@ import MobileGameDevelopment from "./MobileGameDevelopment.jsx"
 import AboutUs from "./AboutUs.jsx"
 import PartnershipAndCollaboration from "./PartnershipAndCollaboration.jsx"
 import Careers from "./Careers.jsx"
+import Blogs from "./Blogs.jsx"
+import Whitepapers from "./Whitepapers.jsx"
 
 
 export {
@@ -36,5 +38,6 @@ export {
     Customapplication, Arvrapplication, Gameart,
     UnrealGameDevelopment, UnityGameDevelopment,
     VrVrGameDevelopment, MobileGameDevelopment,
-    AboutUs, PartnershipAndCollaboration,Careers
+    AboutUs, PartnershipAndCollaboration, Careers,
+    Blogs, Whitepapers
 }

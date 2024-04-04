@@ -1,5 +1,5 @@
 import React from 'react'
-import { ServiceHed, Ourethics, Businessaffiliates, Container, ScrollableTabsButtonVisible } from '../Componet'
+import { ServiceHed, Ourethics, Container, TabPanelProps1 } from '../Componet'
 import { Sectiondiscuss } from '../Page'
 
 export default function Careers() {
@@ -15,17 +15,6 @@ export default function Careers() {
             PerResearch: "At ONE CREATORS, we adopt a holistic approach towards the workplace."
         }
     ]
-    const Data_tbl = [
-        {
-            HedResearch: "Outsourcing partnership",
-            PerResearch: `Outsource activities such as mobile and web development and design. Partner with us to reduce costs by over 60% with trained personnel. We handle training and technology installation. Contact us to become an extension of your office and benefit at a low cost.`
-        },
-        {
-            HedResearch: "Business partnership",
-            PerResearch: `Partner with us for streamlined resource delivery. One Creators offers cost-effective services, including app development, design, and programming within your budget and timeline.`
-        }
-    ]
-
     const OurethicsData = [
         { Ourethics_img: "/Services_tailored/Cultural_diversity.png", Ourethics_Name: "Cultural diversity", Ourethics_Data: "Our design team is a melting pot of diverse backgrounds and perspectives, each adding their own unique touch to our culture." },
         { Ourethics_img: "/Services_tailored/Learning_and_growth.png", Ourethics_Name: "Learning and growth", Ourethics_Data: "We believe in fostering multi-dimensional growth and wholeheartedly encourage active participation in every facet of our work." },
@@ -47,8 +36,9 @@ export default function Careers() {
                 <p className='text-xl font-normal py-2 w-full md:w-[80%]'>We seek talented individuals with an entrepreneurial mindset, a passion for success, and the confidence to change the world through technology.</p>
                 <p className='text-base sm:text-xl sm:pt-8 sm:pb-4 pb-0 pt-2  font-normal md:w-9/12'>Boost your business with One Creators—your top choice for software, design, and game development. Benefit from global IT partnerships, expert solutions, and cost-effective designs tailored for optimal growth. Choose us for your success in business.</p>
             </Container>
-            <Businessaffiliates Data_tbl={Data_tbl} />
-            <ScrollableTabsButtonVisible />
+            <div className="">
+                <TabPanelProps1 />
+            </div>
             <Sectiondiscuss discuss="Seeking a transformation?" Letstalkbtn="Join us" Building="Unleash your creativity with us let’s make brilliance happen together." />
         </>
     )

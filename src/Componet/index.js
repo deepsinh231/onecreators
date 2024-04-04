@@ -22,7 +22,7 @@ import BoxServices from "./BoxServices.jsx"
 import Ourethics from "./Ourethics.jsx"
 import OurteamPhoto from "./OurteamPhoto.jsx"
 import Businessaffiliates from "./Businessaffiliates.jsx"
-import ScrollableTabsButtonVisible from "./ScrollableTabsButtonVisible.jsx"
+import TabPanelProps1  from "./TabPanelProps1.jsx"
 
 export {
     Button, BandSlider, DataClients,
@@ -32,5 +32,5 @@ export {
     Container, Card1, Voyage, ServiceHed,
     Mobtailored, BoxServices, Discoverexperience1,
     ResearchUS, Ourethics, OurteamPhoto, Businessaffiliates,
-    ScrollableTabsButtonVisible
+    TabPanelProps1
 }

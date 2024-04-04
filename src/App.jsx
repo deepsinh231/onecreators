@@ -10,7 +10,8 @@ import {
   Customapplication, Arvrapplication, Gameart,
   UnrealGameDevelopment, UnityGameDevelopment,
   VrVrGameDevelopment, MobileGameDevelopment,
-  AboutUs,PartnershipAndCollaboration,Careers
+  AboutUs, PartnershipAndCollaboration, Careers,
+  Blogs,Whitepapers
 } from './App_Page'
 
 const router = createBrowserRouter([
@@ -29,6 +30,8 @@ const router = createBrowserRouter([
       { path: 'about-us', element: <AboutUs /> },
       { path: 'partnership-and-collaboration', element: <PartnershipAndCollaboration /> },
       { path: 'Careers', element: <Careers /> },
+      { path: 'Blogs', element: <Blogs /> },
+      { path: 'Whitepapers', element: <Whitepapers /> },
       { path: 'service/ux-research', element: <Uxresearch /> },
       { path: 'service/ux-ui-design', element: <Uxuidesign /> },
       { path: 'service/design-audit', element: <Designaudit /> },

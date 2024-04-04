@@ -6,9 +6,63 @@
 :root {
   font-family: 'Montserrat', sans-serif;
 }
-*{
+
+.font-family-Montserrat {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.Tabs {
+  text-align: left !important;
+}
+
+.Tabs button {
+  font-size: 30px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  text-transform: capitalize;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  transition: all 0.1s;
+  border: 2px solid transparent;
+  position: relative;
+  text-align: left;
+  border: none;
+}
+
+.css-1gsv261 {
+  border: none;
+}
+
+.css-19kzrtu {
+  padding: 0;
+}
+
+.css-1blqsdv-MuiTabs-indicator {
+  height: 3px;
+  border-radius: 10px;
+}
+
+.Tabs button::after {
+  content: "";
+  transition: all 0.2s;
+  position: absolute;
+  width: 0%;
+  left: 0;
+  height: 4px;
+  border-radius: 10px;
+  color: #EB1C24;
+  background-color: #EB1C24;
+  bottom: -0px;
+}
+
+.Tabs button:hover:after {
+  width: 100%;
+}
+
+* {
   scroll-behavior: smooth;
 }
+
 .hover-img-click .data-img {
   position: relative;
   overflow: hidden;
@@ -26,6 +80,11 @@
   background-color: #000000d0;
   z-index: -1;
   transition: all 0.1s;
+}
+
+.MuiTabs-flexContainer {
+  display: flex;
+  justify-content: space-between;
 }
 
 .hover-img-click .data-img::before {
@@ -590,6 +649,11 @@ html::-webkit-scrollbar-thumb {
   .youtub-v-h {
     height: 350px;
   }
+
+  .Tabs button{
+    font-size: 20px;
+    font-weight: 600;
+  }
 }
 
 @media(max-width:635px) {
@@ -601,6 +665,10 @@ html::-webkit-scrollbar-thumb {
 @media(max-width:540px) {
   .youtub-v-h {
     height: 250px;
+  }
+  .Tabs button{
+    font-size: 16px;
+    font-weight: 600;
   }
 }
 
