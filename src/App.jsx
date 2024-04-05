@@ -11,7 +11,7 @@ import {
   UnrealGameDevelopment, UnityGameDevelopment,
   VrVrGameDevelopment, MobileGameDevelopment,
   AboutUs, PartnershipAndCollaboration, Careers,
-  Blogs,Whitepapers
+  Blogs, Whitepapers, Projects,UiUxDesignPortfolio
 } from './App_Page'
 
 const router = createBrowserRouter([
@@ -27,11 +27,14 @@ const router = createBrowserRouter([
         path: 'service',
         element: <Service />,
       },
+      { path: 'portfolio', element: <Projects /> },
+      { path: 'projects', element: <Projects /> },
       { path: 'about-us', element: <AboutUs /> },
       { path: 'partnership-and-collaboration', element: <PartnershipAndCollaboration /> },
       { path: 'Careers', element: <Careers /> },
       { path: 'Blogs', element: <Blogs /> },
       { path: 'Whitepapers', element: <Whitepapers /> },
+      { path: 'portfolio/ui-ux-design', element: <UiUxDesignPortfolio /> },
       { path: 'service/ux-research', element: <Uxresearch /> },
       { path: 'service/ux-ui-design', element: <Uxuidesign /> },
       { path: 'service/design-audit', element: <Designaudit /> },

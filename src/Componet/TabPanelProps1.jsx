@@ -83,14 +83,16 @@ export default function TabPanelProps1() {
                         </Tabs>
                     </Box>
                     <CustomTabPanel value={value} index={0}>
-                        <div className="py-10 font-family-Montserrat w-full sm:w-[80%] ">
-                            <p className='text-xl pb-10 sm:pb-20 '>If you possess meticulous attention to detail, relish in persistent questioning, boast speedy eating abilities, and have mastered the reverse alphabet, send in your portfolio without hesitation!</p>
-                            <h1 className='text-[28px] py-5 font-bold'>Sr. UX Designer</h1>
-                            <p>Join our team! We’re seeking innovative thinkers who thrive outside the box and simplify solutions effortlessly. Your mission will involve strategizing, iterating, and delivering high-quality, user-centric designs. Key responsibilities include scoping efforts, meeting deadlines, and applying strategic design thinking to solve real-world problems. We value a deep understanding of clients and users, usability, and minimalistic design.</p>
-                            <h4 className='text-[19px] py-5 font-bold'>Key Requirements:</h4>
-                            <p>• 5+ years of experience.<br />• Proficiency in UX methodologies.<br />• Strong communication and interpersonal skills.<br />• Mentorship abilities in design trends.<br />• Team review and spirit maintenance.<br />• Ownership and responsibility for deliverables.<br />• Independent task performance and team motivation.</p>
-                            <p className='py-5'>If you meet these criteria, please send your CV to: <span className='font-bold'>careers@onecreators.in</span></p>
-                        </div>
+                        <>
+                            <div className="py-10 font-family-Montserrat w-full sm:w-[80%] ">
+                                <p className='text-xl pb-10 sm:pb-20 '>If you possess meticulous attention to detail, relish in persistent questioning, boast speedy eating abilities, and have mastered the reverse alphabet, send in your portfolio without hesitation!</p>
+                                <h1 className='text-[28px] py-5 font-bold'>Sr. UX Designer</h1>
+                                <p>Join our team! We’re seeking innovative thinkers who thrive outside the box and simplify solutions effortlessly. Your mission will involve strategizing, iterating, and delivering high-quality, user-centric designs. Key responsibilities include scoping efforts, meeting deadlines, and applying strategic design thinking to solve real-world problems. We value a deep understanding of clients and users, usability, and minimalistic design.</p>
+                                <h4 className='text-[19px] py-5 font-bold'>Key Requirements:</h4>
+                                <p>• 5+ years of experience.<br />• Proficiency in UX methodologies.<br />• Strong communication and interpersonal skills.<br />• Mentorship abilities in design trends.<br />• Team review and spirit maintenance.<br />• Ownership and responsibility for deliverables.<br />• Independent task performance and team motivation.</p>
+                                <p className='py-5'>If you meet these criteria, please send your CV to: <span className='font-bold'>careers@onecreators.in</span></p>
+                            </div>
+                        </>
                     </CustomTabPanel>
                     <CustomTabPanel value={value} index={1}>
                         <div className="py-10 font-family-Montserrat w-full sm:w-[80%] ">

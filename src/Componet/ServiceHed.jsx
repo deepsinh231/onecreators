@@ -6,7 +6,7 @@ export default function ServiceHed({
     className = "sm:w-1/2 md:w-2/3 lg:w-[60%] w-full",
     ButtonISTrue,
     padding = "lg:py-28 md:py-32 sm:py-20 py-[34px]",
-    dipend="w-full  sm:w-4/5 lg:w-4/5"
+    dipend = "w-full  sm:w-4/5 lg:w-4/5"
 }) {
     return (
         <Container>

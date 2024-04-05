@@ -12,7 +12,13 @@ import Services from './Services';
 import Swiper from './Swiper';
 import Technologyparadigm from './Technologyparadigm';
 import Skeletons from './Skeletons.jsx';
+import ProjectsCard from './ProjectsCard.jsx';
+import ProjectsCardImg from './ProjectsCardImg.jsx';
 
-export { Navbar, Dele, Expertsglobe, Section2, 
-    Footer, Technologyparadigm, Swiper, Services, Sectiondiscuss, Header, 
-    HedaAndFunt, Crafting, CrossIndustry,Skeletons }
+
+export {
+    Navbar, Dele, Expertsglobe, Section2,
+    Footer, Technologyparadigm, Swiper, Services, Sectiondiscuss, Header,
+    HedaAndFunt, Crafting, CrossIndustry, Skeletons,
+    ProjectsCard,ProjectsCardImg
+}

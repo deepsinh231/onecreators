@@ -26,6 +26,8 @@ import PartnershipAndCollaboration from "./PartnershipAndCollaboration.jsx"
 import Careers from "./Careers.jsx"
 import Blogs from "./Blogs.jsx"
 import Whitepapers from "./Whitepapers.jsx"
+import Projects from "./Projects.jsx"
+import UiUxDesignPortfolio from "./UiUxDesignPortfolio.jsx"
 
 
 export {
@@ -39,5 +41,5 @@ export {
     UnrealGameDevelopment, UnityGameDevelopment,
     VrVrGameDevelopment, MobileGameDevelopment,
     AboutUs, PartnershipAndCollaboration, Careers,
-    Blogs, Whitepapers
+    Blogs, Whitepapers, Projects, UiUxDesignPortfolio
 }

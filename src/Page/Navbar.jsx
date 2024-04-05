@@ -102,9 +102,17 @@ export default function Navbar() {
                                         </div>
                                     </div>
                                 </li>
-                                <li className="inline-block"><Link className="p-4 hover:text-Darkgrye-1 text-sm font-medium" to="/projects">Projects</Link>
+                                <li className="inline-block"><NavLink onClick={({ isActive }) =>
+                                (isActive ? document.title = `Projects - One Creators: Leading the Way in Design,
+                                                                    App, and Game Development.` :
+                                    document.title = `Projects - One Creators: Leading the Way in Design,
+                                                                      App, and Game Development.`)} className="p-4 hover:text-Darkgrye-1 text-sm font-medium" to="/projects">Projects</NavLink>
                                 </li>
-                                <li className="inline-block"><Link className="p-4 hover:text-Darkgrye-1 text-sm font-medium" to="/lets-talk">Let’s talk</Link>
+                                <li className="inline-block"><NavLink onClick={({ isActive }) =>
+                                (isActive ? document.title = `Let’s talk - One Creators: Leading the Way in Design,
+                                                                    App, and Game Development.` :
+                                    document.title = `Let’s talk - One Creators: Leading the Way in Design,
+                                                                      App, and Game Development.`)} className="p-4 hover:text-Darkgrye-1 text-sm font-medium" to="/lets-talk">Let’s talk</NavLink>
                                 </li>
                             </ul>
                         </main>
@@ -127,7 +135,7 @@ export default function Navbar() {
                                                 <ul className="mr-auto">
                                                     {
                                                         CompanyOverview1.map((key, id) => (
-                                                            <li key={key["Name"]} className="mb-2 py-1">
+                                                            <li key={key["Name"]}  onClick={showNavbar} className="mb-2 py-1">
                                                                 <Link to={key["link"]} className="hover:ml-3 transition-all 
                                                             transition-duration:200ms hover:text-Darkgrye-1 text-[26px] font-normal py-2">{key["Name"]}</Link>
                                                             </li>

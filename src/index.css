@@ -6,7 +6,12 @@
 :root {
   font-family: 'Montserrat', sans-serif;
 }
-
+.img-hover-Pro{
+  transition: all 0.5s;
+}
+.img-hover-Pro:hover{
+  transform: scale(0.95);
+}
 .font-family-Montserrat {
   font-family: 'Montserrat', sans-serif;
 }
