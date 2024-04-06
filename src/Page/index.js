@@ -14,11 +14,12 @@ import Technologyparadigm from './Technologyparadigm';
 import Skeletons from './Skeletons.jsx';
 import ProjectsCard from './ProjectsCard.jsx';
 import ProjectsCardImg from './ProjectsCardImg.jsx';
+import Line_PO from './Line_PO.jsx';
 
 
 export {
     Navbar, Dele, Expertsglobe, Section2,
     Footer, Technologyparadigm, Swiper, Services, Sectiondiscuss, Header,
     HedaAndFunt, Crafting, CrossIndustry, Skeletons,
-    ProjectsCard,ProjectsCardImg
+    ProjectsCard,ProjectsCardImg,Line_PO
 }

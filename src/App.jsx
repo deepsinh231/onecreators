@@ -11,7 +11,8 @@ import {
   UnrealGameDevelopment, UnityGameDevelopment,
   VrVrGameDevelopment, MobileGameDevelopment,
   AboutUs, PartnershipAndCollaboration, Careers,
-  Blogs, Whitepapers, Projects,UiUxDesignPortfolio
+  Blogs, Whitepapers, Projects, UiUxDesignPortfolio,
+  TwpaFoodsPortfolio, UnitedCarePortfolio, NinosPreschoolPortfolio
 } from './App_Page'
 
 const router = createBrowserRouter([
@@ -35,6 +36,9 @@ const router = createBrowserRouter([
       { path: 'Blogs', element: <Blogs /> },
       { path: 'Whitepapers', element: <Whitepapers /> },
       { path: 'portfolio/ui-ux-design', element: <UiUxDesignPortfolio /> },
+      { path: 'portfolio/twpa-foods', element: <TwpaFoodsPortfolio /> },
+      { path: 'portfolio/united-care', element: <UnitedCarePortfolio /> },
+      { path: 'portfolio/ninos-preschool', element: <NinosPreschoolPortfolio /> },
       { path: 'service/ux-research', element: <Uxresearch /> },
       { path: 'service/ux-ui-design', element: <Uxuidesign /> },
       { path: 'service/design-audit', element: <Designaudit /> },

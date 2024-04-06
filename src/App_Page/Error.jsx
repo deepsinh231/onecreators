@@ -1,8 +1,12 @@
-import React from 'react'
+import React, { useEffect } from 'react'
 import { Button, Container } from '../Componet'
 
 
 export default function Error() {
+    useEffect(() => {
+        document.title = "Page Not Found - One Creators: Leading the Way in Design,App, and Game Development."
+        document.documentElement.scrollTop = 0;
+    }, [])
     return (
         <Container>
             <div className="py-5 text-center">

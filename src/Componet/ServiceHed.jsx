@@ -6,7 +6,8 @@ export default function ServiceHed({
     className = "sm:w-1/2 md:w-2/3 lg:w-[60%] w-full",
     ButtonISTrue,
     padding = "lg:py-28 md:py-32 sm:py-20 py-[34px]",
-    dipend = "w-full  sm:w-4/5 lg:w-4/5"
+    dipend = "w-full  sm:w-4/5 lg:w-4/5",
+    colortx = "black"
 }) {
     return (
         <Container>
@@ -17,7 +18,7 @@ export default function ServiceHed({
              lg:leading-[55px] md:leading-[50px] sm:leading-[39px]
                mb-[6px] pt-3 sm:pt-7 pb-1 ${className}
                  `}>{HedServishname[0]["HedConts"]}</h3>
-                <p className={`dark:text-white lg:text-xl ${dipend}`}>{HedServishname[0]["pregrs"]}</p>
+                <p className={`dark:text-white lg:text-xl text-[${colortx}] ${dipend}`}>{HedServishname[0]["pregrs"]}</p>
                 {!ButtonISTrue &&
                     <div className="pt-10">
                         <Button />

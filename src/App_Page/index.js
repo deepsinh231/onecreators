@@ -28,6 +28,9 @@ import Blogs from "./Blogs.jsx"
 import Whitepapers from "./Whitepapers.jsx"
 import Projects from "./Projects.jsx"
 import UiUxDesignPortfolio from "./UiUxDesignPortfolio.jsx"
+import TwpaFoodsPortfolio from "./TwpaFoodsPortfolio.jsx"
+import UnitedCarePortfolio from "./UnitedCarePortfolio.jsx"
+import NinosPreschoolPortfolio from "./NinosPreschoolPortfolio.jsx"
 
 
 export {
@@ -41,5 +44,6 @@ export {
     UnrealGameDevelopment, UnityGameDevelopment,
     VrVrGameDevelopment, MobileGameDevelopment,
     AboutUs, PartnershipAndCollaboration, Careers,
-    Blogs, Whitepapers, Projects, UiUxDesignPortfolio
+    Blogs, Whitepapers, Projects, UiUxDesignPortfolio,
+    TwpaFoodsPortfolio, UnitedCarePortfolio,
 }
