@@ -46,4 +46,5 @@ export {
     AboutUs, PartnershipAndCollaboration, Careers,
     Blogs, Whitepapers, Projects, UiUxDesignPortfolio,
     TwpaFoodsPortfolio, UnitedCarePortfolio,
+    NinosPreschoolPortfolio
 }
