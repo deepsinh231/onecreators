@@ -37,14 +37,14 @@ export default function Swiper_Servi() {
         className={`mySwiper`}
       >
         {Our_services.map((key, index) => (
-          <SwiperSlide key={key.Our_services_Link + index} className='relative justify-start flex-col card-ser '>
+          <SwiperSlide key={key.Our_services_Link + index} className='relative  justify-start flex-col card-ser '>
             <img className='absolute -z-10' title={key.Our_services_name} src={window.location.origin + key.Our_services_img} alt="" />
             <div className="pd-10s px-10 py-5">
               <div className="icon py-[20px] relative">
                 <span className='dots-ser'></span>
                 <FaSlideshare className='text-white text-[3.4rem] relative z-[2]' />
               </div>
-              <p className='text-white text-fots pb-5 text-2xl sm:pb-10 font-semibold'>{key.Our_services_name}</p>
+              <p className='text-white text-fots pb-5 text-2xl sm:pb-10 sm:h-[100px] h-[70px] font-semibold'>{key.Our_services_name}</p>
               <div className="text-white">
               </div>
               <div>

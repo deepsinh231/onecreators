@@ -52,12 +52,12 @@ const Our_services =[
     },
     {
         Our_services_name: "AR/VR game development",
-        Our_services_img: "/Our_services/ARVR game_development.webp",
+        Our_services_img: "/Our_services/ARVR_application.webp",
         Our_services_Link: "service/vr-vr-game-development"
     },
     {
         Our_services_name: "Custom application",
-        Our_services_img: "/Our_services/Custom_ application.webp",
+        Our_services_img: "/Our_services/Custom_Application.webp",
         Our_services_Link: "service/custom-application"
     },
     {
