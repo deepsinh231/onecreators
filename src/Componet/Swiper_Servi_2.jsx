@@ -3,7 +3,6 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
 import 'swiper/css/pagination';
 import { Autoplay, Scrollbar, Pagination } from 'swiper/modules';
-import { FaSlideshare, FaAngleRight } from "react-icons/fa6";
 import "../Page/styles.css";
 import styled from 'styled-components';
 import { Link } from 'react-router-dom';
@@ -12,7 +11,15 @@ import { Link } from 'react-router-dom';
 
 
 export default function Swiper_Servi() {
-
+    const serviceimgslide = [
+        { name: "My bok", url: "my-bok", path: "my-bok.webp" },
+        { name: "Czysty Foods", url: "czysty-foods-brand-product-design", path: "Czysty_foods.webp1.webp" },
+        { name: "Astral Legends", url: "astral-legends", path: "Astral_legends.webp1.webp" },
+        { name: "Ninos Preschool", url: "ninos-preschool", path: "ninos-preschool.webp" },
+        { name: "United Care", url: "united-care", path: "united-care.webp" },
+        { name: "Twpa Foods", url: "twpa-foods", path: "twpa-foods.webp" },
+        { name: "ui ux design", url: "ui-ux-design", path: "ui-ux-design.webp" },
+    ]
     return (
         <Contain>
             <Swiper
@@ -54,26 +61,14 @@ export default function Swiper_Servi() {
                 modules={[Scrollbar, Pagination, Autoplay]}
                 className={`mySwiper`}
             >
-                <SwiperSlide className='relative justify-start flex-col'>
-                    <Link to="">
-                        <img className='w-full sm:h-auto' src={window.location.origin + `/Czysty-OC.webp`} alt="" />
-                    </Link>
-                </SwiperSlide>
-                <SwiperSlide className='relative justify-start flex-col'>
-                    <Link to="">
-                        <img className='w-full sm:h-auto' src={window.location.origin + `/Twpa-OC.webp`} alt="" />
-                    </Link>
-                </SwiperSlide>
-                <SwiperSlide className='relative justify-start flex-col'>
-                    <Link to="">
-                        <img className='w-full sm:h-auto' src={window.location.origin + `/Czysty-OC.webp`} alt="" />
-                    </Link>
-                </SwiperSlide>
-                <SwiperSlide className='relative justify-start flex-col'>
-                    <Link to="">
-                        <img className='w-full sm:h-auto' src={window.location.origin + `/Twpa-OC.webp`} alt="" />
-                    </Link>
-                </SwiperSlide>
+                {serviceimgslide && serviceimgslide.map((slidedata, index) => (
+                    <SwiperSlide key={slidedata.name} className='relative justify-start flex-col'>
+                        <Link to={`/portfolio/${slidedata.url}`} className="overflow-hidden">
+                            <img className='w-full sm:h-auto hover:scale-[1.05] transition' src={window.location.origin + `/projects/${slidedata.path}`} alt="" />
+                        </Link>
+                    </SwiperSlide>
+                ))}
+
             </Swiper>
         </Contain >
     )

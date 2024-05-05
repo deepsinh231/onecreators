@@ -14,10 +14,10 @@ function Footer() {
                 <Container>
                     <div className="md:pt-16">
                         <div className="py-3 sm:py-7"></div>
-                        <div className="grid grid-cols-1 gap-5 py-6 lg:py-8 lg:grid-cols-4 sm:grid-cols-2">
+                        <div className="grid grid-cols-1 gap-4 py-6 lg:py-8 lg:grid-cols-4 sm:grid-cols-2">
                             {
                                 Foterlink.map((id, key) => (
-                                    <div key={key}>
+                                    <div key={key} >
                                         <div className="border-l-2 border-l-200 border-l-Darkgrye-1">
                                             <h2 className="mb-9 w-2/3 ml-3 text-xl  font-bold dark:text-white capitalize text-black">
                                                 {Datekey[key]}</h2>
@@ -25,8 +25,8 @@ function Footer() {
                                         <ul className="ml-3 dark:text-Darkgrye-3 text-Darkgrye-2 font-light">
                                             {Foterlink[key][Datekey[key]].map((keys, id) => (
                                                 <li key={id} className="mb-4">
-                                                    <span className=''>
-                                                        <NavLink onClick={({ isActive }) => (isActive ? document.documentElement.scrollTop = 0 : document.documentElement.scrollTop = 0, document.title = `${keys["Name"]} - One Creators: Leading the Way in Design, App, and Game Development.`)} to={keys["link"]} className="pxl-link hover:ml-3 font-normal py-2">{keys["Name"]}</NavLink>
+                                                    <span className='hover:pl-3 pxl-link'>
+                                                        <NavLink onClick={({ isActive }) => (isActive ? document.documentElement.scrollTop = 0 : document.documentElement.scrollTop = 0, document.title = `${keys["Name"]} - One Creators: Leading the Way in Design, App, and Game Development.`)} to={keys["link"]} className="font-normal py-2">{keys["Name"]}</NavLink>
                                                     </span>
                                                 </li>
                                             ))}

@@ -52,7 +52,7 @@ export default function Projects() {
             sub_name: "Logo • Branding • Product • Label and creative design",
             data: "Czysty-Foods, nestled in Poland, is a top FMCG company known for crafting high-quality, delicious, and wholesome food and beverage products.",
             img: "/projects/Czysty_foods.webp",
-            link: "/portfolio/czysty-foods"
+            link: "/portfolio/czysty-foods-brand-product-design"
         },
         {
             name: "My BoK",

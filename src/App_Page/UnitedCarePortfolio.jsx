@@ -6,7 +6,6 @@ import { Link } from 'react-router-dom'
 export default function UnitedCarePortfolio() {
     useEffect(() => {
         document.title = "Unite Care - One Creators: Leading the Way in Design,App, and Game Development."
-        // document.documentElement.scrollTop = 0;
     }, [])
     const HedServishname = [
         {
@@ -16,7 +15,7 @@ export default function UnitedCarePortfolio() {
     ]
     return (
         <>
-            <ServiceHed colortx="#7a7a7a" padding="lg:pt-28 md:pt-32 sm:pt-20 pt-[34px]" dipend="w-full  md:w-[70%]" ButtonISTrue={true} className='w-full' HedServishname={HedServishname} />
+            <ServiceHed colortx="#7a7a7a" padding="lg:pt-28 md:pt-32 sm:pt-20 pt-[34px]" dipend="w-full " ButtonISTrue={true} className='w-full' HedServishname={HedServishname} />
             <ProjectsCardImg img={"/portfolio/My-doc-app.webp"} />
             <Container>
                 <div className="flex sm:pb-[70px] pb-6  flex-wrap justify-between">

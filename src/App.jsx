@@ -12,7 +12,9 @@ import {
   VrVrGameDevelopment, MobileGameDevelopment,
   AboutUs, PartnershipAndCollaboration, Careers,
   Blogs, Whitepapers, Projects, UiUxDesignPortfolio,
-  TwpaFoodsPortfolio, UnitedCarePortfolio, NinosPreschoolPortfolio
+  TwpaFoodsPortfolio, UnitedCarePortfolio, NinosPreschoolPortfolio,
+  AstrallegendsPortfolio, Czystyfoodsbrandproductdesign, Mybok,
+  Designsforlastingimpact, Aiinfusedjourney, Mergingrealityanddigitalfantasy
 } from './App_Page'
 
 const router = createBrowserRouter([
@@ -28,6 +30,22 @@ const router = createBrowserRouter([
         path: 'service',
         element: <Service />,
       },
+      {
+        path: 'portfolio',
+        element: <Service />,
+      },
+      {
+        path: 'designs-for-lasting-impact',
+        element: <Designsforlastingimpact />,
+      },
+      {
+        path: 'merging-reality-and-digital-fantasy',
+        element: <Mergingrealityanddigitalfantasy />,
+      },
+      {
+        path: 'aiinfusedjourney',
+        element: <Aiinfusedjourney />,
+      },
       { path: 'portfolio', element: <Projects /> },
       { path: 'projects', element: <Projects /> },
       { path: 'about-us', element: <AboutUs /> },
@@ -39,6 +57,9 @@ const router = createBrowserRouter([
       { path: 'portfolio/twpa-foods', element: <TwpaFoodsPortfolio /> },
       { path: 'portfolio/united-care', element: <UnitedCarePortfolio /> },
       { path: 'portfolio/ninos-preschool', element: <NinosPreschoolPortfolio /> },
+      { path: 'portfolio/astral-legends', element: <AstrallegendsPortfolio /> },
+      { path: 'portfolio/czysty-foods-brand-product-design', element: <Czystyfoodsbrandproductdesign /> },
+      { path: 'portfolio/my-bok', element: <Mybok /> },
       { path: 'service/ux-research', element: <Uxresearch /> },
       { path: 'service/ux-ui-design', element: <Uxuidesign /> },
       { path: 'service/design-audit', element: <Designaudit /> },

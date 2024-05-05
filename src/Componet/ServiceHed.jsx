@@ -18,7 +18,7 @@ export default function ServiceHed({
              lg:leading-[55px] md:leading-[50px] sm:leading-[39px]
                mb-[6px] pt-3 sm:pt-7 pb-1 ${className}
                  `}>{HedServishname[0]["HedConts"]}</h3>
-                <p className={`dark:text-white lg:text-xl text-[${colortx}] ${dipend}`}>{HedServishname[0]["pregrs"]}</p>
+                <p className={`dark:text-white lg:text-[20px] font-normal text-[${colortx}] ${dipend}`}>{HedServishname[0]["pregrs"]}</p>
                 {!ButtonISTrue &&
                     <div className="pt-10">
                         <Button />

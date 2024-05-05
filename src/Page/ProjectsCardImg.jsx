@@ -11,7 +11,7 @@ export default function ProjectsCardImg(
     return (
         <Container className={`${className}`}>
             <div>
-                <img className={`${img_class}`} src={window.location.origin + `${img}`} alt={img} />
+                <img className={`${img_class} hover:scale-[0.97] transition duration-[400ms]`} src={window.location.origin + `${img}`} alt={img} />
             </div>
         </Container>
     )

@@ -38,7 +38,7 @@ const Foterlink = [
                 link: "/service/animation"
             },
             {
-                Name: "SCO & Digital marketing",
+                Name: `SCO & Digital marketing`,
                 link: "/service/digital-marketing"
             },
         ],

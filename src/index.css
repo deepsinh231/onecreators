@@ -6,6 +6,8 @@
 :root {
   font-family: 'Montserrat', sans-serif;
 }
+.roboto{
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif}
 .img-hover-Pro{
   transition: all 0.5s;
 }
@@ -154,13 +156,13 @@
   user-select: none;
 }
 
-.pxl-link {
+.pxl-link a {
   position: relative;
   transition: all 0.2s;
   overflow: hidden;
 }
 
-.pxl-link:hover:after {
+.pxl-link:hover a:after {
   content: "";
   left: 0;
   bottom: 0;
@@ -171,7 +173,7 @@
   background: red;
 }
 
-.pxl-link:after {
+.pxl-link a:after {
   content: "";
   left: 0;
   bottom: -10px;

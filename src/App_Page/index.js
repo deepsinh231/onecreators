@@ -31,6 +31,12 @@ import UiUxDesignPortfolio from "./UiUxDesignPortfolio.jsx"
 import TwpaFoodsPortfolio from "./TwpaFoodsPortfolio.jsx"
 import UnitedCarePortfolio from "./UnitedCarePortfolio.jsx"
 import NinosPreschoolPortfolio from "./NinosPreschoolPortfolio.jsx"
+import AstrallegendsPortfolio from "./AstrallegendsPortfolio.jsx"
+import Czystyfoodsbrandproductdesign from "./czystyfoodsbrandproductdesign.jsx"
+import Mybok from "./my-bok.jsx"
+import Designsforlastingimpact from "./Designsforlastingimpact.jsx"
+import Aiinfusedjourney from "./Aiinfusedjourney.jsx"
+import Mergingrealityanddigitalfantasy from "./Mergingrealityanddigitalfantasy.jsx"
 
 
 export {
@@ -46,5 +52,7 @@ export {
     AboutUs, PartnershipAndCollaboration, Careers,
     Blogs, Whitepapers, Projects, UiUxDesignPortfolio,
     TwpaFoodsPortfolio, UnitedCarePortfolio,
-    NinosPreschoolPortfolio
+    NinosPreschoolPortfolio,AstrallegendsPortfolio,
+    Czystyfoodsbrandproductdesign,Mybok,Designsforlastingimpact,
+    Aiinfusedjourney,Mergingrealityanddigitalfantasy
 }
