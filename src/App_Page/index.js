@@ -37,6 +37,8 @@ import Mybok from "./my-bok.jsx"
 import Designsforlastingimpact from "./Designsforlastingimpact.jsx"
 import Aiinfusedjourney from "./Aiinfusedjourney.jsx"
 import Mergingrealityanddigitalfantasy from "./Mergingrealityanddigitalfantasy.jsx"
+import Letstalk from  "./Letstalk.jsx"
+
 
 
 export {
@@ -54,5 +56,5 @@ export {
     TwpaFoodsPortfolio, UnitedCarePortfolio,
     NinosPreschoolPortfolio,AstrallegendsPortfolio,
     Czystyfoodsbrandproductdesign,Mybok,Designsforlastingimpact,
-    Aiinfusedjourney,Mergingrealityanddigitalfantasy
+    Aiinfusedjourney,Mergingrealityanddigitalfantasy,Letstalk
 }

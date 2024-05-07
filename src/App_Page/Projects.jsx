@@ -1,6 +1,6 @@
 import React from 'react';
 import { ServiceHed } from '../Componet'
-import { Sectiondiscuss, ProjectsCard } from '../Page'
+import { Sectiondiscuss, ProjectsCard} from '../Page'
 
 
 

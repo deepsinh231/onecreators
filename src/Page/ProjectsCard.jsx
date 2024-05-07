@@ -8,7 +8,8 @@ export default function ProjectsCard({
     return (
         <>
             {projects_page_data && projects_page_data.map((data) => (
-                <Container className="pt-3 sm:mb-40 mb-12">
+                <Container key={data["name"]} className="pt-3 sm:mb-40 mb-12">
+
                     <div>
                         <h3 className='text-[18px] font-bold'>{data["name"]}</h3>
                         <p className='text-[#A1A3AC] text-sm font-normal'>{data["sub_name"]}</p>

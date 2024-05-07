@@ -258,7 +258,9 @@
   width: 100%;
 
 }
-
+.shadow-input{
+  box-shadow: 0px 0px 1px 2px rgba(0, 0, 0, 0.03);
+}
 .blur-11:hover {
   filter: grayscale(30%) blur(0.5px);
 }

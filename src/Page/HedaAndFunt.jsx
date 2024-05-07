@@ -5,7 +5,6 @@ import { Outlet, ScrollRestoration } from 'react-router-dom'
 export default function HedaAndFunt() {
     return (
         <div>
-            <Navbar />
             <main >
                 <Outlet />
             </main>

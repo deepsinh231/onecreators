@@ -1,4 +1,5 @@
 import Button from "./Btn";
+import Input from "./Input.jsx";
 import Line from "./Line";
 import Card1 from "./Card1";
 import Domainexpertise from "./Domainexpertise";
@@ -33,5 +34,5 @@ export {
     Container, Card1, Voyage, ServiceHed,
     Mobtailored, BoxServices, Discoverexperience1,
     ResearchUS, Ourethics, OurteamPhoto, Businessaffiliates,
-    TabPanelProps1,Craftingdesignspage
+    TabPanelProps1,Craftingdesignspage,Input
 }

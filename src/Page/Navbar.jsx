@@ -10,7 +10,11 @@ import { NavLink, Link } from 'react-router-dom';
 
 
 
-export default function Navbar() {
+export default function Navbar({
+    bg = "bg-white",
+    texts = "text-black",
+    logo = "/Logo-Dark.webp"
+}) {
     const navRef = useRef();
     const showNavbar = () => {
         navRef.current.classList.toggle(
@@ -35,16 +39,16 @@ export default function Navbar() {
 
     return (
         <>
-            <header id="header-nav" className='bg-black z-50 relative'>
+            <header id="header-nav" className={`${bg} z-50 relative`}>
                 <div className="max-w-7xl pd-55 mx-auto">
                     <div className="flex items-center  py-6 justify-between">
                         <div className="">
                             <Link to="/">
-                                <img className="h-10 w-auto" src={window.location.origin + '/Logo-light.png'} alt="One Creators" />
+                                <img className="h-10 w-auto" src={window.location.origin + logo} alt="One Creators" />
                             </Link>
                         </div>
 
-                        <main className="main-class NavHideen text-white">
+                        <main className={`main-class NavHideen ${texts}`}>
                             <ul>
                                 <li className="inline-block hovar-drop-nav ">
                                     <a className="px-4 py-8 hover:text-Darkgrye-1 text-sm font-medium" href="#">Company <IoIosArrowUp className='inline-block navlogo' /></a>
@@ -135,7 +139,7 @@ export default function Navbar() {
                                                 <ul className="mr-auto">
                                                     {
                                                         CompanyOverview1.map((key, id) => (
-                                                            <li key={key["Name"]}  onClick={showNavbar} className="mb-2 py-1">
+                                                            <li key={key["Name"]} onClick={showNavbar} className="mb-2 py-1">
                                                                 <Link to={key["link"]} className="hover:ml-3 transition-all 
                                                             transition-duration:200ms hover:text-Darkgrye-1 text-[26px] font-normal py-2">{key["Name"]}</Link>
                                                             </li>
@@ -180,7 +184,7 @@ export default function Navbar() {
                             <button
                                 className="nav-btn"
                                 onClick={showNavbar}>
-                                <FaBars />
+                                <FaBars className={`${texts}`}/>
                             </button>
                         </div>
 
