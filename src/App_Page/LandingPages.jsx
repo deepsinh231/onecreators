@@ -10,7 +10,7 @@ export default function LandingPages() {
     }, [])
     return (
         <div>
-            <Navbar texts="text-white" bg="bg-black" logo="/Logo-light.png"/>
+            <Navbar texts="text-white" bg="bg-black" logo="/Logo-light.png" />
             <Header></Header>
             <Section2></Section2>
             <Services></Services>

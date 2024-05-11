@@ -17,7 +17,27 @@
 .font-family-Montserrat {
   font-family: 'Montserrat', sans-serif;
 }
+.arrow{
+  left: -11px;
+  transition: all 0.2s;
+  
+}
+.Icons-01{
+  transition: all 0.2s;
+}
+.doorhover:hover .arrow{
+  left: -8px;
+}
+.doorhover{
+  transition: all 0.2s;
+}
+.doorhover:hover{
+  font-weight: 300;
 
+}
+.doorhover:hover .Icons-01{
+  transform: scale(0.90);
+}
 .Tabs {
   text-align: left !important;
 }
@@ -239,24 +259,30 @@
 
 .hover-read {
   position: relative;
-  transition: all 1s;
+  transition: all 0.2s;
 }
 
 .hover-read::before {
   content: "";
   position: absolute;
-  width: 100%;
+  width: 30%;
   height: 1px;
-  bottom: -10px;
+  bottom: 0;
   background-color: #EB1C24;
-  transition: all 0.1s;
+  transition: all 0.2s;
 
+}
+.higt-leading{
+  line-height: 22px;
 }
 
 .hover-read:hover::before {
   bottom: 0;
   width: 100%;
 
+}
+.hover-read:hover{
+letter-spacing: 1px;
 }
 .shadow-input{
   box-shadow: 0px 0px 1px 2px rgba(0, 0, 0, 0.03);
@@ -392,8 +418,8 @@ html::-webkit-scrollbar-thumb {
 }
 
 .containers {
-  max-width: 960px;
-  padding-inline: 15px;
+  max-width: 980px;
+  padding-inline: 10px;
 }
 
 .youtub-v-h {
@@ -528,7 +554,18 @@ html::-webkit-scrollbar-thumb {
 
 .navtogs {
   transform: translateX(900%);
-
+}
+.Moblie-view{
+  right: 0;
+  display: none;
+  background: #000;
+  transition: all;
+}
+.Moblie-view.responsive_navs{
+  display: block;
+  right: 0;
+  margin-right: auto;
+  background: #000;
 }
 
 .navtogs .nav-close-btn {
@@ -621,14 +658,6 @@ html::-webkit-scrollbar-thumb {
   }
 }
 
-
-
-
-@media(max-width:1290px) {
-  .pd-55 {
-    padding-inline: 10px;
-  }
-}
 
 @media(max-width:1115px) {
   .NavHideen {

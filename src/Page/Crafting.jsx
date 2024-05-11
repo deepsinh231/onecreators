@@ -1,5 +1,5 @@
 import React from 'react'
-import { Container, Voyage } from '../Componet'
+import { Container, IconHover, Voyage } from '../Componet'
 import { Link } from 'react-router-dom'
 
 export default function Crafting() {
@@ -20,7 +20,10 @@ export default function Crafting() {
                         <Voyage to="/portfolio/twpa-foods" title="Product design" img="/Thum-2.webp" />
                     </div>
                     <p className="font-normal overflow-hidden pb-1 pt-8 text-lg  text-Darkgrye-1">
-                        <Link className='hover-read pb-1 inline-block' to="/projects">View all</Link></p>
+                        <Link className='pb-1 doorhover flex items-center' to="/projects">
+                            <IconHover />
+                            View all projects
+                        </Link></p>
                 </div>
             </Container>
         </div>

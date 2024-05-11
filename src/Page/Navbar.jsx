@@ -23,7 +23,7 @@ export default function Navbar({
     };
     const navRefs = useRef();
     const showNavbars = () => {
-        navRef.current.classList.toggle(
+        navRefs.current.classList.toggle(
             "responsive_navs"
         );
     };
@@ -40,7 +40,7 @@ export default function Navbar({
     return (
         <>
             <header id="header-nav" className={`${bg} z-50 relative`}>
-                <div className="max-w-7xl pd-55 mx-auto">
+                <div className="max-w-[1449px] px-10 mx-auto ">
                     <div className="flex items-center  py-6 justify-between">
                         <div className="">
                             <Link to="/">
@@ -184,45 +184,28 @@ export default function Navbar({
                             <button
                                 className="nav-btn"
                                 onClick={showNavbar}>
-                                <FaBars className={`${texts}`}/>
+                                <FaBars className={`${texts}`} />
                             </button>
                         </div>
 
                         <div className="Navtog NavHideens">
-                            <nav className='bg-white navtogs' ref={navRefs}>
-                                <div className="datacala"></div>
-                                <div className="dtacal">
-                                    <div className="flex px-28 flex-col pt-[6.4rem] justify-start">
-                                        <img className='w-48 mr-auto ' src={window.location.origin + "/Asset-1.png"} alt="Logo" />
-                                        <p className='pt-10 mr-auto w-4/5 text-[#666666] font-[Montserrat] text-lg'>One Creators has excelled in diverse design solutions, including game development, software, web, and mobile app development, advertising, and communication design since 2013</p>
-                                        <div className="Manu-Cop text-start pt-8">
-                                            <div >
-                                                <ul className="mr-auto">
-                                                    {
-                                                        CompanyOverview1.map((key) => (
-                                                            <li key={key["Name"]} className="mb-2 py-1">
-                                                                <a href={key["link"]} className="hover:ml-3 transition-all 
-                                                            transition-duration:200ms hover:text-Darkgrye-1 text-[26px] font-normal py-2">{key["Name"]}</a>
-                                                            </li>
-                                                        ))
-                                                    }
-                                                </ul>
-                                            </div >
-                                        </div>
-                                    </div>
-                                    <button
-                                        className="nav-btn nav-btn3 nav-close-btn"
-                                        onClick={showNavbar}>
-                                        <FaTimes />
-                                    </button>
-                                </div>
-                            </nav>
                             <button
                                 className="nav-btn"
                                 onClick={showNavbars}>
                                 <FaBars />
                             </button>
                         </div>
+                        <nav className='absolute NavHideens bg-black Moblie-view z-40' ref={navRefs}>
+                            <div className="bg-black w-[300px] h-full ov text-white">
+                                <div className="pt-20">
+                                    <div className="">
+                                        <Link to="/">
+                                            <img className="h-10 w-auto" src={window.location.origin + logo} alt="One Creators" />
+                                        </Link>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
                     </div>
                 </div>
 

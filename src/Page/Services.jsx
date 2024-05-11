@@ -1,5 +1,6 @@
 import React from 'react';
-import { Container, Swiper_Servi } from '../Componet';
+import { Container, IconHover, Swiper_Servi } from '../Componet';
+import { Link } from 'react-router-dom';
 
 
 export default function Services() {
@@ -11,6 +12,11 @@ export default function Services() {
                     <p className='text-lg md:text-xl font-normal md:pb-10 pb-4 text-white '>We offer a complete spectrum of services.</p>
                 </div>
                 <Swiper_Servi />
+                <p className="font-normal overflow-hidden pb-1 pt-10 text-lg  text-Darkgrye-1">
+                    <Link className='pb-1 doorhover flex items-center' to="/projects">
+                        <IconHover />
+                        View all services
+                    </Link></p>
             </Container>
         </div>
     )

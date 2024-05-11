@@ -25,6 +25,7 @@ import OurteamPhoto from "./OurteamPhoto.jsx"
 import Businessaffiliates from "./Businessaffiliates.jsx"
 import TabPanelProps1  from "./TabPanelProps1.jsx"
 import Craftingdesignspage  from "./Craftingdesignspage.jsx"
+import IconHover from "./IconHover.jsx"
 
 export {
     Button, BandSlider, DataClients,
@@ -34,5 +35,5 @@ export {
     Container, Card1, Voyage, ServiceHed,
     Mobtailored, BoxServices, Discoverexperience1,
     ResearchUS, Ourethics, OurteamPhoto, Businessaffiliates,
-    TabPanelProps1,Craftingdesignspage,Input
+    TabPanelProps1,Craftingdesignspage,Input,IconHover
 }

@@ -120,27 +120,6 @@ export default function App() {
 
 
 const HedSlid = styled.div`
-@media(prefers-reduced-motion: no-preference) {
-  animation: fede-out linear forwards;
-  animation-timeline: View();
-  /* animation-range: exit; */
-  /* animation-range:exit contain;  */
-  /* animation-range: exit -200px; */
-  /* animation-range: exit-crossing;  */
-  animation-range-start: 900px;
-  animation-range-end: exit;
-
-  @keyframes fede-out {
-    from {
-      opacity: 1;
-    }
-
-    to {
-      opacity: 0;
-    }
-  }
-
-}
 .swiper {
   width: 100%;
 }
