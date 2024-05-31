@@ -37,7 +37,7 @@ export default function App() {
         className="mySwiper relative"
       >
         <SwiperSlide className='clas a1'>
-          <div className="flex items-center overflow-hidden max-w-[940px] px-5 mx-auto h-full">
+          <div className="flex items-center overflow-hidden max-w-[950px] px-5 mx-auto h-full">
             <div className="">
               <div className="lineYellow">
                 <LineYellow className="mb-[26px] max-w-[143px] h-[6px]"></LineYellow>
@@ -51,7 +51,7 @@ export default function App() {
           </div>
         </SwiperSlide>
         <SwiperSlide className='clas a2'>
-          <div className="flex items-center overflow-hidden max-w-[940px] px-5 mx-auto h-full">
+          <div className="flex items-center overflow-hidden max-w-[950px] px-5 mx-auto h-full">
             <div className="">
               <div className="lineYellow">
                 <LineYellow className="mb-[26px] max-w-[143px] h-[6px]"></LineYellow>
@@ -64,7 +64,7 @@ export default function App() {
           </div>
         </SwiperSlide>
         <SwiperSlide className='clas a3'>
-          <div className="flex items-center overflow-hidden max-w-[940px] px-5 mx-auto h-full">
+          <div className="flex items-center overflow-hidden max-w-[950px] px-5 mx-auto h-full">
             <div className="">
               <div className="lineYellow">
                 <LineYellow className="mb-[26px] max-w-[143px] h-[6px]"></LineYellow>
@@ -79,7 +79,7 @@ export default function App() {
           </div>
         </SwiperSlide>
         <SwiperSlide className='clas a4'>
-          <div className="flex items-center overflow-hidden max-w-[940px] px-5 mx-auto h-full">
+          <div className="flex items-center overflow-hidden max-w-[950px] px-5 mx-auto h-full">
             <div className="">
               <div className="lineYellow">
                 <LineYellow className="mb-[26px] max-w-[143px] h-[6px]"></LineYellow>
@@ -93,7 +93,7 @@ export default function App() {
           </div>
         </SwiperSlide>
         <SwiperSlide className='clas a5'>
-          <div className="flex items-center overflow-hidden max-w-[940px] px-5 mx-auto h-full">
+          <div className="flex items-center overflow-hidden max-w-[950px]  px-5 mx-auto h-full">
             <div className="">
               <div className="lineYellow">
                 <LineYellow className="mb-[26px] max-w-[143px] h-[6px]"></LineYellow>

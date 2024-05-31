@@ -25,7 +25,7 @@ export default function Technologyparadigm() {
                                 to='/designs-for-lasting-impact' />
                         </Link>
                         <p className="font-normal overflow-hidden pb-1 pt-8 text-lg  text-Darkgrye-1">
-                            <Link className='pb-1 doorhover flex items-center' to="/designs-for-lasting-impact">
+                            <Link className='pb-1 doorhover flex items-center' to="/blogs">
                                 <IconHover />
                                 View all projects
                             </Link></p>

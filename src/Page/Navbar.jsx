@@ -39,15 +39,14 @@ export default function Navbar({
 
     return (
         <>
-            <header id="header-nav" className={`${bg} z-50 relative`}>
-                <div className="max-w-[1449px] px-10 mx-auto ">
+            <header id="header-nav" className={`${bg} px-5 z-50 relative`}>
+                <div className="max-w-[1390px] mx-auto ">
                     <div className="flex items-center  py-6 justify-between">
                         <div className="">
                             <Link to="/">
                                 <img className="h-10 w-auto" src={window.location.origin + logo} alt="One Creators" />
                             </Link>
                         </div>
-
                         <main className={`main-class NavHideen ${texts}`}>
                             <ul>
                                 <li className="inline-block hovar-drop-nav ">

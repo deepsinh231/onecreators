@@ -31,7 +31,7 @@ const Our_services =[
         Our_services_Link: "service/usability-testing"
     },
     {
-        Our_services_name: "Web application development",
+        Our_services_name: "Web app development",
         Our_services_img: "/Our_services/Web application_development.webp",
         Our_services_Link: "service/web-application"
     },
@@ -56,12 +56,12 @@ const Our_services =[
         Our_services_Link: "service/vr-vr-game-development"
     },
     {
-        Our_services_name: "Custom application",
+        Our_services_name: "Custom app development",
         Our_services_img: "/Our_services/Custom_Application.webp",
         Our_services_Link: "service/custom-application"
     },
     {
-        Our_services_name: "Mobile application development",
+        Our_services_name: "Mobile app development",
         Our_services_img: "/Our_services/Mobile application_development.webp",
         Our_services_Link: "service/mobile-application"
     },
@@ -76,12 +76,12 @@ const Our_services =[
         Our_services_Link: "service/ux-ui-design"
     },
     {
-        Our_services_name: "AR/VR application",
+        Our_services_name: "AR/VR app development",
         Our_services_img: "/Our_services/ARVR_application.webp",
         Our_services_Link: "service/ar-vr-application"
     },
     {
-        Our_services_name: "Enterprise application",
+        Our_services_name: "Enterprise app development",
         Our_services_img: "/Our_services/Enterprise_application.webp",
         Our_services_Link: "service/enterprise-application"
     },

@@ -3,7 +3,7 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
 import 'swiper/css/pagination';
 import { Autoplay, Scrollbar, Pagination } from 'swiper/modules';
-import { FaSlideshare, FaAngleRight } from "react-icons/fa6";
+import { FaSlideshare,FaAddressBook ,FaAngleRight ,FaCottonBureau   } from "react-icons/fa6";
 import "../Page/styles.css";
 import styled from 'styled-components';
 import { Link } from 'react-router-dom';
@@ -37,20 +37,22 @@ export default function Swiper_Servi() {
         className={`mySwiper`}
       >
         {Our_services.map((key, index) => (
-          <SwiperSlide key={key.Our_services_Link + index} className='relative  justify-start flex-col card-ser '>
-            <img className='absolute -z-10' title={key.Our_services_name} src={window.location.origin + key.Our_services_img} alt="" />
-            <div className="pd-10s px-10 py-5">
-              <div className="icon py-[20px] relative">
-                <span className='dots-ser'></span>
-                <FaSlideshare className='text-white text-[3.4rem] relative z-[2]' />
+          <SwiperSlide className='relative  justify-start flex-col card-ser '>
+            <Link key={key.Our_services_Link + index} to={key.Our_services_Link}>
+              <img className='absolute -z-10 img-slider' title={key.Our_services_name} src={window.location.origin + key.Our_services_img} alt="" />
+              <div className="pd-10s px-10 py-5">
+                <div className="icon py-[20px] relative">
+                  <span className='dots-ser'></span>
+                  <FaCottonBureau   className='text-white text-[3.4rem] relative z-[2]' />
+                </div>
+                <p className='text-white text-fots pb-5 text-2xl sm:pb-10 sm:h-[100px] h-[70px] font-semibold'>{key.Our_services_name}</p>
+                <div className="text-white">
+                </div>
+                <div>
+                  <Link to={key.Our_services_Link} className='btn-ser'><p className='abc12'>View&nbsp;details</p>&nbsp;<FaAngleRight className='svgIcon' /></Link>
+                </div>
               </div>
-              <p className='text-white text-fots pb-5 text-2xl sm:pb-10 sm:h-[100px] h-[70px] font-semibold'>{key.Our_services_name}</p>
-              <div className="text-white">
-              </div>
-              <div>
-                <Link to={key.Our_services_Link} className='btn-ser'><p className='abc12'>Read&nbsp;more</p>&nbsp;<FaAngleRight className='svgIcon' /></Link>
-              </div>
-            </div>
+            </Link>
           </SwiperSlide>
         ))}
 
@@ -64,30 +66,17 @@ const Contain = styled.div`
     transform: translateX(-30px) translateY(-50px);
   }
   
-  .card-ser {
-    background-color: rgba(0, 0, 0, 0.363);
-    // height: 330px;
-    // width: 290px;
-    padding: 20px 0;
 
-  }
-  
-  .card-ser:hover {
-    background-color:black;
-  }
-  .card-ser:hover {
-    background-color:black;
-  }
   .card-ser:hover .abc12 {
     width: auto;
     color: white;
   }
 .swiper {
-    width: 140%;
+    width: 200%;
     height: 100%;
 }
 .swiper-wrapper{
-      width: 150%;
+      width: 100%;
   }
   @media(max-width:864px) {
     .swiper {

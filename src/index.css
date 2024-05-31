@@ -6,38 +6,50 @@
 :root {
   font-family: 'Montserrat', sans-serif;
 }
-.roboto{
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif}
-.img-hover-Pro{
+
+.roboto {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+
+.img-hover-Pro {
   transition: all 0.5s;
 }
-.img-hover-Pro:hover{
+
+.img-hover-Pro:hover {
   transform: scale(0.95);
 }
+
 .font-family-Montserrat {
   font-family: 'Montserrat', sans-serif;
 }
-.arrow{
+
+.arrow {
   left: -11px;
   transition: all 0.2s;
-  
+
 }
-.Icons-01{
+
+.Icons-01 {
   transition: all 0.2s;
 }
-.doorhover:hover .arrow{
+
+.doorhover:hover .arrow {
   left: -8px;
 }
-.doorhover{
+
+.doorhover {
   transition: all 0.2s;
 }
-.doorhover:hover{
+
+.doorhover:hover {
   font-weight: 300;
 
 }
-.doorhover:hover .Icons-01{
+
+.doorhover:hover .Icons-01 {
   transform: scale(0.90);
 }
+
 .Tabs {
   text-align: left !important;
 }
@@ -272,7 +284,8 @@
   transition: all 0.2s;
 
 }
-.higt-leading{
+
+.higt-leading {
   line-height: 22px;
 }
 
@@ -281,12 +294,15 @@
   width: 100%;
 
 }
-.hover-read:hover{
-letter-spacing: 1px;
+
+.hover-read:hover {
+  letter-spacing: 1px;
 }
-.shadow-input{
+
+.shadow-input {
   box-shadow: 0px 0px 1px 2px rgba(0, 0, 0, 0.03);
 }
+
 .blur-11:hover {
   filter: grayscale(30%) blur(0.5px);
 }
@@ -312,16 +328,6 @@ letter-spacing: 1px;
 .logo-img-hover1 {
   transform: translateY(0%);
   transition: all 0.3s;
-}
-
-html::-webkit-scrollbar {
-  width: 5px;
-}
-
-
-html::-webkit-scrollbar-thumb {
-  background-color: #EB1C24;
-  border-radius: 10px;
 }
 
 
@@ -419,7 +425,6 @@ html::-webkit-scrollbar-thumb {
 
 .containers {
   max-width: 980px;
-  padding-inline: 10px;
 }
 
 .youtub-v-h {
@@ -447,10 +452,34 @@ html::-webkit-scrollbar-thumb {
   width: 0;
   overflow: hidden;
 }
+.hover-card-img1{
+  overflow: hidden;
+  transition: all 0.2s;
+}
+.hover-card-img1:hover .hover-card-img11 {
+  display: block;
+  bottom: 20px;
+
+}
+
+.hover-card-img11 {
+  bottom: -100px;
+  display: none;
+  transition: all 0.2s;
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+  
+}
 
 .svgIcon {
   width: 12px;
+  transform: translateX(-1px);
   transition-duration: 0.3s;
+}
+
+.img-slider {
+  opacity: 0.4;
 }
 
 .svgIcon path {
@@ -458,7 +487,7 @@ html::-webkit-scrollbar-thumb {
 }
 
 .card-ser:hover .btn-ser {
-  width: 140px;
+  width: 150px;
   border-radius: 50px;
   transition-duration: 0.3s;
   background-color: #EB1C24;
@@ -555,13 +584,15 @@ html::-webkit-scrollbar-thumb {
 .navtogs {
   transform: translateX(900%);
 }
-.Moblie-view{
+
+.Moblie-view {
   right: 0;
   display: none;
   background: #000;
   transition: all;
 }
-.Moblie-view.responsive_navs{
+
+.Moblie-view.responsive_navs {
   display: block;
   right: 0;
   margin-right: auto;
@@ -688,7 +719,7 @@ html::-webkit-scrollbar-thumb {
     height: 350px;
   }
 
-  .Tabs button{
+  .Tabs button {
     font-size: 20px;
     font-weight: 600;
   }
@@ -704,7 +735,8 @@ html::-webkit-scrollbar-thumb {
   .youtub-v-h {
     height: 250px;
   }
-  .Tabs button{
+
+  .Tabs button {
     font-size: 16px;
     font-weight: 600;
   }
