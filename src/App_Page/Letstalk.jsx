@@ -1,5 +1,5 @@
-import React, { useEffect } from 'react'
-import { Container, ServiceHed, Input, Button } from '../Componet'
+import { useEffect } from 'react'
+import { Container, ServiceHed, Input } from '../Componet'
 
 export default function Letstalk() {
     useEffect(() => {
@@ -12,7 +12,10 @@ export default function Letstalk() {
     ]
     const onSubmitfomm = (e) => {
         e.preventDefault()
-        console.log(e.currentTarget.elements.file.value);
+        console.log("file.value", e.currentTarget.elements.file.value,);
+        console.log("email.value", e.currentTarget.elements.email.value,);
+        console.log("name.value", e.currentTarget.elements.name.value,);
+        console.log("message.value", e.currentTarget.elements.message.value);
     }
     return (
         <>

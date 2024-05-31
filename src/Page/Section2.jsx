@@ -1,4 +1,3 @@
-import React from 'react'
 import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
 import 'swiper/css/pagination';
@@ -70,18 +69,11 @@ export default function Section2() {
                             imglogo.map((index, key) => (
                                 <SwiperSlide key={key}>
                                     <div className="relative overflow-hidden activ-hover">
-                                        <img className='logo-img-hover' src={window.location.origin + `/${index}2.webp`} alt="" />
-                                        <img className='logo-img-hover1' src={window.location.origin + `/${index}1.webp`} alt="" />
+                                        <img className='logo-img-hover1' src={window.location.origin + `/${index}2.webp`} alt="" />
                                     </div>
                                 </SwiperSlide>
                             ))
                         }
-                        <SwiperSlide className=''>
-                            <div className="relative overflow-hidden activ-hover">
-                                <img className=' logo-img-hover' src={window.location.origin + "/G2.webp"} alt="" />
-                                <img className='' src={window.location.origin + "/G1.webp"} alt="" />
-                            </div>
-                        </SwiperSlide>
                     </Swiper>
                 </Contaisns>
             </Container >

@@ -12,7 +12,7 @@ import {
     AccordionBody,
 } from "@material-tailwind/react";
 
-function Icon({ id, open }) {
+function Icon(id, open) {
     return (
         <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -64,9 +64,9 @@ export default function NavbarI() {
 
     return (
         <div id="navbar" style={{ position: 'fixed', top: navbarStyle.top, transition: 'top 0.3s' }}
-            className={`flex w-full max-w-[1390px] py-4  mx-auto px-5 z-50 items-center  justify-between 
+            className={`flex w-full max-w-[1390px] py-4  mx-auto px-3 z-50 items-center  justify-between 
                 ${lastScrollTop <= 100 ? "bg-black" : "bg-white shadow-xl"}`}>
-            <div className="">
+            <div className="w-28">
                 <Link to="/">
                     <img className="h-10 w-auto" src={window.location.origin + logo} alt="One Creators" />
                 </Link>
@@ -165,7 +165,7 @@ export default function NavbarI() {
             <div className="Navtog NavHideens">
                 <nav className={`bg-black navtogs ${hamburger ? "responsive_nav" : ""}`}  >
                     <div className="datacala"></div>
-                    <div className="dtacal sm:w-auto w-[105%]  !bg-black text-white">
+                    <div className="dtacal sm:w-auto w-[100%]  !bg-black text-white">
                         <div className="flex pr-44 pl-10 flex-col pt-[25px] justify-start">
                             <img className='w-[130px] mr-auto ' src={window.location.origin + "/OneCreators_logo_white.svg"} alt="Logo" />
                         </div>

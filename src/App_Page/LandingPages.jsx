@@ -1,7 +1,7 @@
-import React, { useEffect } from 'react'
+import { useEffect } from 'react'
 import {
     Crafting, CrossIndustry, Expertsglobe,
-    Header, Navbar, NavbarI, Section2, Sectiondiscuss, Services, Technologyparadigm
+    Header, Section2, Sectiondiscuss, Services, Technologyparadigm
 } from '../Page'
 
 export default function LandingPages() {
@@ -10,8 +10,6 @@ export default function LandingPages() {
     }, [])
     return (
         <div>
-            {/* <Navbar texts="text-white" bg="bg-black" logo="/Logo-light.png" /> */}
-            <NavbarI texts="text-white" bg="bg-black" logo="/Logo-light.png" />
             <Header></Header>
             <Section2></Section2>
             <Services></Services>

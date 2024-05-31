@@ -309,27 +309,17 @@
 }
 
 
-.logo-img-hover {
-  position: absolute;
-  top: 0px;
-  left: 0;
-  right: 0;
-  transform: translateY(-100%);
-  transition: all 0.3s;
-}
-
-.activ-hover:hover .logo-img-hover {
-  transform: translateY(0%);
-}
-
-.activ-hover:hover .logo-img-hover1 {
-  transform: translateY(100%);
-}
-
 .logo-img-hover1 {
-  transform: translateY(0%);
-  transition: all 0.3s;
+  filter: grayscale(100%);
+  transition: all 0.2s;
+  
 }
+
+.logo-img-hover1:hover {
+  filter: grayscale(0);
+}
+
+
 
 
 /* ? */
@@ -577,11 +567,17 @@
   background-color: white;
   position: absolute;
   height: 100%;
-  right: -20px;
+  right: 0;
   bottom: 0;
   overflow-y: scroll;
   z-index: 12;
 }
+
+.dtacal::-webkit-scrollbar {
+  width: 0;
+}
+
+
 
 .Navtog .responsive_nav,
 .Navtog .responsive_nav_mobile {
