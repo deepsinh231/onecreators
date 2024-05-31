@@ -109,7 +109,7 @@ export default function NavbarI() {
             <div className="Navtog NavHideen">
                 <nav className={`bg-white navtogs ${hamburger ? "responsive_nav" : ""}`}  >
                     <div className="datacala"></div>
-                    <div className="dtacal">
+                    <div className="dtacal w-[900px]">
                         <div className="flex px-28 flex-col pt-[6.4rem] justify-start">
                             <img className='w-48 mr-auto ' src={window.location.origin + "/Asset-1.png"} alt="Logo" />
                             <p className='pt-10 mr-auto w-4/5 text-[#666666] font-[Montserrat] text-lg'>One Creators has excelled in diverse design solutions, including game development, software, web, and mobile app development, advertising, and communication design since 2013</p>
@@ -163,9 +163,9 @@ export default function NavbarI() {
                 </nav>
             </div>
             <div className="Navtog NavHideens">
-                <nav className={`bg-black navtogs ${hamburger ? "responsive_nav" : "responsive_nav"}`}  >
+                <nav className={`bg-black navtogs ${hamburger ? "responsive_nav" : ""}`}  >
                     <div className="datacala"></div>
-                    <div className="dtacal !w-auto !bg-black text-white">
+                    <div className="dtacal sm:w-auto w-[105%]  !bg-black text-white">
                         <div className="flex pr-44 pl-10 flex-col pt-[25px] justify-start">
                             <img className='w-[130px] mr-auto ' src={window.location.origin + "/OneCreators_logo_white.svg"} alt="Logo" />
                         </div>
