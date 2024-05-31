@@ -15,11 +15,12 @@ import Skeletons from './Skeletons.jsx';
 import ProjectsCard from './ProjectsCard.jsx';
 import ProjectsCardImg from './ProjectsCardImg.jsx';
 import Line_PO from './Line_PO.jsx';
+import NavbarI from './NavbarI.jsx';
 
 
 export {
     Navbar, Dele, Expertsglobe, Section2,
     Footer, Technologyparadigm, Swiper, Services, Sectiondiscuss, Header,
     HedaAndFunt, Crafting, CrossIndustry, Skeletons,
-    ProjectsCard,ProjectsCardImg,Line_PO
+    ProjectsCard,ProjectsCardImg,Line_PO,NavbarI
 }

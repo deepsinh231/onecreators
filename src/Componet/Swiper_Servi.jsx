@@ -1,9 +1,8 @@
-import React from 'react'
 import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
 import 'swiper/css/pagination';
 import { Autoplay, Scrollbar, Pagination } from 'swiper/modules';
-import { FaSlideshare,FaAddressBook ,FaAngleRight ,FaCottonBureau   } from "react-icons/fa6";
+import { FaAngleRight, FaCottonBureau } from "react-icons/fa6";
 import "../Page/styles.css";
 import styled from 'styled-components';
 import { Link } from 'react-router-dom';
@@ -13,10 +12,6 @@ import { Our_services } from '../Data/Our_services';
 
 
 export default function Swiper_Servi() {
-  const col = []
-  for (let index = 0; index < 20; index++) {
-    const element = col.push(index);
-  }
   return (
     <Contain>
       <Swiper
@@ -37,13 +32,13 @@ export default function Swiper_Servi() {
         className={`mySwiper`}
       >
         {Our_services.map((key, index) => (
-          <SwiperSlide className='relative  justify-start flex-col card-ser '>
-            <Link key={key.Our_services_Link + index} to={key.Our_services_Link}>
+          <SwiperSlide key={key.Our_services_Link + index} className='relative  justify-start flex-col card-ser '>
+            <Link to={key.Our_services_Link}>
               <img className='absolute -z-10 img-slider' title={key.Our_services_name} src={window.location.origin + key.Our_services_img} alt="" />
               <div className="pd-10s px-10 py-5">
                 <div className="icon py-[20px] relative">
                   <span className='dots-ser'></span>
-                  <FaCottonBureau   className='text-white text-[3.4rem] relative z-[2]' />
+                  <img src={window.location.origin + key.Our_services_Icon} className='text-white  !w-[3.4rem] !h-[3.4rem] relative z-[2]' alt={key.Our_services_name} />
                 </div>
                 <p className='text-white text-fots pb-5 text-2xl sm:pb-10 sm:h-[100px] h-[70px] font-semibold'>{key.Our_services_name}</p>
                 <div className="text-white">
