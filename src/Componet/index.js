@@ -23,9 +23,10 @@ import BoxServices from "./BoxServices.jsx"
 import Ourethics from "./Ourethics.jsx"
 import OurteamPhoto from "./OurteamPhoto.jsx"
 import Businessaffiliates from "./Businessaffiliates.jsx"
-import TabPanelProps1  from "./TabPanelProps1.jsx"
-import Craftingdesignspage  from "./Craftingdesignspage.jsx"
+import TabPanelProps1 from "./TabPanelProps1.jsx"
+import Craftingdesignspage from "./Craftingdesignspage.jsx"
 import IconHover from "./IconHover.jsx"
+import useCanonicalLink from "./useCanonicalLink.js"
 
 export {
     Button, BandSlider, DataClients,
@@ -35,5 +36,5 @@ export {
     Container, Card1, Voyage, ServiceHed,
     Mobtailored, BoxServices, Discoverexperience1,
     ResearchUS, Ourethics, OurteamPhoto, Businessaffiliates,
-    TabPanelProps1,Craftingdesignspage,Input,IconHover
+    TabPanelProps1, Craftingdesignspage, Input, IconHover, useCanonicalLink
 }
