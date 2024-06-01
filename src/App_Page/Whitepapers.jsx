@@ -1,4 +1,3 @@
-import React from 'react'
 import { ServiceHed, Card1, Container } from '../Componet'
 import { Sectiondiscuss } from '../Page'
 
@@ -19,7 +18,7 @@ export default function Whitepapers() {
                     <div className="md:w-5/6">
                         <Card1
                             img="/Merging.webp"
-                            alt=""
+                            alt="Merging"
                             Titeal="Merging reality and digital fantasy"
                             peregrf="Discover a fusion of reality and digital, crafting immersive experiences. This white paper explores the art, challenges, and strategies for engaging encounters."
                             a='Read blog'

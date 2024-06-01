@@ -1,4 +1,3 @@
-import React from 'react'
 import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
 import 'swiper/css/pagination';
@@ -61,10 +60,10 @@ export default function Swiper_Servi() {
                 modules={[Scrollbar, Pagination, Autoplay]}
                 className={`mySwiper`}
             >
-                {serviceimgslide && serviceimgslide.map((slidedata, index) => (
+                {serviceimgslide && serviceimgslide.map((slidedata) => (
                     <SwiperSlide key={slidedata.name} className='relative justify-start flex-col'>
                         <Link to={`/portfolio/${slidedata.url}`} className="overflow-hidden">
-                            <img className='w-full sm:h-auto hover:scale-[1.05] transition' src={window.location.origin + `/projects/${slidedata.path}`} alt="" />
+                            <img className='w-full sm:h-auto hover:scale-[1.05] transition' src={window.location.origin + `/projects/${slidedata.path}`} alt={`${slidedata.name}`} />
                         </Link>
                     </SwiperSlide>
                 ))}

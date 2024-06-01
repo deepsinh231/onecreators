@@ -1,4 +1,3 @@
-import React from 'react'
 import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
 import 'swiper/css/pagination';
@@ -15,7 +14,7 @@ export default function BandSlider() {
                 spaceBetween={50}
                 loop={true}
                 autoplay={{
-                    delay: 4000,
+                    delay: 2000,
                     disableOnInteraction: true,
                 }}
                 pagination={{
@@ -46,18 +45,11 @@ export default function BandSlider() {
                     imglogo.map((index, key) => (
                         <SwiperSlide key={key}>
                             <div className="relative overflow-hidden activ-hover">
-                                <img className='logo-img-hover' src={window.location.origin + `/${index}2.webp`} alt="" />
-                                <img className='logo-img-hover1' src={window.location.origin + `/${index}1.webp`} alt="" />
+                                <img className='logo-img-hover1' src={window.location.origin + `/${index}2.webp`} alt="brend-logo" />
                             </div>
                         </SwiperSlide>
                     ))
                 }
-                <SwiperSlide className=''>
-                    <div className="relative overflow-hidden activ-hover">
-                        <img className=' logo-img-hover' src={window.location.origin + "/G2.webp"} alt="" />
-                        <img className='' src={window.location.origin + "/G1.webp"} alt="" />
-                    </div>
-                </SwiperSlide>
             </Swiper>
         </Contaisns>
     )

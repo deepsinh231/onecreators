@@ -157,7 +157,7 @@ export default function NavbarI() {
                         (isActive ? document.title = `Let’s talk - One Creators: Leading the Way in Design,
                                                                     App, and Game Development.` :
                             document.title = `Let’s talk - One Creators: Leading the Way in Design,
-                                                                      App, and Game Development.`)} className="p-4 hover:text-Darkgrye-1 text-sm font-medium" to="/lets-talk">Let’s talk</NavLink>
+                                                                      App, and Game Development.`)} className="p-4 hover:text-Darkgrye-1 text-sm font-medium" to="/lets-talk">Let&apos;s talk</NavLink>
                         </li>
                     </ul>
                 </main>
@@ -293,7 +293,7 @@ export default function NavbarI() {
                                 </Accordion>
                                 <Accordion>
                                     <AccordionHeader >
-                                        <Link onClick={() => setHamburger(false)} to="/lets-talk">Let's talk</Link>
+                                        <Link onClick={() => setHamburger(false)} to="/lets-talk">Let&apos;s talk</Link>
                                     </AccordionHeader>
                                 </Accordion>
                             </div>
@@ -317,12 +317,10 @@ export default function NavbarI() {
     )
 }
 
-function ServicesData({
-    className = "grid max-w-7xl mx-auto grid-cols-1 gap-10 py-6 lg:py-8 lg:grid-cols-4 sm:grid-cols-2"
-}) {
+function ServicesData() {
 
     return (
-        <div className={`${className}`}>
+        <div className={`grid max-w-7xl mx-auto grid-cols-1 gap-10 py-6 lg:py-8 lg:grid-cols-4 sm:grid-cols-2`}>
             {
                 Foterlink.map((id, key) => (
                     <div key={key + id}>
@@ -343,13 +341,11 @@ function ServicesData({
         </div>
     )
 }
-function Company({
-    className = "px-6 max-w-7xl mx-auto grid grid-cols-1 gap-10 py-6 lg:py-8 lg:grid-cols-4 sm:grid-cols-2"
-}) {
+function Company() {
 
     return (
 
-        <div className={`${className}`}>
+        <div className={`px-6 max-w-7xl mx-auto grid grid-cols-1 gap-10 py-6 lg:py-8 lg:grid-cols-4 sm:grid-cols-2`}>
             {
                 CompanyOverview.map((id, key) => (
                     <div key={key + id}>

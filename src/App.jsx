@@ -1,6 +1,6 @@
 
 import { createBrowserRouter } from "react-router-dom";
-import { HedaAndFunt, Navbar } from './Page'
+import { HedaAndFunt } from './Page'
 import {
   LandingPages, Service, Error, Uxresearch,
   Uxuidesign, Designaudit, Usabilitytesting,
@@ -83,7 +83,7 @@ const router = createBrowserRouter([
       { path: 'service/mobile-game-development', element: <MobileGameDevelopment /> },
       {
         path: "*",
-        element: <><Navbar /><Error /></>,
+        element: <><Error /></>,
       },
     ]
   },

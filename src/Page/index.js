@@ -5,7 +5,6 @@ import Expertsglobe from './Expertsglobe';
 import Footer from './Footer';
 import Header from './Header';
 import HedaAndFunt from './HedaAndFunt';
-import Navbar from './Navbar';
 import Section2 from './Section2';
 import Sectiondiscuss from './Sectiondiscuss';
 import Services from './Services';
@@ -19,8 +18,8 @@ import NavbarI from './NavbarI.jsx';
 
 
 export {
-    Navbar, Dele, Expertsglobe, Section2,
+    Dele, Expertsglobe, Section2,
     Footer, Technologyparadigm, Swiper, Services, Sectiondiscuss, Header,
     HedaAndFunt, Crafting, CrossIndustry, Skeletons,
-    ProjectsCard,ProjectsCardImg,Line_PO,NavbarI
+    ProjectsCard, ProjectsCardImg, Line_PO, NavbarI
 }
