@@ -123,6 +123,67 @@ export default function NavbarI() {
             window.removeEventListener('scroll', handleScroll);
         };
     }, [lastScrollTop]);
+    function ServicesData(
+        {
+            classNameis = "grid max-w-7xl mx-auto grid-cols-1 gap-10 py-6 lg:py-8 lg:grid-cols-4 sm:grid-cols-2"
+
+        }) {
+
+        return (
+            <div className={`${classNameis}`}>
+                {
+                    Foterlink.map((id, key) => (
+                        <div key={key + id}>
+                            <div className="">
+                                <h2 className="mb-9 ml-3 text-xl font-medium dark:text-white capitalize text-Darkgrye-7">
+                                    {Datekey[key]}</h2>
+                            </div>
+                            <ul className="ml-3 dark:text-Darkgrye-3 text-Darkgrye-8 font-light">
+                                {Foterlink[key][Datekey[key]].map((keys, id) => (
+                                    <li key={`${key + id} +1`} className="mb-4 py-1">
+                                        <NavLink onClick={({ isActive }) =>
+                                        [(isActive ? document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
+                                                App, and Game Development.` :
+                                            document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
+                                                  App, and Game Development.`),setHamburger(false)]} to={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</NavLink>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div >
+                    ))
+                }
+            </div>
+        )
+    }
+    function Company({ className = "px-6 max-w-7xl mx-auto grid grid-cols-1 gap-10 py-6 lg:py-8 lg:grid-cols-4 sm:grid-cols-2" }) {
+
+        return (
+
+            <div className={`${className}`}>
+                {
+                    CompanyOverview.map((id, key) => (
+                        <div key={key + id}>
+                            <div className="">
+                                <h2 className="mb-9 ml-3 text-xl font-medium dark:text-white capitalize text-Darkgrye-7">
+                                    {Datekey3[key]}</h2>
+                            </div>
+                            <ul className="ml-3 dark:text-Darkgrye-3 text-Darkgrye-8 font-light">
+                                {CompanyOverview[key][Datekey3[key]].map((keys, id) => (
+                                    <li key={id} className="mb-4 py-1">
+                                        <NavLink onClick={({ isActive }) =>
+                                        [(isActive ? document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
+                                                App, and Game Development.` :
+                                            document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
+                                                  App, and Game Development.`),setHamburger(false)]} to={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</NavLink>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div >
+                    ))
+                }
+            </div>
+        )
+    }
 
     return (
         <div id="navbar" style={{ position: 'fixed', top: navbarStyle.top, transition: 'top 0.3s' }}
@@ -235,29 +296,7 @@ export default function NavbarI() {
                                 <Accordion open={open === 1} icon={<Icon id={1} open={open} />}>
                                     <AccordionHeader onClick={() => handleOpen(1)}>Company</AccordionHeader>
                                     <AccordionBody>
-                                        <div>
-                                            {
-                                                CompanyOverview.map((id, key) => (
-                                                    <div key={key + id}>
-                                                        <div className="">
-                                                            <h2 className="mb-9 ml-3 text-xl font-medium dark:text-white capitalize text-Darkgrye-7">
-                                                                {Datekey3[key]}</h2>
-                                                        </div>
-                                                        <ul className="ml-3 dark:text-Darkgrye-3 text-Darkgrye-8 font-light">
-                                                            {CompanyOverview[key][Datekey3[key]].map((keys, id) => (
-                                                                <li key={id} className="mb-4 py-1">
-                                                                    <NavLink onClick={({ isActive }) =>
-                                                                        [(isActive ? document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
-                                            App, and Game Development.` :
-                                                                            document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
-                                              App, and Game Development.`), setHamburger(false)]} to={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</NavLink>
-                                                                </li>
-                                                            ))}
-                                                        </ul>
-                                                    </div >
-                                                ))
-                                            }
-                                        </div>
+                                        <Company className="" />
                                     </AccordionBody>
                                 </Accordion>
                                 <Accordion open={open === 2} icon={<Icon id={2} open={open} />}>
@@ -265,25 +304,7 @@ export default function NavbarI() {
                                         Services
                                     </AccordionHeader>
                                     <AccordionBody>
-                                        <div>
-                                            {
-                                                Foterlink.map((id, key) => (
-                                                    <div key={key + id}>
-                                                        <div className="">
-                                                            <h2 className="mb-9 ml-3 text-xl font-medium dark:text-white capitalize text-Darkgrye-7">
-                                                                {Datekey[key]}</h2>
-                                                        </div>
-                                                        <ul className="ml-3 dark:text-Darkgrye-3 text-Darkgrye-8 font-light">
-                                                            {Foterlink[key][Datekey[key]].map((keys, id) => (
-                                                                <li key={`${key + id} +1`} className="mb-4 py-1">
-                                                                    <NavLink onClick={() => setHamburger(false)} to={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</NavLink>
-                                                                </li>
-                                                            ))}
-                                                        </ul>
-                                                    </div >
-                                                ))
-                                            }
-                                        </div>
+                                        <ServicesData classNameis="" />
                                     </AccordionBody>
                                 </Accordion>
                                 <Accordion>
@@ -317,56 +338,3 @@ export default function NavbarI() {
     )
 }
 
-function ServicesData() {
-
-    return (
-        <div className={`grid max-w-7xl mx-auto grid-cols-1 gap-10 py-6 lg:py-8 lg:grid-cols-4 sm:grid-cols-2`}>
-            {
-                Foterlink.map((id, key) => (
-                    <div key={key + id}>
-                        <div className="">
-                            <h2 className="mb-9 ml-3 text-xl font-medium dark:text-white capitalize text-Darkgrye-7">
-                                {Datekey[key]}</h2>
-                        </div>
-                        <ul className="ml-3 dark:text-Darkgrye-3 text-Darkgrye-8 font-light">
-                            {Foterlink[key][Datekey[key]].map((keys, id) => (
-                                <li key={`${key + id} +1`} className="mb-4 py-1">
-                                    <NavLink to={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</NavLink>
-                                </li>
-                            ))}
-                        </ul>
-                    </div >
-                ))
-            }
-        </div>
-    )
-}
-function Company() {
-
-    return (
-
-        <div className={`px-6 max-w-7xl mx-auto grid grid-cols-1 gap-10 py-6 lg:py-8 lg:grid-cols-4 sm:grid-cols-2`}>
-            {
-                CompanyOverview.map((id, key) => (
-                    <div key={key + id}>
-                        <div className="">
-                            <h2 className="mb-9 ml-3 text-xl font-medium dark:text-white capitalize text-Darkgrye-7">
-                                {Datekey3[key]}</h2>
-                        </div>
-                        <ul className="ml-3 dark:text-Darkgrye-3 text-Darkgrye-8 font-light">
-                            {CompanyOverview[key][Datekey3[key]].map((keys, id) => (
-                                <li key={id} className="mb-4 py-1">
-                                    <NavLink onClick={({ isActive }) =>
-                                    (isActive ? document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
-                                            App, and Game Development.` :
-                                        document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
-                                              App, and Game Development.`)} to={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</NavLink>
-                                </li>
-                            ))}
-                        </ul>
-                    </div >
-                ))
-            }
-        </div>
-    )
-}
