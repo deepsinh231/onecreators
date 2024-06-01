@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { Link, NavLink } from 'react-router-dom';
+import { Link, NavLink, useLocation } from 'react-router-dom';
 import { Foterlink, CompanyOverview, CompanyOverview1 } from '../Data/Date';
 import { IoIosArrowUp } from "react-icons/io";
 import { GrFacebookOption, GrLinkedin, GrTwitter } from "react-icons/gr";
@@ -39,7 +39,71 @@ export default function NavbarI() {
     const [logo, setLogo] = useState("/OneCreators_logo_white.svg");
     const [navbarStyle, setNavbarStyle] = useState({ top: '0' });
     const [open, setOpen] = React.useState(0);
+    const [navBg, setnavbg] = React.useState("black");
+    const [navtext, setnavtext] = React.useState("white");
+    const [Activebg, setActivebg] = React.useState(0);
+    const [windowSize, setWindowSize] = useState({
+        width: window.innerWidth,
+        height: window.innerHeight,
+    });
+    const location = useLocation();
 
+    useEffect(() => {
+        const handleResize = () => {
+            setWindowSize({
+                width: window.innerWidth,
+                height: window.innerHeight,
+            });
+        };
+
+        window.addEventListener('resize', handleResize);
+
+        // Cleanup listener on component unmount
+        return () => window.removeEventListener('resize', handleResize);
+    }, []);
+    useEffect(() => {
+        if (location.pathname === "/") {
+            setLogo("/OneCreators_logo_white.svg")
+            setnavbg("black")
+            setnavtext("white")
+            setActivebg("")
+            if (windowSize.width <= 1115) {
+                setLogo("/OneCreators_logo_white.svg")
+                setnavbg("black")
+                setnavtext("white")
+                setActivebg("")
+            } else {
+                if (lastScrollTop <= 100) {
+                    setLogo("/OneCreators_logo_white.svg")
+                    setnavtext("white")
+                } else {
+                    setLogo("/OneCreators_logo_black.svg")
+                    setnavtext("black")
+                    setnavbg("white shadow-xl")
+                    setActivebg("Active-bg")
+                }
+            }
+
+        }
+        else {
+            setLogo("/OneCreators_logo_black.svg")
+            setnavbg("white")
+            setnavtext("black")
+            setActivebg("Active-bg")
+            if (lastScrollTop <= 100) {
+                setnavbg("white")
+            } else {
+                setnavbg("white shadow-xl")
+            }
+            if (windowSize.width <= 1115) {
+                setLogo("/OneCreators_logo_white.svg")
+                setActivebg("")
+                setnavbg("black")
+
+            }
+        }
+
+    }, [windowSize.width, location.pathname, lastScrollTop])
     const handleOpen = (value) => setOpen(open === value ? 0 : value);
     useEffect(() => {
         const handleScroll = () => {
@@ -52,9 +116,8 @@ export default function NavbarI() {
             }
 
             setLastScrollTop(scrollTop);
-            setLogo(lastScrollTop <= 100 ? "/OneCreators_logo_white.svg" : "/OneCreators_logo_black.svg")
-        };
 
+        };
         window.addEventListener('scroll', handleScroll);
         return () => {
             window.removeEventListener('scroll', handleScroll);
@@ -63,15 +126,14 @@ export default function NavbarI() {
 
     return (
         <div id="navbar" style={{ position: 'fixed', top: navbarStyle.top, transition: 'top 0.3s' }}
-            className={` w-full  px-3 z-50 
-        ${lastScrollTop <= 100 ? "bg-black" : "bg-white shadow-xl"}`} >
+            className={` w-full  px-3 z-50 bg-${navBg}`} >
             <div className="flex items-center  justify-between py-4 max-w-[1390px] w-full mx-auto" >
                 <div className="w-28">
                     <Link to="/">
-                        <img className="h-10 w-auto" src={window.location.origin + logo} alt="One Creators" />
+                        <img className="h-10 w-auto dn" src={window.location.origin + logo} alt="One Creators" />
                     </Link>
                 </div>
-                <main className={`main-class NavHideen ${lastScrollTop <= 100 ? "text-white" : "text-black"}`}>
+                <main className={`main-class  NavHideen text-${navtext}`}>
                     <ul>
                         <li className="inline-block hovar-drop-nav ">
                             <a className="px-4 py-8 hover:text-Darkgrye-1 hovercol text-sm font-medium" href="#">Company <IoIosArrowUp className='inline-block navlogo' /></a>
@@ -155,7 +217,7 @@ export default function NavbarI() {
                             </div>
                             <div className={`hamburger nav-btn nav-btn3 nav-close-btn ${hamburger ? "is-active" : ""}`} onClick={() => setHamburger(!hamburger)}>
                                 <div className="hamburger__container">
-                                    <div className={`hamburger__inner ${lastScrollTop <= 100 ? "" : "Active-bg"}`}></div>
+                                    <div className={`hamburger__inner${lastScrollTop <= 100 ? "" : "Active-bg"}`}></div>
                                     <div className="hamburger__hidden"></div>
                                 </div>
                             </div>
@@ -244,10 +306,9 @@ export default function NavbarI() {
                         </div>
                     </nav>
                 </div>
-                .
                 <div className={`hamburger ${hamburger ? "is-active" : ""}`} onClick={() => setHamburger(!hamburger)}>
                     <div className="hamburger__container">
-                        <div className={`hamburger__inner ${lastScrollTop <= 100 ? "" : "Active-bg"}`}></div>
+                        <div className={`hamburger__inner ${Activebg} `}></div>
                         <div className="hamburger__hidden"></div>
                     </div>
                 </div>
@@ -272,7 +333,7 @@ function ServicesData({
                         <ul className="ml-3 dark:text-Darkgrye-3 text-Darkgrye-8 font-light">
                             {Foterlink[key][Datekey[key]].map((keys, id) => (
                                 <li key={`${key + id} +1`} className="mb-4 py-1">
-                                    <NavLink onClick={() => setHamburger(false)} to={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</NavLink>
+                                    <NavLink to={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</NavLink>
                                 </li>
                             ))}
                         </ul>

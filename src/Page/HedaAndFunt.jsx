@@ -1,5 +1,5 @@
 import { Footer, NavbarI } from './'
-import { Outlet, ScrollRestoration } from 'react-router-dom'
+import { Outlet } from 'react-router-dom'
 
 export default function HedaAndFunt() {
     return (
@@ -9,10 +9,7 @@ export default function HedaAndFunt() {
                 <Outlet />
             </main>
             <Footer />
-            <ScrollRestoration
-                getKey={(location) => {
-                    return location.pathname;
-                }} />
+
         </div>
     )
 }

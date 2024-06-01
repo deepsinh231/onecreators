@@ -312,7 +312,7 @@
 .logo-img-hover1 {
   filter: grayscale(100%);
   transition: all 0.2s;
-  
+
 }
 
 .logo-img-hover1:hover {
@@ -693,7 +693,6 @@
   }
 }
 
-
 @media(max-width:1115px) {
   .NavHideen {
     display: none;
@@ -702,6 +701,7 @@
   .NavHideens {
     display: block;
   }
+
 }
 
 @media(max-width:926px) {
