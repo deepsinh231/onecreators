@@ -55,9 +55,9 @@ export default function Letstalk() {
                         </div>
                     </div>
                 </Container >
-                <Link to="/portfolio">portfolio</Link>
-                <Link to="/service">service</Link>
             </div>
+            <Link className='text-center p-5 border' to="/portfolio">portfolio</Link>
+            <Link className='text-center p-5 border' to="/service">service</Link>
         </>
     )
 }
