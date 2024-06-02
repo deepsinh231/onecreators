@@ -1,7 +1,6 @@
 import React from 'react'
 import { Container } from '../Componet'
-import Youtube from 'react-lazyload-youtube'
-import 'react-lazyload-youtube/dist/index.css'
+
 
 
 export default function Expertsglobe() {
