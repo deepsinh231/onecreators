@@ -2,7 +2,7 @@
 import { createBrowserRouter } from "react-router-dom";
 import { HedaAndFunt } from './Page'
 import {
-  LandingPages, Service, Error, Uxresearch,
+  LandingPages, Error, Uxresearch,
   Uxuidesign, Designaudit, Usabilitytesting,
   Brandingdesign, Productdesign, Communicationdesign,
   Animation, Digitalmarketing, Mobileapplication,
@@ -29,7 +29,7 @@ const router = createBrowserRouter([
       },
       {
         path: 'service',
-        element: <Service />,
+        element: <Error />,
       },
       {
         path: 'lets-talk',

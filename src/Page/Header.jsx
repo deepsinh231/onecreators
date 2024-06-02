@@ -11,8 +11,6 @@ import { Button, LineYellow } from '../Componet';
 
 export default function App() {
   const [state, setstate] = useState(0)
-  const deep = [1, 2, 5, 5, 654, 64]
-  //  "/AR-VR-Application-development.png";
   const onAutoplayTimeLeft = (s, time, progress) => {
     setstate(`${(1 + (100 * (1 - progress)))}%`)
   };
@@ -108,8 +106,6 @@ export default function App() {
             </div>
           </div>
         </SwiperSlide>
-
-
         <div className="autoplay-progress " slot="container-end">
           <div style={{ width: state }} className='bg-slate-400'></div>
         </div>
@@ -125,8 +121,9 @@ const HedSlid = styled.div`
 }
 .clas {
   width: 100%;
-  max-height: 660px;
-  height: 660px;
+  max-height:650px;
+  height:650px;
+  padding-top: 100px;
 
 }
 
@@ -135,13 +132,15 @@ const HedSlid = styled.div`
     width: 100%;
     max-height: 600px;
     height: 600px;
+    padding-top: 100px;
   }
 }
 @media(max-width:768px) {
   .clas {
     width: 100%;
-    max-height: 550px;
-    height: 550px;
+    max-height: 600px;
+    height: 600px;
+    padding-top: 100px;
   }
 }
 @media(max-width:375px) {
@@ -149,6 +148,7 @@ const HedSlid = styled.div`
     width: 100%;
     max-height: 510px;
     height: 510px;
+    padding-top: 100px;
   }
 }
   

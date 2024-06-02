@@ -142,10 +142,10 @@ export default function NavbarI() {
                                 {Foterlink[key][Datekey[key]].map((keys, id) => (
                                     <li key={`${key + id} +1`} className="mb-4 py-1">
                                         <NavLink onClick={({ isActive }) =>
-                                        [(isActive ? document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
+                                            [(isActive ? document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
                                                 App, and Game Development.` :
-                                            document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
-                                                  App, and Game Development.`),setHamburger(false)]} to={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</NavLink>
+                                                document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
+                                                  App, and Game Development.`), setHamburger(false)]} to={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</NavLink>
                                     </li>
                                 ))}
                             </ul>
@@ -171,10 +171,10 @@ export default function NavbarI() {
                                 {CompanyOverview[key][Datekey3[key]].map((keys, id) => (
                                     <li key={id} className="mb-4 py-1">
                                         <NavLink onClick={({ isActive }) =>
-                                        [(isActive ? document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
+                                            [(isActive ? document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
                                                 App, and Game Development.` :
-                                            document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
-                                                  App, and Game Development.`),setHamburger(false)]} to={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</NavLink>
+                                                document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
+                                                  App, and Game Development.`), setHamburger(false)]} to={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</NavLink>
                                     </li>
                                 ))}
                             </ul>
@@ -212,13 +212,13 @@ export default function NavbarI() {
                         (isActive ? document.title = `Projects - One Creators: Leading the Way in Design,
                                                                     App, and Game Development.` :
                             document.title = `Projects - One Creators: Leading the Way in Design,
-                                                                      App, and Game Development.`)} className="p-4 hover:text-Darkgrye-1 text-sm font-medium" to="/projects">Projects</NavLink>
+                                                                      App, and Game Development.`)} className={({ isActive }) => [(isActive ? "text-Darkgrye-1 " : " "), " p-4 hover:text-Darkgrye-1 text-sm font-medium"]} to="/projects">Projects</NavLink>
                         </li>
                         <li className="inline-block"><NavLink onClick={({ isActive }) =>
                         (isActive ? document.title = `Let’s talk - One Creators: Leading the Way in Design,
                                                                     App, and Game Development.` :
                             document.title = `Let’s talk - One Creators: Leading the Way in Design,
-                                                                      App, and Game Development.`)} className="p-4 hover:text-Darkgrye-1 text-sm font-medium" to="/lets-talk">Let&apos;s talk</NavLink>
+                                                                      App, and Game Development.`)} className={({ isActive }) => [(isActive ? "text-Darkgrye-1 " : " "), " p-4 hover:text-Darkgrye-1 text-sm font-medium"]} to="/lets-talk">Let&apos;s talk</NavLink>
                         </li>
                     </ul>
                 </main>

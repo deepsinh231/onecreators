@@ -16,17 +16,39 @@ export default function Swiper_Servi() {
     <Contain>
       <Swiper
         effect="fade"
-        slidesPerView={'auto'}
+        slidesPerView={1.5}
         spaceBetween={10}
         loop={true}
         mousewheel={true}
         autoplay={{
           delay: 5000,
-          disableOnInteraction: false,
+          disableOnInteraction: true,
           pauseOnMouseEnter: true,
         }}
         pagination={{
           clickable: true,
+        }}
+        breakpoints={{
+          450: {
+            slidesPerView: 1.5,
+            spaceBetween: 10,
+          },
+          640: {
+            slidesPerView: 3,
+            spaceBetween: 10,
+          },
+          856: {
+            slidesPerView: 4,
+            spaceBetween: 10,
+          },
+          1100: {
+            slidesPerView: 5,
+            spaceBetween: 10,
+          },
+          1300: {
+            slidesPerView: 7,
+            spaceBetween: 10,
+          },
         }}
         modules={[Scrollbar, Pagination, Autoplay]}
         className={`mySwiper`}
@@ -60,59 +82,41 @@ const Contain = styled.div`
 .card-ser:hover .dots-ser::after {
     transform: translateX(-30px) translateY(-50px);
   }
-  
+  .swiper-pagination {
+    display:none;
+  }
 
   .card-ser:hover .abc12 {
     width: auto;
     color: white;
   }
-.swiper {
-    width: 200%;
-    height: 100%;
-}
 .swiper-wrapper{
       width: 100%;
   }
-  @media(max-width:864px) {
+  .swiper {
+    width: 120%;
+    height: 100%;
+}
+  @media only screen and (min-width: 1100px){
     .swiper {
-        width: 170%;
-    }
+      width: 200%;
+      height: 100%;
+  }
+  }
+  @media(max-width:864px) {
     .text-fots{
         font-size:20px
     }
     
   }
   @media(max-width:723px) {
-    .swiper {
-        width: 200%;   
-    }
     .pd-10s{
         padding:10px 20px;
     }
     .text-fots{
         font-size:16px
     }
-  }
-  @media(max-width:723px) {
-    .swiper {
-        width: 200%;
-    }
-  }
-  @media(max-width:523px) {
-    .swiper {
-        width: 230%;
-    }
-  }
-  @media(max-width:423px) {
-    .swiper {
-        width: 250%;
-    }
-  }
-  @media(max-width:336px) {
-    .swiper {
-        width: 400%;
-    }
-  }
+ 
   .swiper-slide {
     font-size: 18px;  
     display: flex;
@@ -129,8 +133,5 @@ const Contain = styled.div`
     width: 15%;
   }
 
-  .swiper-pagination {
-    display:none;
-  }
-  
+}
 `;
