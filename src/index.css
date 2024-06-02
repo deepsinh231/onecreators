@@ -398,13 +398,16 @@
 
 .pxl-links:hover:after {
   content: "";
-  left: 0;
+  left: 10px;
   bottom: 0;
   position: absolute;
   width: 100%;
   height: 1px;
-
   background: red;
+}
+
+.pxl-links:hover {
+ padding-left: 10px;
 }
 
 .pxl-links:after {

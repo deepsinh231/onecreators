@@ -63,7 +63,7 @@ export default function Swiper_Servi() {
                 {serviceimgslide && serviceimgslide.map((slidedata) => (
                     <SwiperSlide key={slidedata.name} className='relative justify-start flex-col'>
                         <Link to={`/portfolio/${slidedata.url}`} className="overflow-hidden">
-                            <img className='w-full sm:h-auto hover:scale-[1.05] transition' src={window.location.origin + `/projects/${slidedata.path}`} alt={`${slidedata.name}`} />
+                            <img loading="lazy" className='w-full sm:h-auto hover:scale-[1.05] transition' src={window.location.origin + `/projects/${slidedata.path}`} alt={`${slidedata.name}`} />
                         </Link>
                     </SwiperSlide>
                 ))}

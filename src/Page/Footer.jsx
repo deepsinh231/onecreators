@@ -25,8 +25,8 @@ function Footer() {
                                         <ul className="ml-3 dark:text-Darkgrye-3 text-Darkgrye-2 font-light">
                                             {Foterlink[key][Datekey[key]].map((keys, id) => (
                                                 <li key={id} className="mb-4">
-                                                    <span className='hover:pl-3 pxl-link'>
-                                                        <NavLink onClick={({ isActive }) => (isActive ? document.documentElement.scrollTop = 0 : document.documentElement.scrollTop = 0, document.title = `${keys["Name"]} - One Creators: Leading the Way in Design, App, and Game Development.`)} to={keys["link"]} className="font-normal py-2">{keys["Name"]}</NavLink>
+                                                    <span className=''>
+                                                        <NavLink onClick={({ isActive }) => (isActive ? document.documentElement.scrollTop = 0 : document.documentElement.scrollTop = 0, document.title = `${keys["Name"]} - One Creators: Leading the Way in Design, App, and Game Development.`)} to={keys["link"]} className="pxl-links font-normal py-2">{keys["Name"]}</NavLink>
                                                     </span>
                                                 </li>
                                             ))}
@@ -40,9 +40,9 @@ function Footer() {
                     <div className="md:py-12 py-9">
                         <div className="flex justify-between  flex-wrap lg:flex-nowrap">
                             <div className="md:basis-1/4 basis-52 md:m-0 m-auto ">
-                                <img className='h-16 dark:hidden
+                                <img loading="lazy" className='h-16 dark:hidden
                                   block' src={window.location.origin + '/Asset-1.png'} alt='' />
-                                <img className='h-16 dark:block  hidden' src={window.location.origin + '/Asset-2.png'} alt='' />
+                                <img loading="lazy" className='h-16 dark:block  hidden' src={window.location.origin + '/Asset-2.png'} alt='' />
                                 <div className="flex m-auto md:justify-start justify-center">
                                     <a href="" className="rounded-full transition ease-in-out duration-500 my-5 mx-3 hover:bg-Darkgrye-1 text-Darkgrye-5 hover:text-white p-2 hover:border-transparent border">
                                         <GrFacebookOption className=' text-xl ' />

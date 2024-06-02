@@ -45,7 +45,7 @@ export default function BandSlider() {
                     imglogo.map((index, key) => (
                         <SwiperSlide key={key}>
                             <div className="relative overflow-hidden activ-hover">
-                                <img className='logo-img-hover1' src={window.location.origin + `/${index}2.webp`} alt="brend-logo" />
+                                <img loading="lazy" className='logo-img-hover1' src={window.location.origin + `/${index}2.webp`} alt="brend-logo" />
                             </div>
                         </SwiperSlide>
                     ))

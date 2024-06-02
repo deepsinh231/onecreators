@@ -145,7 +145,7 @@ export default function NavbarI() {
                                             [(isActive ? document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
                                                 App, and Game Development.` :
                                                 document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
-                                                  App, and Game Development.`), setHamburger(false)]} to={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</NavLink>
+                                                  App, and Game Development.`), setHamburger(false)]} to={keys["link"]} className="pxl-links font-medium text-sm py-2">{keys["Name"]}</NavLink>
                                     </li>
                                 ))}
                             </ul>
@@ -174,7 +174,7 @@ export default function NavbarI() {
                                             [(isActive ? document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
                                                 App, and Game Development.` :
                                                 document.title = `${keys["Name"]} - One Creators: Leading the Way in Design,
-                                                  App, and Game Development.`), setHamburger(false)]} to={keys["link"]} className="pxl-links hover:ml-3 font-medium text-sm py-2">{keys["Name"]}</NavLink>
+                                                  App, and Game Development.`), setHamburger(false)]} to={keys["link"]} className="font-medium pxl-links text-sm py-2">{keys["Name"]}</NavLink>
                                     </li>
                                 ))}
                             </ul>
@@ -191,7 +191,7 @@ export default function NavbarI() {
             <div className="flex items-center  justify-between py-4 max-w-[1390px] w-full mx-auto" >
                 <div className="w-28">
                     <Link to="/">
-                        <img className="h-10 w-auto dn" src={window.location.origin + logo} alt="One Creators" />
+                        <img loading="lazy" className="h-10 w-auto dn" src={window.location.origin + logo} alt="One Creators" />
                     </Link>
                 </div>
                 <main className={`main-class  NavHideen text-${navtext}`}>
@@ -234,7 +234,7 @@ export default function NavbarI() {
                         <div className="datacala"></div>
                         <div className="dtacal w-[900px]">
                             <div className="flex px-28 flex-col pt-[6.4rem] justify-start">
-                                <img className='w-48 mr-auto ' src={window.location.origin + "/Asset-1.png"} alt="Logo" />
+                                <img loading="lazy" className='w-48 mr-auto ' src={window.location.origin + "/Asset-1.png"} alt="Logo" />
                                 <p className='pt-10 mr-auto w-4/5 text-[#666666] font-[Montserrat] text-lg'>One Creators has excelled in diverse design solutions, including game development, software, web, and mobile app development, advertising, and communication design since 2013</p>
                                 <div className="Manu-Cop text-start pt-8">
                                     <div >
@@ -290,7 +290,7 @@ export default function NavbarI() {
                         <div className="datacala"></div>
                         <div className="dtacal sm:w-auto w-[100%]  !bg-black text-white">
                             <div className="flex pr-44 pl-10 flex-col pt-[25px] justify-start">
-                                <img className='w-[130px] mr-auto ' src={window.location.origin + "/OneCreators_logo_white.svg"} alt="Logo" />
+                                <img loading="lazy" className='w-[130px] mr-auto ' src={window.location.origin + "/OneCreators_logo_white.svg"} alt="Logo" />
                             </div>
                             <div className="p-10">
                                 <Accordion open={open === 1} icon={<Icon id={1} open={open} />}>

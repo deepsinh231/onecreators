@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useCanonicalLink } from '../Componet';
 import { Footer, NavbarI } from './'
-import { Outlet, useLocation } from 'react-router-dom'
+import { Outlet, ScrollRestoration, useLocation } from 'react-router-dom'
 
 export default function HedaAndFunt() {
     const baseURL = 'https://onecreators.in';
@@ -24,7 +24,11 @@ export default function HedaAndFunt() {
                 <Outlet />
             </main>
             <Footer />
-
+            <ScrollRestoration
+                getKey={(location) => {
+                    return location.key;
+                }}
+            />
         </div>
     )
 }

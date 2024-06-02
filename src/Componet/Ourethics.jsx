@@ -17,7 +17,7 @@ export default function Ourethics({
                 {OurethicsData && <div className={`grid ${smgridcols} grid-cols-1 gap-9 `}>
                     {OurethicsData && OurethicsData.map((key, id) => (
                         <div key={key["Ourethics_Name"]} className="flex flex-col py-4 md:p-0">
-                            <dt className='w-16 py-3 mx-auto md:mx-0'><img className='w-full' src={window.location.origin + key["Ourethics_img"]} alt={key["Ourethics_Name"]} /></dt>
+                            <dt className='w-16 py-3 mx-auto md:mx-0'><img loading="lazy" className='w-full' src={window.location.origin + key["Ourethics_img"]} alt={key["Ourethics_Name"]} /></dt>
                             <dt className="mb-2 text-[30px] text-center text-white  font-bold md:text-left">{key["Ourethics_Name"]}</dt>
                             <dd className={`${id ? "" : "sm:w-4/5"} text-white md:pt-1  text-center md:text-left w-full text-base `}>{key["Ourethics_Data"]}</dd>
                         </div>

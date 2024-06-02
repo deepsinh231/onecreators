@@ -25,7 +25,7 @@ export default function Careers() {
         <>
             <ServiceHed padding="lg:pt-28 md:pt-32 sm:pt-20 pt-[34px]" ButtonISTrue={true} className='w-full' HedServishname={HedServishname} />
             <Container className="md:py-16 py-10 Together-img">
-                <img className='w-full' src={window.location.origin + "/Overview/Careers.webp"} alt="Careers" />
+                <img loading="lazy" className='w-full' src={window.location.origin + "/Overview/Careers.webp"} alt="Careers" />
             </Container>
             <Container>
                 <p className='text-base sm:text-xl  font-normal md:w-9/12 pb-20'>We overcome obstacles, create change, and make a positive impact. With collaboration and strong values, we push boundaries, driven by a shared vision. Together, we strive for excellence and greatness.</p>

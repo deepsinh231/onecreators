@@ -17,7 +17,7 @@ export default function Domainexpertise({
                 &&
                 <div className="flex items-center">
                     <MdOutlinePrecisionManufacturing className={`${iconcata} w-9 md:m-0 mx-auto h-12 text-[#fb7a7f]`} />
-                    <img className={`w-9 md:m-0 mx-auto h-12 ${hideen}`} src={window.location.origin + img} alt={Name} />
+                    <img loading="lazy" className={`w-9 md:m-0 mx-auto h-12 ${hideen}`} src={window.location.origin + img} alt={Name} />
                     <h3 className={`dark:text-white pl-3 md:text-start text-center font-normal higt-leading text-sm  md:text-xl my-6`}>{Name}</h3>
                 </div>
             }

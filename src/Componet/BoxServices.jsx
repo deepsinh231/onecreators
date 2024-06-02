@@ -16,7 +16,7 @@ export default function BoxServices({
                 {BoxServicesData && BoxServicesData.map((key) => (
                     <div key={key["Titale_name"]} className={`BoxServices_Hover pt-3 sm:pb-10 pb-6 ${className2} sm:px-10 px-3 flex flex-col`}>
                         <div className="w-20 mx-auto sm:mx-0">
-                            <img src={window.location.origin + `/Services_tailored/${key["Icon_Name"]}`} className=' w-full' alt={key["Titale_name"]} />
+                            <img loading="lazy" src={window.location.origin + `/Services_tailored/${key["Icon_Name"]}`} className=' w-full' alt={key["Titale_name"]} />
                         </div>
                         <h2 className='text-base text-center sm:text-left sm:text-xl sm:font-bold font-semibold pt-14'>{key["Titale_name"]}</h2>
                     </div>

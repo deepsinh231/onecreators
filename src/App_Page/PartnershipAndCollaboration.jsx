@@ -36,7 +36,7 @@ export default function PartnershipAndCollaboration() {
         <>
             <ServiceHed padding="lg:pt-28 md:pt-32 sm:pt-20 pt-[34px]" ButtonISTrue={true} className='w-full' HedServishname={HedServishname} />
             <Container className="md:py-16 py-10 Together-img">
-                <img className='w-full' src={window.location.origin + "/Overview/Together.webp"} alt="Together" />
+                <img loading="lazy" className='w-full' src={window.location.origin + "/Overview/Together.webp"} alt="Together" />
             </Container>
             <Container>
                 <p className='text-base sm:text-xl  font-normal md:w-9/12 pb-20'>Your competitive edge in outsourcing. Skilled developers, innovative solutions, and cost-effective services. Partner with us for outstanding results. Choose smarter, efficient solutions today.</p>

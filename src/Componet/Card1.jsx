@@ -19,7 +19,7 @@ export default function Card1({
         className="relative flex flex-col md:flex-row md:space-x-5 space-y-3 md:space-y-0   md:max-w-3xl ">
         <div className="sm:w-48 w-full md:w-1/3  grid md:place-items-center">
           <Link to={to} title={alt}>
-            <img src={window.location.origin + img} alt={alt} className='blur-11' />
+            <img  loading="lazy" src={window.location.origin + img} alt={alt} className='blur-11' />
           </Link>
         </div>
         <div className="w-full md:w-2/3 flex flex-col">

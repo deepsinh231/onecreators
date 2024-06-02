@@ -16,7 +16,7 @@ export default function ProjectsCard({
                         <span className='w-32 h-[0.1px] my-2 md:my-5 bg-black inline-block '></span>
                         <p className='sm:w-[70%] mb-9 w-full'>{data["data"]}</p>
                         <Link to={data["link"]}>
-                            <img className='w-full img-hover-Pro' src={window.location.origin + data["img"]} alt={data["name"]} />
+                            <img loading="lazy" className='w-full img-hover-Pro' src={window.location.origin + data["img"]} alt={data["name"]} />
                         </Link>
                     </div>
                 </Container>

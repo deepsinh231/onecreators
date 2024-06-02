@@ -97,7 +97,7 @@ export default function TabPanelProps1() {
                     <CustomTabPanel value={value} index={1}>
                         <div className="py-10 font-family-Montserrat w-full sm:w-[80%] ">
                             <div className="w-20">
-                                <img className='w-full' src={window.location.origin + '/Services_tailored/alphabet.png'} alt="Icon" />
+                                <img loading="lazy" className='w-full' src={window.location.origin + '/Services_tailored/alphabet.png'} alt="Icon" />
                             </div>
                             <strong className='text-[20px] py-10 text-[#A0A0A0] block'>Unleashing opportunities stay tuned!</strong>
                             <p className=' text-xl text-[#A0A0A0] w-full sm:w-4/5'>Exciting opportunities ahead! No current openings, but we’re preparing for greatness. Join our innovative team, where creativity flourishes. Watch this space for updates. Your future starts here!</p>
@@ -106,7 +106,7 @@ export default function TabPanelProps1() {
                     <CustomTabPanel value={value} index={2}>
                         <div className="py-12 font-family-Montserrat w-full sm:w-[80%] ">
                             <div className="w-20">
-                                <img className='w-full' src={window.location.origin + '/Services_tailored/alphabet.png'} alt="Icon" />
+                                <img loading="lazy" className='w-full' src={window.location.origin + '/Services_tailored/alphabet.png'} alt="Icon" />
                             </div>
                             <strong className='text-[20px] py-10 text-[#A0A0A0] block'>Unleashing opportunities stay tuned!</strong>
                             <p className=' text-xl text-[#A0A0A0] w-full sm:w-4/5'>Exciting opportunities ahead! No current openings, but we’re preparing for greatness. Join our innovative team, where creativity flourishes. Watch this space for updates. Your future starts here!</p>

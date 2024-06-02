@@ -56,11 +56,11 @@ export default function Swiper_Servi() {
         {Our_services.map((key, index) => (
           <SwiperSlide key={key.Our_services_Link + index} className='relative  justify-start flex-col card-ser '>
             <Link to={key.Our_services_Link}>
-              <img className='absolute -z-10 img-slider' title={key.Our_services_name} src={window.location.origin + key.Our_services_img} alt={`${key.Our_services_name}`} />
+              <img loading="lazy" className='absolute -z-10 img-slider' title={key.Our_services_name} src={window.location.origin + key.Our_services_img} alt={`${key.Our_services_name}`} />
               <div className="pd-10s px-10 py-5">
                 <div className="icon py-[20px] relative">
                   <span className='dots-ser'></span>
-                  <img src={window.location.origin + key.Our_services_Icon} className='text-white  !w-[3.4rem] !h-[3.4rem] relative z-[2]' alt={key.Our_services_name} />
+                  <img loading="lazy" src={window.location.origin + key.Our_services_Icon} className='text-white  !w-[3.4rem] !h-[3.4rem] relative z-[2]' alt={key.Our_services_name} />
                 </div>
                 <p className='text-white text-fots pb-5 text-2xl sm:pb-10 sm:h-[100px] h-[70px] font-semibold'>{key.Our_services_name}</p>
                 <div className="text-white">
