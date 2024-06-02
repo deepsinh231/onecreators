@@ -44,13 +44,13 @@ function Footer() {
                                   block' src={window.location.origin + '/Asset-1.png'} alt='' />
                                 <img loading="lazy" className='h-16 dark:block  hidden' src={window.location.origin + '/Asset-2.png'} alt='' />
                                 <div className="flex m-auto md:justify-start justify-center">
-                                    <a href="" className="rounded-full transition ease-in-out duration-500 my-5 mx-3 hover:bg-Darkgrye-1 text-Darkgrye-5 hover:text-white p-2 hover:border-transparent border">
+                                    <a href="https://www.facebook.com/onecreatorsinfotechsolutions/" className="rounded-full transition ease-in-out duration-500 my-5 mx-3 hover:bg-Darkgrye-1 text-Darkgrye-5 hover:text-white p-2 hover:border-transparent border">
                                         <GrFacebookOption className=' text-xl ' />
                                     </a>
-                                    <a href="" className="rounded-full my-5 mx-3 transition ease-in-out duration-500 hover:bg-Darkgrye-1 text-Darkgrye-5 hover:text-white p-2 hover:border-transparent border">
+                                    <a href="https://in.linkedin.com/company/onecreators" className="rounded-full my-5 mx-3 transition ease-in-out duration-500 hover:bg-Darkgrye-1 text-Darkgrye-5 hover:text-white p-2 hover:border-transparent border">
                                         <GrLinkedin className=' text-xl ' />
                                     </a>
-                                    <a href="" className="rounded-full my-5 mx-3 hover:bg-Darkgrye-1 text-Darkgrye-5 transition ease-in-out duration-500 hover:text-white p-2 hover:border-transparent border">
+                                    <a href="https://x.com/onecreatorsart" className="rounded-full my-5 mx-3 hover:bg-Darkgrye-1 text-Darkgrye-5 transition ease-in-out duration-500 hover:text-white p-2 hover:border-transparent border">
                                         <GrTwitter className=' text-xl ' />
                                     </a>
                                 </div>

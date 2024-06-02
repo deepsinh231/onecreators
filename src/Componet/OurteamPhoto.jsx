@@ -17,10 +17,10 @@ export default function OurteamPhoto() {
             {
                 photo
                 &&
-                <div className="center-img" style={{ display: photo ? "block" : "none" }} onClick={() => setphoto(null)}>
+                <div className="center-img " style={{ display: photo ? "block" : "none" }} onClick={() => setphoto(null)}>
                     <button className='btn-close-img' onClick={() => setphoto(null)}>&times;</button>
                     <div className='img-class'>
-                        <img loading="lazy" src={window.location.origin + photo["url"]} alt={photo["name"]} />
+                        <img loading="lazy" src={window.location.origin + photo["url"]} className='max-w-[700px] h-auto' alt={photo["name"]} />
                     </div>
                 </div>
             }

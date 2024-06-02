@@ -1,5 +1,8 @@
 import React from 'react'
 import { Container } from '../Componet'
+import Youtube from 'react-lazyload-youtube'
+import 'react-lazyload-youtube/dist/index.css'
+
 
 export default function Expertsglobe() {
     return (
@@ -11,7 +14,7 @@ export default function Expertsglobe() {
                     <p className='text-lg md:text-xl  font-normal pb-4 text-white '>Our expertise speaks for itself.</p>
                 </div>
                 <div className="pt-6 pb-6">
-                    <iframe className='w-full youtub-v-h' src="https://www.youtube.com/embed/Q9igWMveQUk?si=nkD0Z4nUwVXhR_0M" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe>
+                    <iframe loading='lazy' className='w-full youtub-v-h' src="https://www.youtube.com/embed/Q9igWMveQUk?si=nkD0Z4nUwVXhR_0M" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe>
                 </div>
             </Container>
         </div>
