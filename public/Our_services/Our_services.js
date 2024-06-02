@@ -8,7 +8,7 @@ const Our_services = [
     },
     {
         Our_services_name: "Web application development",
-        Our_services_img: "/Our_services/Web application_development.webp",
+        Our_services_img: "/Our_services/Web_application_development.webp",
         Our_services_Link: "service/web-application"
     },
     {

@@ -243,7 +243,7 @@ img {
   content: "";
   width: 500px;
   height: 100px;
-  background: white;
+  /* background: white; */
   top: -150px;
   right: -30px;
   position: absolute;
@@ -251,6 +251,10 @@ img {
   transition: all 0.5s;
 
 
+}
+
+input[type="search"]::-webkit-search-cancel-button {
+  display: none;
 }
 
 .btn-proime-1:hover {

@@ -15,7 +15,7 @@ import {
   TwpaFoodsPortfolio, UnitedCarePortfolio, NinosPreschoolPortfolio,
   AstrallegendsPortfolio, Czystyfoodsbrandproductdesign, Mybok,
   Designsforlastingimpact, Aiinfusedjourney, Mergingrealityanddigitalfantasy,
-  Letstalk
+  Letstalk,Service,Portfolio
 } from './App_Page'
 
 const router = createBrowserRouter([
@@ -29,7 +29,7 @@ const router = createBrowserRouter([
       },
       {
         path: 'service',
-        element: <Error />,
+        element: <Service />,
       },
       {
         path: 'lets-talk',
@@ -47,7 +47,7 @@ const router = createBrowserRouter([
         path: 'aiinfusedjourney',
         element: <Aiinfusedjourney />,
       },
-      { path: 'portfolio', element: <Projects /> },
+      { path: 'portfolio', element: <Portfolio /> },
       { path: 'projects', element: <Projects /> },
       { path: 'about-us', element: <AboutUs /> },
       { path: 'partnership-and-collaboration', element: <PartnershipAndCollaboration /> },
