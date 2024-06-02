@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
-import { Container, ServiceHed, Input } from '../Componet'
+import { Container, ServiceHed, Input } from '../Componet';
+import { Link } from 'react-router-dom'
 
 export default function Letstalk() {
     useEffect(() => {
@@ -54,6 +55,8 @@ export default function Letstalk() {
                         </div>
                     </div>
                 </Container >
+                <Link to="/portfolio">portfolio</Link>
+                <Link to="/service">service</Link>
             </div>
         </>
     )
