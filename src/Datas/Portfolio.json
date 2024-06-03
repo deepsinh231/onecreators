@@ -61,5 +61,122 @@
         "Link": "/service/ar-vr-application/",
         "categery": "",
         "img-name": "/Our_services/ARVR_game_development.webp"
+    },
+    {
+        "id": 8,
+        "name": "Custom application",
+        "description": "Custom application development services Unlock digital growth with ONE CREATORS. Empower your business through custom app solutions, transforming operations and driving success. Let’s talk Unleash custom app development’s potential for your business. Fuel your business’s growth with our bespoke custom app development solutions, unlocking limitless potential. Requirements analysis ONE CREATORS…",
+        "date": "June 5, 2023",
+        "Link": "/service/custom-application/",
+        "categery": "",
+        "img-name": "/Our_services/Custom_Application.webp"
+    },
+    {
+        "id": 9,
+        "name": "Enterprise application",
+        "description": "Enterprise application development services We transform enterprises with top-notch services, driving growth and revolutionizing operations. Collaborate with us for extraordinary outcomes and digital success. Let’s talk Empower your enterprise with digital triumphs in the digital sphere Unleash innovation for your enterprise application development with ONE CREATORS. Redefine online success with…",
+        "date": "June 4, 2023",
+        "Link": "/service/enterprise-application/",
+        "categery": "",
+        "img-name": "/Our_services/Enterprise_application.webp"
+    },
+    {
+        "id": 10,
+        "name": "E-Commerce development",
+        "description": "e-Commerce development services e-Commerce Excellence: Transforming online shopping for success. Join us for extraordinary outcomes. Let’s talk Empowering e-commerce triumphs in the digital Sphere Unleash innovation and redefine online success with our revolutionary e-commerce development services. Online Store Creation ONE CREATORS crafts custom online stores that amplify your brand’s success.…",
+        "date": "May 28, 2023",
+        "Link": "/service/e-commerce/",
+        "categery": "",
+        "img-name": "/Our_services/E-Commerce_development.webp"
+    },
+    {
+        "id": 11,
+        "name": "SEO & Digital marketing",
+        "description": "SEO & Digital marketing services DIGISUCCESS: Your digital marketing ally. We captivate, propel, and achieve success together. Let’s talk Unlocking success in the digital realm Amplify your digital presence with our cutting-edge digital marketing services. Social strategy mastery Unleash social media’s power. We create, engage, analyze, and drive results. SEO…",
+        "date": "May 21, 2023",
+        "Link": "/service/digital-marketing/",
+        "categery": "",
+        "img-name": "/Our_services/SEO & Digital_marketing.webp"
+    },
+    {
+        "id": 12,
+        "name": "Animation",
+        "description": "Animation services Elevate animation with ONE CREATORS. Expertise, creativity, and exceptional visuals come alive on screen. Let’s talk Revolutionize your industry with ONE CREATORS expert animations. Simplify complex concepts, innovate with creativity, and achieve success. Let’s redefine possibilities and make your mark. Explainer videos Experts in brief explainer videos. Simplifying…",
+        "date": "May 21, 2023",
+        "Link": "/service/animation/",
+        "categery": "",
+        "img-name": "/Our_services/Animation.webp"
+    },
+    {
+        "id": 13,
+        "name": "Communication design",
+        "description": "Communication design services ONE CREATORS: Impactful design partners. Captivating, innovative solutions drive success. Collaborate for cutting-edge impact. Let’s talk Revolutionize your industry with expert communication design by ONE CREATORS Transform your brand communication with our cutting-edge communication design services. Graphic design Design experts for print, digital, logos, websites, and more.…",
+        "date": "May 21, 2023",
+        "Link": "/service/communication-design/",
+        "categery": "",
+        "img-name": "/Our_services/Communication_design.webp"
+    },
+    {
+        "id": 14,
+        "name": "Product design",
+        "description": "Product design services ONE CREATORS your industrial design partner for growth. Innovative solutions that captivate and drive success. Collaborate for cutting-edge impact. Let’s talk Transforming concepts into success Elevate your product design with our cutting-edge services. Concept development Collaborate for visionary products. Innovative ideas, brand alignment, target audience focus. Design…",
+        "date": "May 21, 2023",
+        "Link": "/service/product-design/",
+        "categery": "",
+        "img-name": "/Our_services/Product_design.webp"
+    },
+    {
+        "id": 15,
+        "name": "Branding design",
+        "description": "Branding design services ONE CREATORS your brand design partner. We create unique and captivating brand identities that drive business growth. Let’s talk Stunning brand Identities through collaboration Stunning brand identities through collaboration. Let’s bring your brand to life. Brand Identity design Elevate brand with smart Identity design. Captivating, user-friendly, optimized…",
+        "date": "May 21, 2023",
+        "Link": "/service/branding-design/",
+        "categery": "",
+        "img-name": "/Our_services/Branding_design.webp"
+    },
+    {
+        "id": 16,
+        "name": "Usability Testing",
+        "description": "Usability testing services Enhance digital experiences with Usability Testing. Optimize for seamless user interactions. Let’s talk Empowering user-centered design Boost design strategy with collaborative usability testing. Achieve business goals through improved processes. Test planning and strategy Plan, execute usability testing. Develop strategies, recruit, test, analyze results. Testing scenarios and tasks…",
+        "date": "May 15, 2023",
+        "Link": "/service/usability-testing/",
+        "categery": "",
+        "img-name": "/Our_services/Usability_Testing.webp"
+    },
+    {
+        "id": 17,
+        "name": "Design Audit",
+        "description": "Design audit services Audit design for innovation and improvement. Analyze assets, processes. Actionable recommendations for change and success. Let’s talk Unlocking the potential of your design Collaborative design audits enhance strategy, meet goals. Analyze assets, processes. Review existing designs Reviewing design assets: improve, understand strengths/weaknesses, ensure consistency. Evaluation of design…",
+        "date": "May 15, 2023",
+        "Link": "/service/design-audit/",
+        "categery": "",
+        "img-name": "/Our_services/Design_Audit.webp"
+    },
+    {
+        "id": 18,
+        "name": "UX/UI Design",
+        "description": "UX/UI design services ONE CREATORS crafts immersive digital journeys. Experienced UX/UI designers create captivating, intuitive interfaces for seamless user experiences. Let’s talk Exceptional design, exceptional experiences Enhance user experiences with our cutting-edge UX/UI design services. User Research Create user-friendly experiences based on best practices. User research ensures effortless design fit.…",
+        "date": "May 15, 2023",
+        "Link": "/service/ux-ui-design/",
+        "categery": "",
+        "img-name": "/Our_services/UXUI_Design.webp"
+    },
+    {
+        "id": 19,
+        "name": "Design research",
+        "description": "User experience research services Discover customer needs with UX research. Expert insights for resonating products. Partner for elevated user experience, business growth. Let’s talk Discover the secret to exceptional user experience Uncover invaluable insights and optimize user experiences with our leading-edge user experience research services. Usability testing Enhance product UX…",
+        "date": "May 1, 2023",
+        "Link": "/service/ux-research/",
+        "categery": "",
+        "img-name": "/Our_services/Design_research.webp"
+    },
+    {
+        "id": 20,
+        "name": "Mobile application development",
+        "description": "Mobile application development services ONE CREATORS: Leading mobile app development. Robust, scalable solutions tailored to you. Let’s talk Mobile application development expertise ONE CREATORS offers mobile app solutions with advanced tech: UI/UX, chatbots, AI, IoT. Human-centric innovation, latest tech expertise. iOS Android Cross Platform Custom mobile app development tailored to…",
+        "date": "March 28, 2022",
+        "Link": "/service/mobile-application/",
+        "categery": "",
+        "img-name": "/Our_services/Mobile application_development.webp"
     }
 ]

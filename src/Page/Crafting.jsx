@@ -20,10 +20,11 @@ export default function Crafting() {
                         <Voyage to="/portfolio/twpa-foods" title="Product design" img="/Thum-2.webp" />
                     </div>
                     <p className="font-normal overflow-hidden pb-1 pt-8 text-lg  text-Darkgrye-1">
-                        <Link className='pb-1 doorhover flex items-center' to="/projects">
+                        <Link className="pb-1 flex w-[200px] doorhover items-center" to="/projects">
                             <IconHover />
                             View all projects
-                        </Link></p>
+                        </Link>
+                    </p>
                 </div>
             </Container>
         </div>

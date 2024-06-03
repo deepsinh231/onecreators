@@ -460,26 +460,6 @@ input[type="search"]::-webkit-search-cancel-button {
   overflow: hidden;
 }
 
-.hover-card-img1 {
-  overflow: hidden;
-  transition: all 0.2s;
-}
-
-.hover-card-img1:hover .hover-card-img11 {
-  display: block;
-  bottom: 20px;
-
-}
-
-.hover-card-img11 {
-  bottom: -100px;
-  display: none;
-  transition: all 0.2s;
-  color: white;
-  font-size: 20px;
-  font-weight: 600;
-
-}
 
 .svgIcon {
   width: 12px;
